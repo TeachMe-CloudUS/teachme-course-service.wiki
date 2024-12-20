@@ -1,23 +1,28 @@
 # Informe de Proyecto
 
 ## Nivel de Acabado
-Describa el nivel de acabado de la aplicación y los elementos implementados.
+Nuestra aplicación consta de nivel básico de microservicio con todas las tareas que esta incluia, desde definir la api con sus validaciones, al despliegue, imagen docker y test.
+Por otro lado, respecto a las caracteristicas del microservicio avanzado se ha llevado a cabo:
+- Implementar un frontend con rutas y navegación. 
+- Implementar pruebas en la interfaz del usuario.
+- Implementar caché para que guarde los videos que busca para añadirlos al curso, por si se crea un curso el cual sea tenga un video en común.
+- Consumir API externa en nuestro caso la de Youtube
+- Implementar patrón circuit breaker, aplicado cuando se crea un curso, debido a que el método llama a la API de Youtube y mediante este patrón controlamos que si falla la API los usuarios no sigan mandado peticiones.
+
 
 ---
 
 ## Descripción de la Aplicación
-Proporcione una descripción general de la aplicación, destacando sus principales funcionalidades y propósito.
-
----
 
 ## Descomposición en Microservicios
-### Microservicios Identificados
-- **Microservicio 1:** Descripción breve del microservicio.
-- **Microservicio 2:** Descripción breve del microservicio.
-- ...
-- **Microservicio Implementado por la Pareja:** Indique cuál es el microservicio implementado por la pareja y describa su funcionalidad principal.
 
----
+### Microservicios Identificados
+- **Microservicio de Certificación:** certifica que un estudiante a realizado un curso.
+- **Microservicio de Foro:** Foro en el cual los estudiantes pueden hablar.
+- **Microservicio de Cursos:** Gestión de cursos.(Implementado por nosotros)
+- **Microservicio de Estudiantes:** Gestión de los estudiantes.
+- **Microservicio de Valoración:** Permite a los estudiantes valorar los cursos.
+
 
 ## Customer Agreement
 Incluya el acuerdo del cliente, especificando los requisitos y criterios de aceptación de la aplicación.
@@ -25,53 +30,53 @@ Incluya el acuerdo del cliente, especificando los requisitos y criterios de acep
 ---
 
 ## Descripción del API REST del Microservicio
-Proporcione una descripción detallada del API REST para el microservicio implementado:
-
-### Endpoints
-- **[Método] /ruta**
-  - **Descripción:** Breve descripción del propósito del endpoint.
-  - **Parámetros de Entrada:**
-    - Parámetro 1: Descripción.
-    - Parámetro 2: Descripción.
-  - **Respuesta:**
-    - Código de respuesta: Descripción de la respuesta.
-
-(Repita para cada endpoint.)
 
 ---
 
 ## Justificación de los Requisitos del Microservicio
 Por cada requisito del microservicio, justifique cómo se ha conseguido, indicando detalles sobre el código y su ubicación:
 
-### Requisito 1
-- **Descripción del Requisito:** Breve descripción del requisito.
-- **Justificación:** Detalle sobre cómo se cumplió este requisito, incluyendo referencias a fragmentos de código, clases, o métodos específicos.
-  - Ubicación del código: `/ruta/del/archivo`
-  - Evidencia: Fragmento de código relevante.
+### Requisito 1: Listar Cursos
+- Este requisisto consiste en devolver todos los cursos creados.
+(Foto servicio)
+(Foto Controlador)
 
-### Requisito 2
-- **Descripción del Requisito:** Breve descripción del requisito.
-- **Justificación:** Detalle sobre cómo se cumplió este requisito, incluyendo referencias a fragmentos de código, clases, o métodos específicos.
-  - Ubicación del código: `/ruta/del/archivo`
-  - Evidencia: Fragmento de código relevante.
+### Requisito 1: Listar Cursos
+- Este requisisto consiste en devolver todos los cursos creados.
+(Foto servicio)
+(Foto Controlador)
 
-(Repita para cada requisito.)
+### Requisito 1: Listar Cursos
+- Este requisisto consiste en devolver todos los cursos creados.
+(Foto servicio)
+(Foto Controlador)
 
----
+### Requisito 2: Listar Cursos por Categoria
+- Este requisisto consiste en devolver todos los cursos que tienen una categoria en común dado un parámetro categoria.
+(Foto servicio)
+(Foto Controlador)
+
+### Requisito 3: Crear Cursos
+- Este requisisto consiste crear cursos comprobando que sea el administrador el que lo haga.
+(Foto servicio)
+(Foto Controlador)
+
+### Requisito 4: Actualizar Cursos
+- Este requisisto consiste en actualizar cursos comprobando que sea el administrador el que lo haga.
+(Foto servicio)
+(Foto Controlador)
+
+### Requisito 5: Actualizar valoración
+- Este requisito actualiza el atributo de valoración del curso cuyo id sea igual del parámetro de entrada.
+(Foto servicio)
+(Foto Controlador)
+
+### Requisito 6: Eliminar Cursos
+- Este requisisto consiste en eliminar cursos comprobando que sea el administrador el que lo haga.
+(Foto servicio)
+(Foto Controlador)
 
 ## Análisis de Esfuerzos
-Proporcione un análisis detallado de los esfuerzos dedicados por cada miembro del equipo:
-
-### Herramienta Utilizada
-Indique la herramienta de time tracking utilizada (ej.: Clockify, Toggl).
-
-### Tabla de Esfuerzos
-| Miembro         | Tarea                         | Horas Dedicadas | Comentarios               |
-|------------------|-------------------------------|-----------------|---------------------------|
-| Miembro 1       | Tarea específica              | X horas         | Comentario opcional       |
-| Miembro 2       | Tarea específica              | X horas         | Comentario opcional       |
-| **Total**       |                               | **Total Horas** |                           |
-
----
+(url del Clockfy)
 
 
