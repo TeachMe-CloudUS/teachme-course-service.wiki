@@ -71,7 +71,7 @@ En este método comprueba de nuevo que el formato del token sea correcto, poster
 Tras esto se llama a la función getUserRoleById en courseservice/src/main/java/us/cloud/teachme/courservice/service/Userservice donde obtnemos el rol del usuario obtenido.
 ![image](https://github.com/user-attachments/assets/5b4020ce-1b51-4a3e-b5ac-c573d8ebbb15)
 
-El método realiza una consulta al microservicio de autenticacin al método que devuelve el rol del usuario.
+El método realiza una consulta al microservicio de autenticacion al método que devuelve el rol del usuario.
 Si obtenemos el rol, en el controlador se comprueba que dicho rol es del administrador y procedemos a realizar la consulta de videos a través de la función searchVideos en courseservice/src/main/java/us/cloud/teachme/courservice/service/Videoservice.
 ![image](https://github.com/user-attachments/assets/80d61c22-3e02-4346-95ac-89ea884df7a3)
 
