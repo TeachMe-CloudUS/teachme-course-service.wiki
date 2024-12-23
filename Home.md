@@ -8,13 +8,12 @@ Por otro lado, respecto a las caracteristicas del microservicio avanzado se ha l
 - Implementar caché para que guarde los videos que busca para añadirlos al curso, por si se crea un curso el cual sea tenga un video en común.
 - Consumir API externa en nuestro caso la de Youtube
 - Implementar patrón circuit breaker, aplicado cuando se crea un curso, debido a que el método llama a la API de Youtube y mediante este patrón controlamos que si falla la API los usuarios no sigan mandado peticiones.
-
-
 ---
 
 ## Descripción de la Aplicación
-
+La descripción de nuestro microservicio esta disponible en swagger: http://localhost:8081/swagger-ui/index.html#/
 ## Descomposición en Microservicios
+
 
 ### Microservicios Identificados
 - **Microservicio de Certificación:** certifica que un estudiante a realizado un curso.
@@ -34,47 +33,73 @@ Incluya el acuerdo del cliente, especificando los requisitos y criterios de acep
 ---
 
 ## Justificación de los Requisitos del Microservicio
-Por cada requisito del microservicio, justifique cómo se ha conseguido, indicando detalles sobre el código y su ubicación:
+
+### Requisito 1: Entidad Curso
+- Definir la entidad curso con los atributos necesarios:
+
+![image](https://github.com/user-attachments/assets/293e8ad9-02ee-44ee-b76e-9480b1e9e9be)
+Este consta del nombre, descripción y categoria del curso con sus validaciones correspondientes, la fecha de creación y modificación, la duración, el nivel del mismo distinguiendose beginner, advance y professional, la lista de videos asociada a cada video donde se establece el titulo, descripción y url y finalmente la valoración.
 
 ### Requisito 1: Listar Cursos
-- Este requisisto consiste en devolver todos los cursos creados.
-(Foto servicio)
-(Foto Controlador)
+Este requisisto consiste en devolver todos los cursos creados.
 
-### Requisito 1: Listar Cursos
-- Este requisisto consiste en devolver todos los cursos creados.
-(Foto servicio)
-(Foto Controlador)
+![image](https://github.com/user-attachments/assets/37a17307-e599-4f54-a5a5-110c053ea2b4)
 
-### Requisito 1: Listar Cursos
-- Este requisisto consiste en devolver todos los cursos creados.
-(Foto servicio)
-(Foto Controlador)
+Esta imagen corresponde al método del controlador en la carpeta courseservice/src/main/java/us/cloud/teachme/courservice/controller/CourseController, que permite obtener todos los cursos al ejecutar "getAllCourse" el cual es una función del servicio CourseService alojado en courseservice/src/main/java/us/cloud/teachme/courservice/service/CourseService
+
+### Requisito 1: Listar Cursos por ID
+Este requisito consiste en devolver el curso cuyo id corresponda al pasado por parámetro.
+
+![image](https://github.com/user-attachments/assets/d552fd3a-fd5e-42c5-836f-15869b59241b)
+
+Esta imagen corresponde al método del controlador en la carpeta courseservice/src/main/java/us/cloud/teachme/courservice/controller/CourseController, que permite obtener el curso al ejecutar "getCourseByID" el cual es una función del servicio CourseService alojado en courseservice/src/main/java/us/cloud/teachme/courservice/service/CourseService
 
 ### Requisito 2: Listar Cursos por Categoria
-- Este requisisto consiste en devolver todos los cursos que tienen una categoria en común dado un parámetro categoria.
-(Foto servicio)
-(Foto Controlador)
+Este requisito consiste en devolver los cursos cuya categoría corresponda al pasado por parámetro.
+![image](https://github.com/user-attachments/assets/6306421f-3ba9-43f0-8450-f89dce04416a)
+
+Esta imagen corresponde al método del controlador en la carpeta courseservice/src/main/java/us/cloud/teachme/courservice/controller/CourseController, que permite obtener el curso al ejecutar "getCourseByCategory" el cual es una función del servicio CourseService alojado en courseservice/src/main/java/us/cloud/teachme/courservice/service/CourseService.
 
 ### Requisito 3: Crear Cursos
-- Este requisisto consiste crear cursos comprobando que sea el administrador el que lo haga.
-(Foto servicio)
-(Foto Controlador)
+Este requisito consiste crear cursos comprobando que sea el administrador el que lo haga.
+![image](https://github.com/user-attachments/assets/9d3685f8-c24a-478b-bf2a-32f16466847f)
+
+Esta imagen corresponde al método del controlador en la carpeta courseservice/src/main/java/us/cloud/teachme/courservice/controller/CourseController, que permite crear un curso si el usuario es administrador. Para ello en primer lugar elimina los espacios del token jwt pasado por parámetro y obtine el userid llamando al método extractUserId en la carpeta courseservice/src/main/java/us/cloud/teachme/courservice/service/Userservice
+![image](https://github.com/user-attachments/assets/d2863a04-e026-4a7c-bf52-82b4658e21e3)
+
+En este método comprueba de nuevo que el formato del token sea correcto, posteriormente descodifica el token y a partir del payload obtiene el userId
+Tras esto se llama a la función getUserRoleById en courseservice/src/main/java/us/cloud/teachme/courservice/service/Userservice donde obtnemos el rol del usuario obtenido.
+![image](https://github.com/user-attachments/assets/5b4020ce-1b51-4a3e-b5ac-c573d8ebbb15)
+
+El método realiza una consulta al microservicio de autenticacin al método que devuelve el rol del usuario.
+Si obtenemos el rol, en el controlador se comprueba que dicho rol es del administrador y procedemos a realizar la consulta de videos a través de la función searchVideos en courseservice/src/main/java/us/cloud/teachme/courservice/service/Videoservice.
+![image](https://github.com/user-attachments/assets/80d61c22-3e02-4346-95ac-89ea884df7a3)
+
+En este método se realiza una llamada a la API de Youtube para obtener los videos asociados a la descripción pasada por parámetro. Además como se puede observar, se ha implementado una cache para que si se realiza posteriormente una consulta de videos con una descripción relacionada ponga esos videos antes de llamar a la API.
+
+Si la llamada ha sido exitosa se obtine los video y se guarda el cursos con los atributos correctos.
+
+Si durante la ejecución de este método se produce un fallo, el patron circuit breaker entrará en acción devolviendo el mensaje de error necesario.
 
 ### Requisito 4: Actualizar Cursos
-- Este requisisto consiste en actualizar cursos comprobando que sea el administrador el que lo haga.
-(Foto servicio)
-(Foto Controlador)
+Este requisisto consiste en actualizar cursos comprobando que sea el administrador el que lo haga dado un ID.
+![image](https://github.com/user-attachments/assets/2f6b0387-2896-4b6b-ba90-4e07912f96ac)
+
+Esta imagen corresponde al método del controlador en la carpeta courseservice/src/main/java/us/cloud/teachme/courservice/controller/CourseController, que permite actualizar un curso si el usuario es administrador. El flujo es el mismo al de crear un curso donde se llama a los métodos para obtener el id de usurio y posteriormente obtener el rol y comprobar que es administrador.
+Si es administrador actualiza el curso con los atributos correctos.
 
 ### Requisito 5: Actualizar valoración
-- Este requisito actualiza el atributo de valoración del curso cuyo id sea igual del parámetro de entrada.
-(Foto servicio)
-(Foto Controlador)
+Este requisito actualiza el atributo de valoración del curso cuyo id sea igual del parámetro de entrada.
+![image](https://github.com/user-attachments/assets/60423d02-69c4-4fe8-806c-9ac7ce5fd994)
+
+Esta imagen corresponde al método del controlador en la carpeta courseservice/src/main/java/us/cloud/teachme/courservice/controller/CourseController, que permite actualizar la valoración de un curso. Este método está pensado que sea utilizado por el rating microserviceService
 
 ### Requisito 6: Eliminar Cursos
-- Este requisisto consiste en eliminar cursos comprobando que sea el administrador el que lo haga.
-(Foto servicio)
-(Foto Controlador)
+Este requisito consiste en eliminar cursos comprobando que sea el administrador el que lo haga dado un ID.
+![image](https://github.com/user-attachments/assets/b9688b86-d279-4f7d-bab9-dca6b005a908)
+
+Esta imagen corresponde al método del controlador en la carpeta courseservice/src/main/java/us/cloud/teachme/courservice/controller/CourseController, que permite eliminar un curso si el usuario es administrador. El flujo es el mismo al de crear un curso donde se llama a los métodos para obtener el id de usurio y posteriormente obtener el rol y comprobar que es administrador.
+Si es administrador elimina el cursos con los atributos correctos.
 
 ## Análisis de Esfuerzos
 (url del Clockfy)
