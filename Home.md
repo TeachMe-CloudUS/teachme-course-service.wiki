@@ -1,8 +1,8 @@
 # Informe de Proyecto
 
 ## Nivel de Acabado
-Nuestra aplicación consta de nivel básico de microservicio con todas las tareas que esta incluia, desde definir la api con sus validaciones, al despliegue, imagen docker y test.
-Por otro lado, respecto a las caracteristicas del microservicio avanzado se ha llevado a cabo:
+Nuestra aplicación consta de nivel básico de microservicio con todas las tareas que esta incluidas, desde definir la API con sus validaciones, al despliegue, imagen docker y test.
+Por otro lado, respecto a las características del microservicio avanzado se ha llevado a cabo:
 - Implementar un frontend con rutas y navegación. 
 - Implementar pruebas en la interfaz del usuario.
 - Implementar caché para que guarde los videos que busca para añadirlos al curso, por si se crea un curso el cual sea tenga un video en común.
@@ -18,13 +18,13 @@ La descripción de nuestro microservicio esta disponible en swagger: http://loca
 ### Microservicios Identificados
 - **Microservicio de Certificación:** certifica que un estudiante a realizado un curso.
 - **Microservicio de Foro:** Foro en el cual los estudiantes pueden hablar.
-- **Microservicio de Cursos:** Gestión de cursos.(Implementado por nosotros)
-- **Microservicio de Estudiantes:** Gestión de los estudiantes.
+- **Microservicio de Cursos:** Gestión de cursos que ofrece la aplicación(Implementado por nosotros)
+- **Microservicio de Estudiantes:** Gestión de los estudiantes logueados en la aplicación.
 - **Microservicio de Valoración:** Permite a los estudiantes valorar los cursos.
 
 
 ## Customer Agreement
-Incluya el acuerdo del cliente, especificando los requisitos y criterios de aceptación de la aplicación.
+Incluye el acuerdo del cliente, especificando los requisitos y criterios de aceptación de la aplicación.
 
 ---
 
@@ -61,7 +61,7 @@ Este requisito consiste en devolver los cursos cuya categoría corresponda al pa
 Esta imagen corresponde al método del controlador en la carpeta courseservice/src/main/java/us/cloud/teachme/courservice/controller/CourseController, que permite obtener el curso al ejecutar "getCourseByCategory" el cual es una función del servicio CourseService alojado en courseservice/src/main/java/us/cloud/teachme/courservice/service/CourseService.
 
 ### Requisito 3: Crear Cursos
-Este requisito consiste crear cursos comprobando que sea el administrador el que lo haga.
+Este requisito establece la necesidad de permitir la creación de nuevos cursos, asegurándose de que únicamente los administradores estén autorizados para realizar esta acción.
 ![image](https://github.com/user-attachments/assets/9d3685f8-c24a-478b-bf2a-32f16466847f)
 
 Esta imagen corresponde al método del controlador en la carpeta courseservice/src/main/java/us/cloud/teachme/courservice/controller/CourseController, que permite crear un curso si el usuario es administrador. Para ello en primer lugar elimina los espacios del token jwt pasado por parámetro y obtine el userid llamando al método extractUserId en la carpeta courseservice/src/main/java/us/cloud/teachme/courservice/service/Userservice
