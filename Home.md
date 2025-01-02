@@ -3,16 +3,16 @@
 ## Nivel de Acabado
 Nuestra aplicación consta de un nivel avanzado de microservicio, abarcando todas las tareas esenciales para su desarrollo y operación. A continuación se detallan los componentes y procesos clave que hemos implementado:
 
-## Definición de API
+### Definición de API
 Hemos definido una API RESTful utilizando Spring Boot, que incluye todas las rutas necesarias para interactuar con los recursos del servicio. Cada endpoint está documentado y validado para asegurar la integridad de los datos que se reciben y se envían.
 
-## Validaciones
+### Validaciones
 Implementamos validaciones en los controladores y servicios para garantizar que los datos de entrada cumplan con los requisitos esperados. Para ello, hemos anotaciones de validación de Spring y Hibernate Validator para asegurar que los datos sean correctos antes de procesarlos.
 
-## Imagen Docker
+### Imagen Docker
 Se ha llevado a cabo la creación de una imagen Docker de nuestra aplicación, lo que facilita su despliegue en cualquier entorno que soporte contenedores. Dicha imagen Docker incluye todas las dependencias necesarias para su arranque.
 
-## Test
+### Test
 Se han realizado pruebas unitarias y de integración para asegurar que cada componente de la aplicación funcione correctamente. Utilizamos frameworks de prueba como JUnit y Mockito para escribir y ejecutar nuestras pruebas. Además, hemos configurado pipelines de CI/CD para ejecutar las pruebas automáticamente en cada commit, asegurando que cualquier cambio en el código no rompa la funcionalidad existente.
 
 Por otro lado, respecto a las características del microservicio avanzado se ha llevado a cabo:
