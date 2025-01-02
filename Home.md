@@ -1,13 +1,28 @@
 # Informe de Proyecto
 
 ## Nivel de Acabado
-Nuestra aplicación consta de nivel básico de microservicio con todas las tareas que esta incluidas, desde definir la API con sus validaciones, al despliegue, imagen docker y test.
+Nuestra aplicación consta de un nivel avanzado de microservicio, abarcando todas las tareas esenciales para su desarrollo y operación. A continuación se detallan los componentes y procesos clave que hemos implementado:
+
+## Definición de API
+Hemos definido una API RESTful utilizando Spring Boot, que incluye todas las rutas necesarias para interactuar con los recursos del servicio. Cada endpoint está documentado y validado para asegurar la integridad de los datos que se reciben y se envían.
+
+## Validaciones
+Implementamos validaciones en los controladores y servicios para garantizar que los datos de entrada cumplan con los requisitos esperados. Para ello, hemos anotaciones de validación de Spring y Hibernate Validator para asegurar que los datos sean correctos antes de procesarlos.
+
+## Imagen Docker
+Se ha llevado a cabo la creación de una imagen Docker de nuestra aplicación, lo que facilita su despliegue en cualquier entorno que soporte contenedores. Dicha imagen Docker incluye todas las dependencias necesarias para su arranque.
+
+## Test
+Se han realizado pruebas unitarias y de integración para asegurar que cada componente de la aplicación funcione correctamente. Utilizamos frameworks de prueba como JUnit y Mockito para escribir y ejecutar nuestras pruebas. Además, hemos configurado pipelines de CI/CD para ejecutar las pruebas automáticamente en cada commit, asegurando que cualquier cambio en el código no rompa la funcionalidad existente.
+
 Por otro lado, respecto a las características del microservicio avanzado se ha llevado a cabo:
 - Implementar un frontend con rutas y navegación. 
 - Implementar pruebas en la interfaz del usuario.
 - Implementar caché para que guarde los videos que busca para añadirlos al curso, por si se crea un curso el cual sea tenga un video en común.
 - Consumir API externa en nuestro caso la de Youtube
-- Implementar patrón circuit breaker, aplicado cuando se crea un curso, debido a que el método llama a la API de Youtube y mediante este patrón controlamos que si falla la API los usuarios no sigan mandado peticiones.
+- Implementar patrón circuit breaker, aplicado cuando se crea un curso, debido a que el método llama a la API de Youtube y mediante este patrón controlamos que, si falla la API, los usuarios no sigan mandado peticiones.
+
+La justificación y explicación más en detalle de dichas características se encuentra más abajo en el apartado "Justificación de los Requisitos del Microservicio".
 ---
 
 ## Descripción de la Aplicación
@@ -105,6 +120,7 @@ Esta imagen corresponde al método del controlador en la carpeta courseservice/s
 Si es administrador elimina el cursos con los atributos correctos.
 
 ### Implementar un frontend con rutas y navegación
+
 En el archivo [routes.ts], ubicado en [routes.ts], hemos definido las rutas de la aplicación utilizando un enumerado llamado [AppRoute]. Este enumerado contiene todas las rutas importantes de la aplicación relacionada con nuestro microservicio de cursos, como la lista de cursos, los detalles de un curso específico, y más.
 
 ![image](https://github.com/user-attachments/assets/3433864f-dc51-4a64-a883-6c940db52d8d)
@@ -114,14 +130,18 @@ En el archivo App.tsx, hemos configurado las rutas utilizando React Router. Cada
 ![image](https://github.com/user-attachments/assets/4408c080-542c-4702-9a95-ebb2ea284d7b)
 
 ### Implementar cachés
-Hemos implementado un sistema de caché en nuestro servicio para mejorar el rendimiento y reducir la carga en las API externa de Youtube. 
-Para dicha implementación, hemos utilizado Caffeine, una biblioteca de caché en memoria para Java para la gestión de la caché. Esta implementación se puede encontrar en los archivos VideoService.java y CacheInspector.java, ubicados en el directorio /src/main/java/service.
+
+Hemos implementado un sistema de caché en nuestro servicio para mejorar el rendimiento y reducir la carga en las API externa de Youtube. Para dicha implementación, hemos utilizado Caffeine, una biblioteca de caché en memoria para Java para la gestión de la caché. 
+Esta implementación se puede encontrar en los archivos VideoService.java y CacheInspector.java, ubicados en el directorio /src/main/java/service.
+
 En VideoService.java hemos usado la anotación @Cacheable de Spring en un método llamado searchVideo de modo que nos permite almacenar en caché los resultados de las búsquedas de videos. 
 
 ![image](https://github.com/user-attachments/assets/c0fae90e-1ca9-450c-8743-66cd20ef29d1)
 
 Además, la caché se identifica con el nombre "videosCache" y utiliza el término de búsqueda como clave para asegurar que las búsquedas repetidas con el mismo término se sirvan desde la caché. Con esto se reduce el número de solicitudes a la API de Youtube lo que produce una mejora del rendimiento.
+
 ![image](https://github.com/user-attachments/assets/addb8114-88c6-4283-a628-e34cd59e94f5)
+
 Por otro lado, en el archivo CacheInspector.java hemos implementado un servicio que permite inspeccionar el contenido de las cachés. Este servicio utiliza CacheManager para acceder a las cachés configuradas en la aplicación.
 
 ![image](https://github.com/user-attachments/assets/388e9ca8-4c01-413c-a978-ca1467793225)
