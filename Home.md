@@ -98,6 +98,7 @@ Esta imagen corresponde al método del controlador en la carpeta courseservice/s
 
 #### Requisito 6: Eliminar Cursos
 Este requisito consiste en eliminar cursos comprobando que sea el administrador el que lo haga dado un ID.
+
 ![image](https://github.com/user-attachments/assets/b9688b86-d279-4f7d-bab9-dca6b005a908)
 
 Esta imagen corresponde al método del controlador en la carpeta courseservice/src/main/java/us/cloud/teachme/courservice/controller/CourseController, que permite eliminar un curso si el usuario es administrador. El flujo es el mismo al de crear un curso donde se llama a los métodos para obtener el id de usurio y posteriormente obtener el rol y comprobar que es administrador.
@@ -105,18 +106,24 @@ Si es administrador elimina el cursos con los atributos correctos.
 
 ### Implementar un frontend con rutas y navegación
 En el archivo [routes.ts], ubicado en [routes.ts], hemos definido las rutas de la aplicación utilizando un enumerado llamado [AppRoute]. Este enumerado contiene todas las rutas importantes de la aplicación relacionada con nuestro microservicio de cursos, como la lista de cursos, los detalles de un curso específico, y más.
+
 ![image](https://github.com/user-attachments/assets/3433864f-dc51-4a64-a883-6c940db52d8d)
+
 En el archivo App.tsx, hemos configurado las rutas utilizando React Router. Cada ruta está protegida por un componente ProtectedRoute que asegura que solo los usuarios autenticados puedan acceder a ciertas páginas, como las páginas de los cursos.
+
 ![image](https://github.com/user-attachments/assets/4408c080-542c-4702-9a95-ebb2ea284d7b)
 
 ### Implementar cachés
 Hemos implementado un sistema de caché en nuestro servicio para mejorar el rendimiento y reducir la carga en las API externa de Youtube. 
 Para dicha implementación, hemos utilizado Caffeine, una biblioteca de caché en memoria para Java para la gestión de la caché. Esta implementación se puede encontrar en los archivos VideoService.java y CacheInspector.java, ubicados en el directorio /src/main/java/service.
 En VideoService.java hemos usado la anotación @Cacheable de Spring en un método llamado searchVideo de modo que nos permite almacenar en caché los resultados de las búsquedas de videos. 
+
 ![image](https://github.com/user-attachments/assets/c0fae90e-1ca9-450c-8743-66cd20ef29d1)
+
 Además, la caché se identifica con el nombre "videosCache" y utiliza el término de búsqueda como clave para asegurar que las búsquedas repetidas con el mismo término se sirvan desde la caché. Con esto se reduce el número de solicitudes a la API de Youtube lo que produce una mejora del rendimiento.
 ![image](https://github.com/user-attachments/assets/addb8114-88c6-4283-a628-e34cd59e94f5)
 Por otro lado, en el archivo CacheInspector.java hemos implementado un servicio que permite inspeccionar el contenido de las cachés. Este servicio utiliza CacheManager para acceder a las cachés configuradas en la aplicación.
+
 ![image](https://github.com/user-attachments/assets/388e9ca8-4c01-413c-a978-ca1467793225)
 
 ### Consumir API externa
