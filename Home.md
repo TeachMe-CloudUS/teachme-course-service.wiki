@@ -34,33 +34,35 @@ Incluye el acuerdo del cliente, especificando los requisitos y criterios de acep
 
 ## Justificación de los Requisitos del Microservicio
 
-### Requisito 1: Entidad Curso
+### Funcionalidades básicas
+
+#### Requisito 1: Entidad Curso
 - Definir la entidad curso con los atributos necesarios:
 
 ![image](https://github.com/user-attachments/assets/293e8ad9-02ee-44ee-b76e-9480b1e9e9be)
 Este consta del nombre, descripción y categoria del curso con sus validaciones correspondientes, la fecha de creación y modificación, la duración, el nivel del mismo distinguiendose beginner, advance y professional, la lista de videos asociada a cada video donde se establece el titulo, descripción y url y finalmente la valoración.
 
-### Requisito 1: Listar Cursos
+#### Requisito 1: Listar Cursos
 Este requisisto consiste en devolver todos los cursos creados.
 
 ![image](https://github.com/user-attachments/assets/37a17307-e599-4f54-a5a5-110c053ea2b4)
 
 Esta imagen corresponde al método del controlador en la carpeta courseservice/src/main/java/us/cloud/teachme/courservice/controller/CourseController, que permite obtener todos los cursos al ejecutar "getAllCourse" el cual es una función del servicio CourseService alojado en courseservice/src/main/java/us/cloud/teachme/courservice/service/CourseService
 
-### Requisito 1: Listar Cursos por ID
+#### Requisito 1: Listar Cursos por ID
 Este requisito consiste en devolver el curso cuyo id corresponda al pasado por parámetro.
 
 ![image](https://github.com/user-attachments/assets/d552fd3a-fd5e-42c5-836f-15869b59241b)
 
 Esta imagen corresponde al método del controlador en la carpeta courseservice/src/main/java/us/cloud/teachme/courservice/controller/CourseController, que permite obtener el curso al ejecutar "getCourseByID" el cual es una función del servicio CourseService alojado en courseservice/src/main/java/us/cloud/teachme/courservice/service/CourseService
 
-### Requisito 2: Listar Cursos por Categoria
+#### Requisito 2: Listar Cursos por Categoria
 Este requisito consiste en devolver los cursos cuya categoría corresponda al pasado por parámetro.
 ![image](https://github.com/user-attachments/assets/6306421f-3ba9-43f0-8450-f89dce04416a)
 
 Esta imagen corresponde al método del controlador en la carpeta courseservice/src/main/java/us/cloud/teachme/courservice/controller/CourseController, que permite obtener el curso al ejecutar "getCourseByCategory" el cual es una función del servicio CourseService alojado en courseservice/src/main/java/us/cloud/teachme/courservice/service/CourseService.
 
-### Requisito 3: Crear Cursos
+#### Requisito 3: Crear Cursos
 Este requisito establece la necesidad de permitir la creación de nuevos cursos, asegurándose de que únicamente los administradores estén autorizados para realizar esta acción.
 ![image](https://github.com/user-attachments/assets/9d3685f8-c24a-478b-bf2a-32f16466847f)
 
@@ -81,25 +83,34 @@ Si la llamada ha sido exitosa se obtine los video y se guarda el cursos con los 
 
 Si durante la ejecución de este método se produce un fallo, el patron circuit breaker entrará en acción devolviendo el mensaje de error necesario.
 
-### Requisito 4: Actualizar Cursos
+#### Requisito 4: Actualizar Cursos
 Este requisisto consiste en actualizar cursos comprobando que sea el administrador el que lo haga dado un ID.
 ![image](https://github.com/user-attachments/assets/2f6b0387-2896-4b6b-ba90-4e07912f96ac)
 
 Esta imagen corresponde al método del controlador en la carpeta courseservice/src/main/java/us/cloud/teachme/courservice/controller/CourseController, que permite actualizar un curso si el usuario es administrador. El flujo es el mismo al de crear un curso donde se llama a los métodos para obtener el id de usurio y posteriormente obtener el rol y comprobar que es administrador.
 Si es administrador actualiza el curso con los atributos correctos.
 
-### Requisito 5: Actualizar valoración
+#### Requisito 5: Actualizar valoración
 Este requisito actualiza el atributo de valoración del curso cuyo id sea igual del parámetro de entrada.
 ![image](https://github.com/user-attachments/assets/60423d02-69c4-4fe8-806c-9ac7ce5fd994)
 
 Esta imagen corresponde al método del controlador en la carpeta courseservice/src/main/java/us/cloud/teachme/courservice/controller/CourseController, que permite actualizar la valoración de un curso. Este método está pensado que sea utilizado por el rating microserviceService
 
-### Requisito 6: Eliminar Cursos
+#### Requisito 6: Eliminar Cursos
 Este requisito consiste en eliminar cursos comprobando que sea el administrador el que lo haga dado un ID.
 ![image](https://github.com/user-attachments/assets/b9688b86-d279-4f7d-bab9-dca6b005a908)
 
 Esta imagen corresponde al método del controlador en la carpeta courseservice/src/main/java/us/cloud/teachme/courservice/controller/CourseController, que permite eliminar un curso si el usuario es administrador. El flujo es el mismo al de crear un curso donde se llama a los métodos para obtener el id de usurio y posteriormente obtener el rol y comprobar que es administrador.
 Si es administrador elimina el cursos con los atributos correctos.
+
+### Implementar un frontend con rutas y navegación
+![image](https://github.com/user-attachments/assets/3433864f-dc51-4a64-a883-6c940db52d8d)
+
+### Implementar cachés
+
+### Consumir API externa
+
+### Implementar el patrón "Circuit breaker"
 
 ## Análisis de Esfuerzos
 (url del Clockfy)
