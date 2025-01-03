@@ -85,8 +85,8 @@ El sistema se ha empaquetado utilizando Docker, permitiendo encapsular tanto las
 Para la orquestación de estos contenedores, se ha utilizado Kubernetes, que gestiona el escalado automático, el balanceo de carga y la alta disponibilidad de los microservicios. Kubernetes se encarga de distribuir los contenedores de forma eficiente a través de múltiples nodos y asegura que el sistema sea resistente a fallos, manteniendo el servicio en funcionamiento incluso si alguno de los contenedores falla o si se necesita un aumento de capacidad.
 Gracias a la integración de Kafka, Docker y Kubernetes, la infraestructura es capaz de manejar altos volúmenes de tráfico y solicitudes, mientras que mantiene una arquitectura flexible y escalable que se adapta rápidamente a las necesidades de la plataforma.
 
-##3.Microservicio Course-service
-###3.1 Descripción
+## 3.Microservicio Course-service
+### 3.1 Descripción
 El microservicio de **cursos** se encarga de gestionar los cursos disponibles en la aplicación. Este servicio centraliza la administración de los cursos a los que los usuarios pueden inscribirse. Además, permite a los usuarios acceder a los cursos, completarlos, y obtener un certificado que valide su progreso y conocimientos adquiridos.
 
 El course-service ofrece las siguientes funcionalidades:
