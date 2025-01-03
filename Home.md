@@ -86,7 +86,9 @@ Para la orquestación de estos contenedores, se ha utilizado Kubernetes, que ges
 Gracias a la integración de Kafka, Docker y Kubernetes, la infraestructura es capaz de manejar altos volúmenes de tráfico y solicitudes, mientras que mantiene una arquitectura flexible y escalable que se adapta rápidamente a las necesidades de la plataforma.
 
 ## 3.Microservicio Course-service
+
 ### 3.1 Descripción
+
 El microservicio de **cursos** se encarga de gestionar los cursos disponibles en la aplicación. Este servicio centraliza la administración de los cursos a los que los usuarios pueden inscribirse. Además, permite a los usuarios acceder a los cursos, completarlos, y obtener un certificado que valide su progreso y conocimientos adquiridos.
 
 El course-service ofrece las siguientes funcionalidades:
