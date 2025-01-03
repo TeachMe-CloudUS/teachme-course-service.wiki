@@ -122,7 +122,6 @@ Se ha implementado un sistema **CRUD** completo, que permite gestionar las valor
 **DELETE**: Permite realizar la eliminación de cursos por parte del administrador.
 
 
-
 #### Requisito 1: Entidad Curso
 - Definir la entidad curso con los atributos necesarios:
 
@@ -192,6 +191,44 @@ Este requisito consiste en eliminar cursos comprobando que sea el administrador 
 Esta imagen corresponde al método del controlador en la carpeta courseservice/src/main/java/us/cloud/teachme/courservice/controller/CourseController, que permite eliminar un curso si el usuario es administrador. El flujo es el mismo al de crear un curso donde se llama a los métodos para obtener el id de usurio y posteriormente obtener el rol y comprobar que es administrador.
 Si es administrador elimina el cursos con los atributos correctos.
 
+### La API debe tener un mecanismo de autenticación
+Se emplea un token que se valida mediante la API Gateway. A partir de este token, se obtiene el userId utilizando el método extractUserId(String token) localizado en el archivo \src\main\java\com\mongodb\starter\student\UserService.java. Con el userId extraído, se realizan verificaciones de seguridad para asegurar que unicamente el administrador sea que ejecuta las operaciones PUT, POST o DELETE .
+
+### Debe estar desplegado y ser accesible desde la nube
+Nuestro servicio ha sido desplegado utilizando Microsoft Dev Box, servicio de Azure para entornos de desarrollo que garantiza un rendimiento óptimo, escalabilidad y seguridad.
+
+### La API debe ser accesible en una dirección bien versionada
+La dirección del recurso es "/api/v1/courses".
+
+### Se debe tener una documentación de todas las operaciones de la API incluyendo las posibles peticiones y las respuestas recibidas. 
+
+Se ha utilizado Swagger para este punto. Como es uno de los requisitos avanzados se muestra su evidencia en dicho apartado.
+
+### Debe tener persistencia utilizando MongoDB u otra base de datos no SQL
+
+Se ha utilizado MongoDB Atlas como base de datos.
+
+### Deben validarse los datos antes de almacenarlos en la base de datos
+
+INDICAR COMO SE VALIDAN LOS DATOS
+
+### Se debe utilizar gestión del código fuente y mecanismos de integración continua
+Para la gestión del código, se ha hecho uso de un repositorio de github: **Teachme-CloudUS/teachme-course-service**. Además, se utiliza una estructura de ramas basada en GitFlow, que incluye las siguientes ramas: main, hotfix, release, develop y feat.
+
+![image](https://github.com/user-attachments/assets/a7c336a9-c420-4b42-a1c4-26091df89a23)
+
+Además, se emplea GitHub Actions para implementar la integración continua. Esto está configurado en la carpeta .github/workflows, donde se encuentran dos archivos: ci.yml.
+
+### Debe haber definida una imagen Docker del proyecto 
+En la raíz del proyecto se encuentra un archivo llamado Dockerfile. Este archivo de texto contiene una serie de instrucciones que Docker sigue para crear una imagen. Estas instrucciones definen el entorno necesario, las dependencias requeridas y los pasos específicos para ensamblar y configurar la aplicación dentro de un contenedor.
+
+### Pruebas de Componente para el Código del Backend
+Para asegurar la calidad y el correcto funcionamiento del código del backend, hemos implementado pruebas de componente. Estas pruebas se encuentran en las siguientes clases de pruebas unitarias: \src\test\java\us\cloud\teachme\courseservice\CourseComponentTest.java y
+\src\test\java\us\cloud\teachme\courseservice\CourseserviceApplicationTests.java
+En estas clases, hemos definido diversos métodos de prueba para verificar el comportamiento de las clases implementadas en diferentes escenarios, tanto positivos como negativos. Estas pruebas aseguran que cada componente del sistema funcione correctamente y maneje adecuadamente los casos de uso esperados y los errores.
+
+## Características avanzadas
+
 ### Implementar un frontend con rutas y navegación
 
 En el archivo [routes.ts], ubicado en [routes.ts], hemos definido las rutas de la aplicación utilizando un enumerado llamado [AppRoute]. Este enumerado contiene todas las rutas importantes de la aplicación relacionada con nuestro microservicio de cursos, como la lista de cursos, los detalles de un curso específico, y más.
@@ -220,6 +257,7 @@ Por otro lado, en el archivo CacheInspector.java hemos implementado un servicio 
 ![image](https://github.com/user-attachments/assets/388e9ca8-4c01-413c-a978-ca1467793225)
 
 ### Consumir API externa
+
 Hemos implementado el consumo de una API externa, que en nuestro caso ha sido la API de YouTube, para buscar y obtener videos relacionados con cada curso. Esta implementación se encuentra en el archivo [VideoService.java], ubicado en el directorio [service].
 
 En el archivo [VideoService.java], hemos utilizado WebClient de Spring para realizar solicitudes HTTP a la API de YouTube. Para ello, el WebClient se configura con la base URL de la API de YouTube (https://www.googleapis.com/youtube/v3) y se inyecta mediante el constructor de la clase [VideoService].
