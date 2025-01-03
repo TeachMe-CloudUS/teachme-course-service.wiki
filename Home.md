@@ -94,65 +94,32 @@ El microservicio de **cursos** se encarga de gestionar los cursos disponibles en
 El course-service ofrece las siguientes funcionalidades:
 
 **1. Listar los cursos**: Muestra a los usuarios un listado de todos los cursos disponibles en la plataforma, incluyendo detalles como el título, descripción, categoría, duración, nivel, y otros atributos clave.
+
 **2. Obtener cursos por categoría**: Filtra y muestra cursos según su categoría específica. Esto facilita al usuario la búsqueda de cursos que se relacionen con sus intereses.
+
 **3. Crear un curso**: El administrador puede agregar nuevos cursos a la plataforma, especificando toda la información necesaria como nombre, descripción, categoría, nivel y duración.
+
 **4. Actualizar un curso**: Permite al administrador la modificación de ciertos campos de un determinado curso, como duración, nivel y categoría.
+
 **5. Eliminar un curso**: Permite al administrador la eliminación de cursos para que no puedan ser accesibles para el usuario.
 
 En la lógica interna del microservicio se realiza una comunicación síncrona con otros módulos de la aplicación y está diseñado para integrarse en la arquitectura general de TeachMe, contribuyendo a la experiencia del usuario a la hora de proporcionar un servicio eficiente a la hora de que los usuarios puedan acceder y consumir los cursos disponibles en la aplicación.
 
-###
+### 3.2 Nivel de acabado y evidencias
 
-# Informe de Proyecto
+El nivel de acabado del **Course-service** está dirigido al nivel de hasta **9 puntos**, ya que se han desarrollado tanto las funcionalidades básicas como las características avanzadas definidas en los requisitos del proyecto.
 
-## Nivel de Acabado
-Nuestra aplicación consta de un nivel avanzado de microservicio, abarcando todas las tareas esenciales para su desarrollo y operación. A continuación se detallan los componentes y procesos clave que hemos implementado:
+**Funcionalidades básicas:**
 
-### Definición de API
-Hemos definido una API RESTful utilizando Spring Boot, que incluye todas las rutas necesarias para interactuar con los recursos del servicio. Cada endpoint está documentado y validado para asegurar la integridad de los datos que se reciben y se envían.
+Se ha implementado un sistema **CRUD** completo, que permite gestionar las valoraciones de manera eficiente:
 
-### Validaciones
-Implementamos validaciones en los controladores y servicios para garantizar que los datos de entrada cumplan con los requisitos esperados. Para ello, hemos utilizado anotaciones de validación de Spring y Hibernate Validator para asegurar que los datos sean correctos antes de procesarlos.
+**GET**: Permite consultar todos los cursos creados en la aplicación, así como obtener un curso específico mediante su identificador. También permite obtener un listado de cursos según la categoría especificada.
 
-### Imagen Docker
-Se ha llevado a cabo la creación de una imagen Docker de nuestra aplicación, lo que facilita su despliegue en cualquier entorno que soporte contenedores. Dicha imagen Docker incluye todas las dependencias necesarias para su arranque.
+**POST**: El administrador puede crear un nuevo curso indicando campos como nombre, descripción, categoría, duración y nivel. De manera automática se asignan los videos de youtube a ese curso.
 
-### Test
-Se han realizado pruebasde componente para asegurar que cada servicio de la aplicación funcione correctamente. Utilizamos frameworks de prueba como JUnit y Mockito para escribir y ejecutar nuestras pruebas. Además, hemos configurado pipelines de CI/CD para ejecutar las pruebas automáticamente en cada commit, asegurando que cualquier cambio en el código no rompa la funcionalidad existente.
+**UPDATE**: Permite al administrador actualizar un curso existente, ya sea para actualizar la categoría, duración y Level.
 
-Por otro lado, respecto a las características del microservicio avanzado se ha llevado a cabo:
-- Implementar un frontend con rutas y navegación. 
-- Implementar caché para que guarde los videos que busca para añadirlos al curso, por si se crea un curso el cual sea tenga un video en común.
-- Consumir API externa en nuestro caso la de Youtube
-- Implementar patrón circuit breaker, aplicado cuando se crea un curso, debido a que el método llama a la API de Youtube y mediante este patrón controlamos que, si falla la API, los usuarios no sigan mandado peticiones.
--Implementar un método de autenticación y autorización para comprobar que el usuario que realice nuestras peticiones sea administrador a través del token jwt, comprobando para ello si el rol es 'ADMIN'.
-
-La justificación y explicación más en detalle de dichas características se encuentra más abajo en el apartado "Justificación de los Requisitos del Microservicio".
----
-
-## Descripción de la Aplicación
-La descripción de nuestro microservicio esta disponible en swagger: http://localhost:8081/swagger-ui/index.html#/
-## Descomposición en Microservicios
-
-
-### Microservicios Identificados
-- **Microservicio de Certificación:** certifica que un estudiante a realizado un curso.
-- **Microservicio de Foro:** Foro en el cual los estudiantes pueden hablar.
-- **Microservicio de Cursos:** Gestión de cursos que ofrece la aplicación(Implementado por nosotros)
-- **Microservicio de Estudiantes:** Gestión de los estudiantes logueados en la aplicación.
-- **Microservicio de Valoración:** Permite a los estudiantes valorar los cursos.
-
-
-## Customer Agreement
-Incluye el acuerdo del cliente, especificando los requisitos y criterios de aceptación de la aplicación.
-
----
-
-## Descripción del API REST del Microservicio
-La descripción de nuestro microservicio esta disponible en swagger: http://localhost:8081/swagger-ui/index.html#/
----
-
-## Justificación de los Requisitos del Microservicio
+**DELETE**: Permite realizar la eliminación de cursos por parte del administrador.
 
 ### Funcionalidades básicas
 
@@ -274,5 +241,62 @@ Posteriormente se añade el @CircuitBreaker, como hemos visto anteriormente, en 
 Para la implementación del mecanismo de autenticación y autorización basado en JWT, hemos seguido el sistema utilizado en la creación, actualización y eliminación de cursos visto anteriormente. Explicandolo de nuevo de forma resumida, la idea es restringir el acceso a usuarios cuyo rol no sea administrador para ello realizamos un método para obtener el id del usuario autenticado, que esta encapsulado en el token jwt pasado por parámetro. Una vez obtenido el id, con otro método se obtine la información del usuario centrandonos en nuestro caso en el rol. Si el rol es ADMIN se le permite realizar la acción.
 ## Análisis de Esfuerzos
 (url del Clockfy)
+
+
+
+
+
+# Informe de Proyecto
+
+## Nivel de Acabado
+Nuestra aplicación consta de un nivel avanzado de microservicio, abarcando todas las tareas esenciales para su desarrollo y operación. A continuación se detallan los componentes y procesos clave que hemos implementado:
+
+### Definición de API
+Hemos definido una API RESTful utilizando Spring Boot, que incluye todas las rutas necesarias para interactuar con los recursos del servicio. Cada endpoint está documentado y validado para asegurar la integridad de los datos que se reciben y se envían.
+
+### Validaciones
+Implementamos validaciones en los controladores y servicios para garantizar que los datos de entrada cumplan con los requisitos esperados. Para ello, hemos utilizado anotaciones de validación de Spring y Hibernate Validator para asegurar que los datos sean correctos antes de procesarlos.
+
+### Imagen Docker
+Se ha llevado a cabo la creación de una imagen Docker de nuestra aplicación, lo que facilita su despliegue en cualquier entorno que soporte contenedores. Dicha imagen Docker incluye todas las dependencias necesarias para su arranque.
+
+### Test
+Se han realizado pruebasde componente para asegurar que cada servicio de la aplicación funcione correctamente. Utilizamos frameworks de prueba como JUnit y Mockito para escribir y ejecutar nuestras pruebas. Además, hemos configurado pipelines de CI/CD para ejecutar las pruebas automáticamente en cada commit, asegurando que cualquier cambio en el código no rompa la funcionalidad existente.
+
+Por otro lado, respecto a las características del microservicio avanzado se ha llevado a cabo:
+- Implementar un frontend con rutas y navegación. 
+- Implementar caché para que guarde los videos que busca para añadirlos al curso, por si se crea un curso el cual sea tenga un video en común.
+- Consumir API externa en nuestro caso la de Youtube
+- Implementar patrón circuit breaker, aplicado cuando se crea un curso, debido a que el método llama a la API de Youtube y mediante este patrón controlamos que, si falla la API, los usuarios no sigan mandado peticiones.
+-Implementar un método de autenticación y autorización para comprobar que el usuario que realice nuestras peticiones sea administrador a través del token jwt, comprobando para ello si el rol es 'ADMIN'.
+
+La justificación y explicación más en detalle de dichas características se encuentra más abajo en el apartado "Justificación de los Requisitos del Microservicio".
+---
+
+## Descripción de la Aplicación
+La descripción de nuestro microservicio esta disponible en swagger: http://localhost:8081/swagger-ui/index.html#/
+## Descomposición en Microservicios
+
+
+### Microservicios Identificados
+- **Microservicio de Certificación:** certifica que un estudiante a realizado un curso.
+- **Microservicio de Foro:** Foro en el cual los estudiantes pueden hablar.
+- **Microservicio de Cursos:** Gestión de cursos que ofrece la aplicación(Implementado por nosotros)
+- **Microservicio de Estudiantes:** Gestión de los estudiantes logueados en la aplicación.
+- **Microservicio de Valoración:** Permite a los estudiantes valorar los cursos.
+
+
+## Customer Agreement
+Incluye el acuerdo del cliente, especificando los requisitos y criterios de aceptación de la aplicación.
+
+---
+
+## Descripción del API REST del Microservicio
+La descripción de nuestro microservicio esta disponible en swagger: http://localhost:8081/swagger-ui/index.html#/
+---
+
+## Justificación de los Requisitos del Microservicio
+
+
 
 
