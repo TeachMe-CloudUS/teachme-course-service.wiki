@@ -71,7 +71,7 @@ El desarrollo del backend se ha realizado utilizando Spring Boot, un framework b
 
 Para la ejecución de pruebas en el backend, se han implementado tests unitarios y de integración utilizando JUnit, verificando el correcto funcionamiento de las operaciones CRUD y las interacciones con el sistema de colas de mensajes. Estas pruebas aseguran que los endpoints del backend cumplan con los requisitos establecidos y sean robustos ante diferentes escenarios.
 
-** Front-end**
+**Front-end**
 
 El desarrollo del frontend se ha realizado utilizando React, una biblioteca de JavaScript altamente eficiente para la construcción de interfaces de usuario interactivas y dinámicas. Para mejorar la experiencia de desarrollo y la calidad de la interfaz, se ha incorporado Chakra UI, una librería de componentes que facilita la creación de interfaces accesibles y consistentes. Chakra UI proporciona una amplia gama de componentes visuales personalizables, lo que ha permitido un desarrollo rápido y con un diseño limpio y coherente en toda la plataforma.
 El frontend se integra de manera centralizada, permitiendo la gestión de todos los microservicios a través de una interfaz común. La modularidad de React y Chakra UI facilita que la interfaz sea flexible y escalable, permitiendo fácilmente la inclusión de nuevas funcionalidades sin afectar la experiencia del usuario.
