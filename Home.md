@@ -7,20 +7,20 @@ Nuestra aplicación consta de un nivel avanzado de microservicio, abarcando toda
 Hemos definido una API RESTful utilizando Spring Boot, que incluye todas las rutas necesarias para interactuar con los recursos del servicio. Cada endpoint está documentado y validado para asegurar la integridad de los datos que se reciben y se envían.
 
 ### Validaciones
-Implementamos validaciones en los controladores y servicios para garantizar que los datos de entrada cumplan con los requisitos esperados. Para ello, hemos anotaciones de validación de Spring y Hibernate Validator para asegurar que los datos sean correctos antes de procesarlos.
+Implementamos validaciones en los controladores y servicios para garantizar que los datos de entrada cumplan con los requisitos esperados. Para ello, hemos utilizado anotaciones de validación de Spring y Hibernate Validator para asegurar que los datos sean correctos antes de procesarlos.
 
 ### Imagen Docker
 Se ha llevado a cabo la creación de una imagen Docker de nuestra aplicación, lo que facilita su despliegue en cualquier entorno que soporte contenedores. Dicha imagen Docker incluye todas las dependencias necesarias para su arranque.
 
 ### Test
-Se han realizado pruebas unitarias y de integración para asegurar que cada componente de la aplicación funcione correctamente. Utilizamos frameworks de prueba como JUnit y Mockito para escribir y ejecutar nuestras pruebas. Además, hemos configurado pipelines de CI/CD para ejecutar las pruebas automáticamente en cada commit, asegurando que cualquier cambio en el código no rompa la funcionalidad existente.
+Se han realizado pruebasde componente para asegurar que cada servicio de la aplicación funcione correctamente. Utilizamos frameworks de prueba como JUnit y Mockito para escribir y ejecutar nuestras pruebas. Además, hemos configurado pipelines de CI/CD para ejecutar las pruebas automáticamente en cada commit, asegurando que cualquier cambio en el código no rompa la funcionalidad existente.
 
 Por otro lado, respecto a las características del microservicio avanzado se ha llevado a cabo:
 - Implementar un frontend con rutas y navegación. 
-- Implementar pruebas en la interfaz del usuario.
 - Implementar caché para que guarde los videos que busca para añadirlos al curso, por si se crea un curso el cual sea tenga un video en común.
 - Consumir API externa en nuestro caso la de Youtube
 - Implementar patrón circuit breaker, aplicado cuando se crea un curso, debido a que el método llama a la API de Youtube y mediante este patrón controlamos que, si falla la API, los usuarios no sigan mandado peticiones.
+-Implementar un método de autenticación y autorización para comprobar que el usuario que realice nuestras peticiones sea administrador a través del token jwt, comprobando para ello si el rol es 'ADMIN'.
 
 La justificación y explicación más en detalle de dichas características se encuentra más abajo en el apartado "Justificación de los Requisitos del Microservicio".
 ---
@@ -44,7 +44,7 @@ Incluye el acuerdo del cliente, especificando los requisitos y criterios de acep
 ---
 
 ## Descripción del API REST del Microservicio
-
+La descripción de nuestro microservicio esta disponible en swagger: http://localhost:8081/swagger-ui/index.html#/
 ---
 
 ## Justificación de los Requisitos del Microservicio
@@ -64,21 +64,22 @@ Este requisisto consiste en devolver todos los cursos creados.
 
 Esta imagen corresponde al método del controlador en la carpeta courseservice/src/main/java/us/cloud/teachme/courservice/controller/CourseController, que permite obtener todos los cursos al ejecutar "getAllCourse" el cual es una función del servicio CourseService alojado en courseservice/src/main/java/us/cloud/teachme/courservice/service/CourseService
 
-#### Requisito 1: Listar Cursos por ID
+#### Requisito 2: Listar Cursos por ID
 Este requisito consiste en devolver el curso cuyo id corresponda al pasado por parámetro.
 
 ![image](https://github.com/user-attachments/assets/d552fd3a-fd5e-42c5-836f-15869b59241b)
 
 Esta imagen corresponde al método del controlador en la carpeta courseservice/src/main/java/us/cloud/teachme/courservice/controller/CourseController, que permite obtener el curso al ejecutar "getCourseByID" el cual es una función del servicio CourseService alojado en courseservice/src/main/java/us/cloud/teachme/courservice/service/CourseService
 
-#### Requisito 2: Listar Cursos por Categoria
+#### Requisito 3: Listar Cursos por Categoria
 Este requisito consiste en devolver los cursos cuya categoría corresponda al pasado por parámetro.
 ![image](https://github.com/user-attachments/assets/6306421f-3ba9-43f0-8450-f89dce04416a)
 
 Esta imagen corresponde al método del controlador en la carpeta courseservice/src/main/java/us/cloud/teachme/courservice/controller/CourseController, que permite obtener el curso al ejecutar "getCourseByCategory" el cual es una función del servicio CourseService alojado en courseservice/src/main/java/us/cloud/teachme/courservice/service/CourseService.
 
-#### Requisito 3: Crear Cursos
+#### Requisito 4: Crear Cursos
 Este requisito establece la necesidad de permitir la creación de nuevos cursos, asegurándose de que únicamente los administradores estén autorizados para realizar esta acción.
+
 ![image](https://github.com/user-attachments/assets/9d3685f8-c24a-478b-bf2a-32f16466847f)
 
 Esta imagen corresponde al método del controlador en la carpeta courseservice/src/main/java/us/cloud/teachme/courservice/controller/CourseController, que permite crear un curso si el usuario es administrador. Para ello en primer lugar elimina los espacios del token jwt pasado por parámetro y obtine el userid llamando al método extractUserId en la carpeta courseservice/src/main/java/us/cloud/teachme/courservice/service/Userservice
@@ -155,9 +156,17 @@ Dicha clave de la API de YouTube se obtiene de las propiedades de la aplicación
 ![image](https://github.com/user-attachments/assets/52467c05-9f1e-4786-9e79-33389a193111)
 
 ### Implementar el patrón "Circuit breaker"
+Para la implementación del Circuit breaker hemos hecho uso de paquete resilence4j, aplicado sobre el método de creación de cursos, para que actue en el caso de que la API de Youtube deje de funcionar. En primer lugar hemos especificado los atributos necesarios para configurarlo, desde el tiempo de ejecución del circuit breaker hasta el número de llamadas necesarias para su ejecución.
 
-### Implementar un mecanismo de autenticación basado en JWT
+![image](https://github.com/user-attachments/assets/9f006d9f-569c-4660-bac0-452670544aa1)
 
+Posteriormente se añade el @CircuitBreaker, como hemos visto anteriormente, en el controlador de creación de cursos y se añade el controllerFlashback dentro de courseservice/src/main/java/us/cloud/teachme/courservice/controller/CourseController, que en caso de activarse el circuit breaker aparecerá en pantalla un error indicando la activación del mismo y el motivo.
+
+![image](https://github.com/user-attachments/assets/55d350f0-defb-42a2-b4f6-4f943e05b551)
+
+### Implementar un mecanismo de autenticación y autorización basado en JWT
+
+Para la implementación del mecanismo de autenticación y autorización basado en JWT, hemos seguido el sistema utilizado en la creación, actualización y eliminación de cursos visto anteriormente. Explicandolo de nuevo de forma resumida, la idea es restringir el acceso a usuarios cuyo rol no sea administrador para ello realizamos un método para obtener el id del usuario autenticado, que esta encapsulado en el token jwt pasado por parámetro. Una vez obtenido el id, con otro método se obtine la información del usuario centrandonos en nuestro caso en el rol. Si el rol es ADMIN se le permite realizar la acción.
 ## Análisis de Esfuerzos
 (url del Clockfy)
 
