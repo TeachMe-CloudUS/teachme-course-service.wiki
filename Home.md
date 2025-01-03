@@ -109,7 +109,7 @@ En la lógica interna del microservicio se realiza una comunicación síncrona c
 
 El nivel de acabado del **Course-service** está dirigido al nivel de hasta **9 puntos**, ya que se han desarrollado tanto las funcionalidades básicas como las características avanzadas definidas en los requisitos del proyecto.
 
-**Funcionalidades básicas:**
+### Funcionalidades básicas
 
 Se ha implementado un sistema **CRUD** completo, que permite gestionar las valoraciones de manera eficiente:
 
@@ -121,7 +121,7 @@ Se ha implementado un sistema **CRUD** completo, que permite gestionar las valor
 
 **DELETE**: Permite realizar la eliminación de cursos por parte del administrador.
 
-### Funcionalidades básicas
+
 
 #### Requisito 1: Entidad Curso
 - Definir la entidad curso con los atributos necesarios:
