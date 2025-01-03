@@ -227,6 +227,20 @@ Para asegurar la calidad y el correcto funcionamiento del código del backend, h
 \src\test\java\us\cloud\teachme\courseservice\CourseserviceApplicationTests.java
 En estas clases, hemos definido diversos métodos de prueba para verificar el comportamiento de las clases implementadas en diferentes escenarios, tanto positivos como negativos. Estas pruebas aseguran que cada componente del sistema funcione correctamente y maneje adecuadamente los casos de uso esperados y los errores.
 
+### Pruebas de integración con la base de datos
+
+El archivo CourseServiceIntegrationTest.java
+
+ es una clase de prueba de integración que verifica el comportamiento del servicio de cursos en un entorno de prueba. Utiliza 
+
+Testcontainers
+
+ para proporcionar una instancia de MongoDB en contenedores, lo que permite realizar pruebas de integración con una base de datos real sin afectar la base de datos de producción. La clase está anotada con `@SpringBootTest` para cargar el contexto completo de la aplicación y `@ActiveProfiles("test")` para utilizar el perfil de configuración de pruebas. Se inyecta el repositorio de cursos (
+
+CourseRepository
+
+) para interactuar con la base de datos durante las pruebas. La clase contiene varios métodos de prueba que validan la creación, actualización, eliminación y búsqueda de cursos, asegurando que las operaciones de persistencia funcionen correctamente.
+
 ## Características avanzadas
 
 ### Implementar un frontend con rutas y navegación
