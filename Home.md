@@ -145,7 +145,7 @@ Gracias a la integración de Kafka, Docker y Kubernetes, la infraestructura es c
 
 ### 3.1 Descripción
 
-El microservicio de **cursos** se encarga de gestionar los cursos disponibles en la aplicación. Este servicio centraliza la administración de los cursos a los que los usuarios pueden inscribirse. Además, permite a los usuarios acceder a los cursos, completarlos, y obtener un certificado que valide su progreso y conocimientos adquiridos.
+**El microservicio de cursos** se encarga de gestionar los cursos disponibles en la aplicación. Este servicio centraliza la administración de los cursos a los que los usuarios pueden inscribirse. Además, permite a los usuarios acceder a los cursos, completarlos, y obtener un certificado que valide su progreso y conocimientos adquiridos.
 
 El course-service ofrece las siguientes funcionalidades:
 
