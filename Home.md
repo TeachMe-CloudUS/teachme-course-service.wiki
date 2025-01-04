@@ -259,7 +259,7 @@ Además, se emplea GitHub Actions para implementar la integración continua. Est
 En la raíz del proyecto se encuentra un archivo llamado Dockerfile. Este archivo de texto contiene una serie de instrucciones que Docker sigue para crear una imagen. Estas instrucciones definen el entorno necesario, las dependencias requeridas y los pasos específicos para ensamblar y configurar la aplicación dentro de un contenedor.
 
 <img src="https://github.com/user-attachments/assets/13230b3b-f6b2-4ccb-b73e-9ac560d50e42" alt="image" width="300">
-
+<img src="https://github.com/user-attachments/assets/5045c479-0c33-40cb-9987-2657451c208f" alt="image" width="300">
 
 #### Pruebas de Componente para el Código del Backend
 Para asegurar la calidad y el correcto funcionamiento del código del backend, hemos implementado pruebas de componente. Estas pruebas se encuentran en las siguientes clases de pruebas unitarias: \src\test\java\us\cloud\teachme\courseservice\CourseComponentTest.java y
