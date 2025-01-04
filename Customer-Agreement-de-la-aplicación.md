@@ -1,14 +1,14 @@
 # Customer Agreement de la aplicación
 
-**Introducción**
+## **Introducción**
 
 Este documento recoge todo lo relativo a los términos de uso del servicio que se ofrece con respecto al cliente, esto es, los términos del servicio, el plan de precios y el acuerdo de nivel de servicio (SLA) al que se compromete.
 
-**Términos del servicio**
+## **Términos del servicio**
 
 Estos términos de uso se regirán e interpretarán de acuerdo con las leyes de España, sin dar efecto a ningún principio de conflictos de ley.
 
-**Aceptación de uso**
+## **Aceptación de uso**
 
 Al acceder y utilizar TeachMe, usted acepta y está de acuerdo en quedar vinculado por los términos y condiciones de uso aquí presentados. Si no está de acuerdo con estos términos, no debe acceder ni usar TeachMe.
 
@@ -16,17 +16,17 @@ Usted se compromete a usar TeachMe únicamente con fines legales y de una manera
 
 TeachMe se reserva el derecho de modificar estos términos y condiciones en cualquier momento. El uso continuado de la página web después de dichas modificaciones constituirá su aceptación de los nuevos términos.
 
-**Términos y objetivos**
+## **Términos y objetivos**
 
 Los usuarios son personas que buscan aprender nuevas habilidades a través de los cursos proporcionados en la plataforma TeachMe. Todo el contenido proporcionado por la plataforma TeachMe, pertenece a este mismo.
 
 TeachMe actúa como una plataforma para enseñar a personas que buscan aprender cualidades de alto valor. No somos responsables de las acciones o comportamientos realizados por las personas de los cursos, ellas son las dueñas y responsables de sus acciones.
 
-**Política de privacidad**
+## **Política de privacidad**
 
 Esta política de privacidad se aplica a la página web TeachMe para dispositivos móviles que fue creada por TeachMe.SL (en adelante referida como "Proveedor de Servicios") como un servicio de Código Abierto.
 
-**Recopilación y uso de la información**
+## **Recopilación y uso de la información**
 
 La página web recopila información cuando la utilizas. Esta información puede incluir datos como:
 
@@ -47,41 +47,41 @@ El Proveedor de Servicios puede revelar Información Proporcionada por el Usuari
 - Cuando crean de buena fe que la divulgación es necesaria para proteger sus derechos, proteger tu seguridad o la seguridad de otros, investigar fraude, o responder a una solicitud del gobierno;
 - Con sus proveedores de servicios de confianza que trabajan en su nombre, no tienen un uso independiente de la información que les revelamos y han acordado adherirse a las reglas establecidas en esta declaración de privacidad.
 
-**Derechos de Cancelación de Suscripción**
+## **Derechos de Cancelación de Suscripción**
 
 Los usuarios tienen el derecho de cancelar su suscripción y detener la recopilación de información personal en cualquier momento mediante la eliminación de su cuenta. Para proceder, deberán enviar un correo a TeachMe09@gmail.com.
 Una vez completado este proceso, toda la información recopilada activamente cesará de inmediato. Sin embargo, ciertos datos podrán ser retenidos por el tiempo necesario para cumplir con obligaciones legales, resolver disputas o hacer cumplir los términos del acuerdo, conforme a lo establecido en nuestra Política de Privacidad.
 
-**Política de Retención de Datos**
+## **Política de Retención de Datos**
 
 El Proveedor de Servicios retendrá los datos proporcionados por el usuario mientras utilices la página web y por un tiempo razonable posterior. Si desea que eliminen los datos proporcionados por el usuario que ha proporcionado a través de la página web, puede contactar a la dirección TeachMe09@gmail.com y responderán en un tiempo razonable.
 
 
-**Niños**
+## **Niños**
 
 El Proveedor de Servicios no utiliza la página web para solicitar datos o hacer marketing a niños menores de 13 años.
 
 La página web no está dirigida a personas menores de 13 años. El Proveedor de Servicios no recopila de manera consciente información de identificación personal de niños menores de 13 años. En caso de que el Proveedor de Servicios descubra que un niño menor de 13 años ha proporcionado información personal, eliminarán esto inmediatamente de sus servidores. Si usted, como padre o tutor, es consciente de que su hijo ha proporcionado información personal, póngase en contacto con el Proveedor de Servicios (TeachMe09@gmail.com) para que puedan tomar las medidas necesarias.
 
-**Seguridad**
+## **Seguridad**
 
 El Proveedor de Servicios se preocupa por salvaguardar la confidencialidad de tu información. El Proveedor de Servicios proporciona salvaguardas físicas, electrónicas y procedimentales para proteger la información que procesa y mantiene.
 
-**Cambios**
+## **Cambios**
 
 Esta Política de Privacidad puede ser actualizada de vez en cuando por cualquier motivo. El Proveedor de Servicios le notificará cualquier cambio en la Política de Privacidad actualizando esta página con la nueva Política de Privacidad. Se le aconseja consultar esta Política de Privacidad regularmente por cualquier cambio, ya que el uso continuado se considera aprobación de todos los cambios.
 
 Esta política de privacidad es efectiva a partir del 1 de enero de 2025. 
 
-**Tu Consentimiento**
+## **Tu Consentimiento**
 
 Al utilizar la página web, estás dando tu consentimiento para el procesamiento de su información según se establece en esta Política de Privacidad, tanto ahora como enmendada por nosotros.
 
-**Contacto**
+## **Contacto**
 
 Si tiene alguna pregunta sobre privacidad mientras utiliza la página web, o tiene preguntas sobre las prácticas, por favor contacte con el Proveedor de Servicios por correo electrónico en TeachMe09@gmail.com.
 
-**Propiedad intelectual**
+## **Propiedad intelectual**
 
 Todo el contenido presente en TeachMe, incluidos, entre otros, textos, gráficos, logos, iconos, imágenes, clips de audio, descargas digitales, compilaciones de datos y software, es propiedad de TeachMe o se utiliza bajo licencia y está protegido por las leyes de propiedad intelectual y derechos de autor nacionales e internacionales. La compilación de todo el contenido en TeachMe es propiedad exclusiva de TeachMe y está protegida por las leyes de derechos de autor nacionales e internacionales.
 
@@ -89,7 +89,7 @@ Los usuarios se comprometen a respetar todos los derechos de propiedad intelectu
 
 TeachMe respeta la propiedad intelectual de otros. Si cree que su trabajo ha sido plagiado de una manera que constituye una infracción de derechos de autor, por favor póngase en contacto con nosotros.
 
-**Plan de precios**
+## **Plan de precios**
 
 Nuestro plan de precios abarca tres posibles opciones con incremento de acceso a funcionalidades según el plan que se desee contratar. Dichas opciones son:
 
@@ -129,7 +129,7 @@ Curso adicional: 2,99€/usuario/mes.
 
 ![pricing](https://github.com/user-attachments/assets/622fd076-3293-4375-ac39-800b126c0994)
 
-**Acuerdo de nivel de servicio (SLA)**
+## **Acuerdo de nivel de servicio (SLA)**
 
 _Introducción_
 
@@ -157,18 +157,18 @@ _Medición del Servicio_
 
 Los niveles de servicio serán medidos y reportados mensualmente por el Proveedor de Servicio mediante reportes de TeachMe. Los informes incluirán información sobre la disponibilidad del servicio, rendimiento del soporte técnico y cualquier incidente relevante.
 
-**Compensaciones**
+## **Compensaciones**
 
 En caso de que el Proveedor de Servicio no cumpla con los compromisos de nivel de servicio especificados, el Cliente será elegible para extensiones de suscripción gratuitas, descuentos, etc... Las solicitudes de compensación deben ser presentadas dentro de las 72 horas después de haber experimentado el problema.
 
-**Exclusiones**
+## **Exclusiones**
 
 Este SLA no aplica en circunstancias que estén fuera del control del Proveedor de Servicio, incluyendo, sin limitación, casos de fuerza mayor, acciones de terceros que no sean contratistas del Proveedor de Servicio, o uso indebido de la página web por parte del Cliente.
 
-**Modificaciones al SLA**
+## **Modificaciones al SLA**
 
 El Proveedor de Servicio se reserva el derecho de modificar los términos de este SLA notificando al Cliente con 7 días de anticipación. La continuación del uso del servicio después de dichas modificaciones constituirá la aceptación de los nuevos términos por parte del Cliente.
 
-**Jurisdicción y Ley Aplicable**
+## **Jurisdicción y Ley Aplicable**
 
 Este SLA se rige e interpreta de acuerdo con las leyes de España, sin dar efecto a los principios de conflictos de leyes.
