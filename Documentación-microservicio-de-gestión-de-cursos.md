@@ -1,7 +1,7 @@
 
 ## Microservicio Course-service
 
-### 4.1 Descripción
+### Descripción
 
 **El microservicio de cursos** se encarga de gestionar los cursos disponibles en la aplicación. Este servicio centraliza la administración de los cursos a los que los usuarios pueden inscribirse. Además, permite a los usuarios acceder a los cursos, completarlos, y obtener un certificado que valide su progreso y conocimientos adquiridos.
 
@@ -19,11 +19,11 @@ El course-service ofrece las siguientes funcionalidades:
 
 En la lógica interna del microservicio se realiza una comunicación síncrona con otros módulos de la aplicación y está diseñado para integrarse en la arquitectura general de TeachMe, contribuyendo a la experiencia del usuario a la hora de proporcionar un servicio eficiente a la hora de que los usuarios puedan acceder y consumir los cursos disponibles en la aplicación.
 
-### 4.2 Nivel de acabado y evidencias
+### Nivel de acabado y evidencias
 
 El nivel de acabado del **Course-service** está dirigido al nivel de hasta **9 puntos**, ya que se han desarrollado tanto las funcionalidades básicas como las características avanzadas definidas en los requisitos del proyecto.
 
-### Funcionalidades básicas
+#### Funcionalidades básicas
 
 Se ha implementado un sistema **CRUD** completo, que permite gestionar las valoraciones de manera eficiente:
 
