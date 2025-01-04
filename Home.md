@@ -231,7 +231,7 @@ Se ha utilizado MongoDB Atlas como base de datos.
 
 #### Deben validarse los datos antes de almacenarlos en la base de datos
 
-Para validar los datos hemos utilizados los paquetes de jakarta para establecer las reglas de negocio necesarias en la entidad.
+Para garantizar la integridad y consistencia de los datos, hemos utilizado los paquetes de Jakarta Validation para definir y aplicar las reglas de negocio directamente en las entidades del modelo. De este modo, nuestro servicio se asegura que los datos cumplen con los requisitos antes de proceder con su almacenamiento.
 
 ![image](https://github.com/user-attachments/assets/d14cbe28-e373-4adb-8e15-c065c7815521)
 
