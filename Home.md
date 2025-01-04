@@ -4,13 +4,18 @@
 
 ### 1.1 Objetivo del documento
 El objetivo de este documento es proporcionar una descripción integral de la aplicación desarrollada, detallando su funcionalidad, la arquitectura basada en microservicios, el nivel de acabado alcanzado y las evidencias que demuestran el cumplimiento de los requisitos establecidos.
+
 Este documento está dirigido a desarrolladores, arquitectos de software, gestores de proyectos y demás interesados que necesiten comprender el diseño, desarrollo e implementación de la aplicación, así como evaluar su estado actual y su alineación con los objetivos definidos.
+
 Además, busca servir como una guía técnica y de referencia que facilite la comprensión del sistema y la calificación del mismo.
 
 ### 1.2 Contexto
 En un mundo cada vez más competitivo y en constante evolución, la educación y la capacitación profesional desempeñan un papel crucial para la inserción laboral y el desarrollo personal. La falta de acceso a plataformas accesibles y centralizadas que ofrezcan cursos relevantes y certificados reconocidos representa un desafío significativo para muchas personas que buscan mejorar sus habilidades y posicionarse mejor en el mercado laboral.
+
 **TeachMe** surge como una solución innovadora para responder a esta necesidad, actuando como una plataforma de enseñanza en línea diseñada específicamente para personas interesadas en adquirir conocimientos y competencias mediante cursos. Su enfoque principal es brindar una experiencia educativa accesible y de calidad, con una oferta de cursos que incluye certificaciones profesionales que aumentan las oportunidades de inserción laboral.
+
 La plataforma está dirigida tanto a usuarios que desean aprender como a aquellos que buscan mejorar su empleabilidad a través de certificaciones reconocidas. Al ofrecer un espacio centralizado y estructurado, TeachMe facilita la conexión entre los estudiantes y los recursos educativos, contribuyendo al desarrollo profesional de sus usuarios y a la reducción de brechas educativas.
+
 Este contexto destaca la relevancia de TeachMe como una herramienta clave para enfrentar los retos actuales en el ámbito de la educación y la empleabilidad.
 
 ### 1.3 Resumen
@@ -102,16 +107,23 @@ Para la ejecución de pruebas en el backend, se han implementado tests unitarios
 
 #### **Front-end**
 
-El desarrollo del frontend se ha realizado utilizando React, una biblioteca de JavaScript altamente eficiente para la construcción de interfaces de usuario interactivas y dinámicas. Para mejorar la experiencia de desarrollo y la calidad de la interfaz, se ha incorporado Chakra UI, una librería de componentes que facilita la creación de interfaces accesibles y consistentes. Chakra UI proporciona una amplia gama de componentes visuales personalizables, lo que ha permitido un desarrollo rápido y con un diseño limpio y coherente en toda la plataforma.
+El desarrollo del frontend se ha realizado utilizando React, una biblioteca de JavaScript altamente eficiente para la construcción de interfaces de usuario interactivas y dinámicas.
+Para mejorar la experiencia de desarrollo y la calidad de la interfaz, se ha incorporado Chakra UI, una librería de componentes que facilita la creación de interfaces accesibles y consistentes. Chakra UI proporciona una amplia gama de componentes visuales personalizables, lo que ha permitido un desarrollo rápido y con un diseño limpio y coherente en toda la plataforma.
+
 El frontend se integra de manera centralizada, permitiendo la gestión de todos los microservicios a través de una interfaz común. La modularidad de React y Chakra UI facilita que la interfaz sea flexible y escalable, permitiendo fácilmente la inclusión de nuevas funcionalidades sin afectar la experiencia del usuario.
-El frontend interactúa con el backend a través de solicitudes API, garantizando una experiencia fluida y en tiempo real. Se han implementado optimizaciones de rendimiento, como el lazy loading, para asegurar que los tiempos de carga sean mínimos, incluso con una cantidad significativa de contenido en la plataforma.
+
+Además, el frontend interactúa con el backend a través de solicitudes API, garantizando una experiencia fluida y en tiempo real. Se han implementado optimizaciones de rendimiento, como el lazy loading, para asegurar que los tiempos de carga sean mínimos, incluso con una cantidad significativa de contenido en la plataforma.
 
 #### **Despliegue y comunicación**
 
 Para asegurar la comunicación eficiente entre los microservicios, se ha implementado Kafka, una plataforma de mensajería distribuida que permite el manejo de flujos de datos en tiempo real. Kafka se utiliza para asegurar una comunicación asíncrona, lo que garantiza que los microservicios puedan operar de forma independiente y escalable, sin depender de una respuesta inmediata. Este sistema de mensajería es ideal para manejar grandes volúmenes de datos y mantener la integridad del sistema bajo condiciones de alta carga.
+
 Por ejemplo, cuando un usuario completa un curso y se genera una valoración, Kafka asegura que el Rating-service reciba y procese esta información de manera eficiente, sin que el proceso de valoración afecte el rendimiento general de la plataforma. La mensajería asíncrona también mejora la fiabilidad, permitiendo que los mensajes se almacenen temporalmente en caso de que algún servicio esté inactivo, y sean procesados posteriormente.
+
 El sistema se ha empaquetado utilizando Docker, permitiendo encapsular tanto las aplicaciones del backend como del frontend junto con sus dependencias en contenedores ligeros y portables. Este enfoque facilita el proceso de despliegue, ya que cada componente del sistema puede ser ejecutado en cualquier entorno que soporte Docker, garantizando consistencia y simplificación en la infraestructura.
+
 Para la orquestación de estos contenedores, se ha utilizado Kubernetes, que gestiona el escalado automático, el balanceo de carga y la alta disponibilidad de los microservicios. Kubernetes se encarga de distribuir los contenedores de forma eficiente a través de múltiples nodos y asegura que el sistema sea resistente a fallos, manteniendo el servicio en funcionamiento incluso si alguno de los contenedores falla o si se necesita un aumento de capacidad.
+
 Gracias a la integración de Kafka, Docker y Kubernetes, la infraestructura es capaz de manejar altos volúmenes de tráfico y solicitudes, mientras que mantiene una arquitectura flexible y escalable que se adapta rápidamente a las necesidades de la plataforma.
 
 
