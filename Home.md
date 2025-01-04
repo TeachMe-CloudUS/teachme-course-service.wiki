@@ -35,7 +35,8 @@ Con estas funcionalidades, TeachMe se posiciona como una solución educativa int
 ### 2.1 Descripción general
 
 TeachMe es una plataforma online que busca facilitar el acceso a la educación de una forma sencilla y práctica, ayudando a los usuarios a aprender nuevas habilidades y mejorar profesionalmente. Con un diseño pensado para ser fácil de usar, ofrece una variedad de herramientas que hacen que el proceso de aprendizaje sea más accesible y atractivo.
-**Funcionalidades principales**
+
+###**Funcionalidades principales**
 
 **1. Gestión de Usuarios**
 Registro y Login: Los usuarios pueden crear una cuenta rápidamente usando su correo o redes sociales. Una vez registrados, pueden iniciar sesión y acceder a todo su contenido.
@@ -56,13 +57,12 @@ Cuando terminas un curso, recibes un certificado digital que puedes descargar y 
 **6. Opiniones y Recomendaciones**
 Valoraciones de Cursos: Los usuarios pueden puntuar y dejar comentarios sobre los cursos que han hecho, ayudando a otros a decidir cuáles son los mejores.
 
-**Usabilidad y Diseño**
+###**Usabilidad y Diseño**
 
 TeachMe está diseñada para que cualquiera pueda usarla sin complicaciones. La interfaz es intuitiva, con menús claros y opciones fáciles de entender. Además, se adapta perfectamente a cualquier dispositivo, ya sea un ordenador, una tablet o un móvil.
 
 
-
-**Público Objetivo**
+###**Público Objetivo**
 
 TeachMe está pensada para:
 
