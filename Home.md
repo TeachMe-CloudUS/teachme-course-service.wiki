@@ -210,7 +210,24 @@ Se ha utilizado MongoDB Atlas como base de datos.
 
 ### Deben validarse los datos antes de almacenarlos en la base de datos
 
-INDICAR COMO SE VALIDAN LOS DATOS
+Para validar los datos hemos utilizados los paquetes de jakarta para establecer las reglas de negocio necesarias en la entidad.
+
+![image](https://github.com/user-attachments/assets/d14cbe28-e373-4adb-8e15-c065c7815521)
+
+En nuestro caso hemos establecido que tanto el nombre, descripción, categoria, duración y nivel sean obligatorios. Además tanto para el name y la descripción hemos limitado su numero de caractares.
+
+Por otro lado, para comprobar que los datos introduccidos en el controller sean validos hemos utilizado la anotación @Valid que proporciona jakarta que devuelve una excepción si los datos introduccidos no cumple con las reglas anteriores.
+
+![image](https://github.com/user-attachments/assets/09afc4c8-9fd2-4e23-96b9-72ebe8428462)
+
+Esta imagen en un ejemplo de la utilización del el @Valid en el método de actualización de cursos del controller.
+
+También hemos especificado dentro del service de creación de cursos, la comprobación de que un curso no se pueda crear si hay otro con el mismo nombre.
+
+![image](https://github.com/user-attachments/assets/5afe36f6-1d2e-4f0c-82b7-626c2ee3c6b1)
+
+
+
 
 ### Se debe utilizar gestión del código fuente y mecanismos de integración continua
 Para la gestión del código, se ha hecho uso de un repositorio de github: **Teachme-CloudUS/teachme-course-service**. Además, se utiliza una estructura de ramas basada en GitFlow, que incluye las siguientes ramas: main, hotfix, release, develop y feat.
