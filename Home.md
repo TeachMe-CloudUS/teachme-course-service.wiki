@@ -36,7 +36,7 @@ Con estas funcionalidades, TeachMe se posiciona como una solución educativa int
 
 TeachMe es una plataforma online que busca facilitar el acceso a la educación de una forma sencilla y práctica, ayudando a los usuarios a aprender nuevas habilidades y mejorar profesionalmente. Con un diseño pensado para ser fácil de usar, ofrece una variedad de herramientas que hacen que el proceso de aprendizaje sea más accesible y atractivo.
 
-### **Funcionalidades principales**
+#### **Funcionalidades principales**
 
 **1. Gestión de Usuarios**
 Registro y Login: Los usuarios pueden crear una cuenta rápidamente usando su correo o redes sociales. Una vez registrados, pueden iniciar sesión y acceder a todo su contenido.
@@ -57,12 +57,12 @@ Cuando terminas un curso, recibes un certificado digital que puedes descargar y 
 **6. Opiniones y Recomendaciones**
 Valoraciones de Cursos: Los usuarios pueden puntuar y dejar comentarios sobre los cursos que han hecho, ayudando a otros a decidir cuáles son los mejores.
 
-### **Usabilidad y Diseño**
+#### **Usabilidad y Diseño**
 
 TeachMe está diseñada para que cualquiera pueda usarla sin complicaciones. La interfaz es intuitiva, con menús claros y opciones fáciles de entender. Además, se adapta perfectamente a cualquier dispositivo, ya sea un ordenador, una tablet o un móvil.
 
 
-### **Público Objetivo**
+#### **Público Objetivo**
 
 TeachMe está pensada para:
 
@@ -83,23 +83,23 @@ La app está construida con una arquitectura de microservicios. Este es un estil
 
 ### 2.3 Tecnología
 
-**Base de datos**
+#### **Base de datos**
 
 La persistencia de los datos se ha gestionado con **MongoDB Atlas**, una base de datos NoSQL alojada en la nube que garantiza escalabilidad, alta disponibilidad y un rendimiento óptimo para almacenar información como valoraciones de cursos, usuarios y estadísticas. Su modelo de documentos es ideal para manejar datos no estructurados de forma flexible y eficiente.
 
-**Back-end**
+#### **Back-end**
 
 El desarrollo del backend se ha realizado utilizando Spring Boot, un framework basado en Java que facilita la creación de microservicios escalables y eficientes. El uso de Maven como gestor de dependencias ha permitido una configuración modular y la integración de bibliotecas necesarias para el desarrollo del proyecto.
 
 Para la ejecución de pruebas en el backend, se han implementado tests unitarios y de integración utilizando JUnit, verificando el correcto funcionamiento de las operaciones CRUD y las interacciones con el sistema de colas de mensajes. Estas pruebas aseguran que los endpoints del backend cumplan con los requisitos establecidos y sean robustos ante diferentes escenarios.
 
-**Front-end**
+#### **Front-end**
 
 El desarrollo del frontend se ha realizado utilizando React, una biblioteca de JavaScript altamente eficiente para la construcción de interfaces de usuario interactivas y dinámicas. Para mejorar la experiencia de desarrollo y la calidad de la interfaz, se ha incorporado Chakra UI, una librería de componentes que facilita la creación de interfaces accesibles y consistentes. Chakra UI proporciona una amplia gama de componentes visuales personalizables, lo que ha permitido un desarrollo rápido y con un diseño limpio y coherente en toda la plataforma.
 El frontend se integra de manera centralizada, permitiendo la gestión de todos los microservicios a través de una interfaz común. La modularidad de React y Chakra UI facilita que la interfaz sea flexible y escalable, permitiendo fácilmente la inclusión de nuevas funcionalidades sin afectar la experiencia del usuario.
 El frontend interactúa con el backend a través de solicitudes API, garantizando una experiencia fluida y en tiempo real. Se han implementado optimizaciones de rendimiento, como el lazy loading, para asegurar que los tiempos de carga sean mínimos, incluso con una cantidad significativa de contenido en la plataforma.
 
-**Despliegue y comunicación**
+#### **Despliegue y comunicación**
 
 Para asegurar la comunicación eficiente entre los microservicios, se ha implementado Kafka, una plataforma de mensajería distribuida que permite el manejo de flujos de datos en tiempo real. Kafka se utiliza para asegurar una comunicación asíncrona, lo que garantiza que los microservicios puedan operar de forma independiente y escalable, sin depender de una respuesta inmediata. Este sistema de mensajería es ideal para manejar grandes volúmenes de datos y mantener la integridad del sistema bajo condiciones de alta carga.
 Por ejemplo, cuando un usuario completa un curso y se genera una valoración, Kafka asegura que el Rating-service reciba y procese esta información de manera eficiente, sin que el proceso de valoración afecte el rendimiento general de la plataforma. La mensajería asíncrona también mejora la fiabilidad, permitiendo que los mensajes se almacenen temporalmente en caso de que algún servicio esté inactivo, y sean procesados posteriormente.
