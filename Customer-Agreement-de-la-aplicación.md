@@ -95,7 +95,7 @@ Nuestro plan de precios abarca tres posibles opciones con incremento de acceso a
 
 Usuario (alumno):
 
-Básico
+**Básico**
 
 - Acceso a 1 curso.
 - Límite de 1 acceso diario.
@@ -106,7 +106,7 @@ Básico
 - Acceso al foro para la comunidad de estudiantes.
 
 
-Avanzado (Gold)
+**Avanzado (Gold)**
 
 - Todas las características del plan Básico.
 - Acceso a 3 cursos.
@@ -114,7 +114,8 @@ Avanzado (Gold)
 - Prioridad de soporte: media.
 - Acceso a cursos avanzados.
 - Acceso a la obtención de títulos certificados.
-Profesional (Platinum)
+
+**Profesional (Platinum)**
 
 - Todas las características del plan Avanzado.
 - Acceso a 5 cursos.
@@ -122,7 +123,7 @@ Profesional (Platinum)
 - Prioridad de soporte: alta.
 - Acceso a cursos certificados.
 
-Extra:
+* Extra:
 
 Curso adicional: 2,99€/usuario/mes.
 
