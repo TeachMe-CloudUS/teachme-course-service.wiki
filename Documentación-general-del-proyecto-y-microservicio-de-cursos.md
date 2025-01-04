@@ -127,7 +127,7 @@ Para la orquestación de estos contenedores, se ha utilizado Kubernetes, que ges
 Gracias a la integración de Kafka, Docker y Kubernetes, la infraestructura es capaz de manejar altos volúmenes de tráfico y solicitudes, mientras que mantiene una arquitectura flexible y escalable que se adapta rápidamente a las necesidades de la plataforma.
 
 
-### 2.4 Microservicios Identificados
+### 2.4 Descomposición en microservicios
 - **Microservicio de Certificación:** Servicio encargado de gestionar los certificados que deben ser otorgados a los estudiantes por finalizar los cursos. Microservicio integrado por Jules y Lydia Payer.
 
 - **Microservicio de Foro:** Microservicio encargado de la gestión del foro asociado a cada curso en el cual los estudiantes pueden hablar. Microservicio integrado por Marta Reyes López.
@@ -140,10 +140,11 @@ Gracias a la integración de Kafka, Docker y Kubernetes, la infraestructura es c
 
 - **Microservicio de Rating:** Microservicio encargado de la gestión de las valoraciones que dan los estudiantes sobre los cursos. Microservicio integrado por Daniel Molina Torres y Lucía Pérez Romero.
 
-
 ## 3.Microservicio Course-service
 
-### 3.1 Descripción
+## 4.Microservicio Course-service
+
+### 4.1 Descripción
 
 **El microservicio de cursos** se encarga de gestionar los cursos disponibles en la aplicación. Este servicio centraliza la administración de los cursos a los que los usuarios pueden inscribirse. Además, permite a los usuarios acceder a los cursos, completarlos, y obtener un certificado que valide su progreso y conocimientos adquiridos.
 
@@ -161,7 +162,7 @@ El course-service ofrece las siguientes funcionalidades:
 
 En la lógica interna del microservicio se realiza una comunicación síncrona con otros módulos de la aplicación y está diseñado para integrarse en la arquitectura general de TeachMe, contribuyendo a la experiencia del usuario a la hora de proporcionar un servicio eficiente a la hora de que los usuarios puedan acceder y consumir los cursos disponibles en la aplicación.
 
-### 3.2 Nivel de acabado y evidencias
+### 4.2 Nivel de acabado y evidencias
 
 El nivel de acabado del **Course-service** está dirigido al nivel de hasta **9 puntos**, ya que se han desarrollado tanto las funcionalidades básicas como las características avanzadas definidas en los requisitos del proyecto.
 
