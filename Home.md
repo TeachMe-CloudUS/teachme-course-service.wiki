@@ -149,15 +149,15 @@ Gracias a la integración de Kafka, Docker y Kubernetes, la infraestructura es c
 
 El course-service ofrece las siguientes funcionalidades:
 
-**1. Listar los cursos**: Muestra a los usuarios un listado de todos los cursos disponibles en la plataforma, incluyendo detalles como el título, descripción, categoría, duración, nivel, y otros atributos clave.
+1. **Listar los cursos**: Muestra a los usuarios un listado de todos los cursos disponibles en la plataforma, incluyendo detalles como el título, descripción, categoría, duración, nivel, y otros atributos clave.
 
-**2. Obtener cursos por categoría**: Filtra y muestra cursos según su categoría específica. Esto facilita al usuario la búsqueda de cursos que se relacionen con sus intereses.
+2. **Obtener cursos por categoría**: Filtra y muestra cursos según su categoría específica. Esto facilita al usuario la búsqueda de cursos que se relacionen con sus intereses.
 
-**3. Crear un curso**: El administrador puede agregar nuevos cursos a la plataforma, especificando toda la información necesaria como nombre, descripción, categoría, nivel y duración.
+3. **Crear un curso**: El administrador puede agregar nuevos cursos a la plataforma, especificando toda la información necesaria como nombre, descripción, categoría, nivel y duración.
 
-**4. Actualizar un curso**: Permite al administrador la modificación de ciertos campos de un determinado curso, como duración, nivel y categoría.
+4. **Actualizar un curso**: Permite al administrador la modificación de ciertos campos de un determinado curso, como duración, nivel y categoría.
 
-**5. Eliminar un curso**: Permite al administrador la eliminación de cursos para que no puedan ser accesibles para el usuario.
+5. **Eliminar un curso**: Permite al administrador la eliminación de cursos para que no puedan ser accesibles para el usuario.
 
 En la lógica interna del microservicio se realiza una comunicación síncrona con otros módulos de la aplicación y está diseñado para integrarse en la arquitectura general de TeachMe, contribuyendo a la experiencia del usuario a la hora de proporcionar un servicio eficiente a la hora de que los usuarios puedan acceder y consumir los cursos disponibles en la aplicación.
 
@@ -169,13 +169,13 @@ El nivel de acabado del **Course-service** está dirigido al nivel de hasta **9 
 
 Se ha implementado un sistema **CRUD** completo, que permite gestionar las valoraciones de manera eficiente:
 
-**GET**: Permite consultar todos los cursos creados en la aplicación, así como obtener un curso específico mediante su identificador. También permite obtener un listado de cursos según la categoría especificada.
+* **GET**: Permite consultar todos los cursos creados en la aplicación, así como obtener un curso específico mediante su identificador. También permite obtener un listado de cursos según la categoría especificada.
 
-**POST**: El administrador puede crear un nuevo curso indicando campos como nombre, descripción, categoría, duración y nivel. De manera automática se asignan los videos de youtube a ese curso.
+* **POST**: El administrador puede crear un nuevo curso indicando campos como nombre, descripción, categoría, duración y nivel. De manera automática se asignan los videos de youtube a ese curso.
 
-**UPDATE**: Permite al administrador actualizar un curso existente, ya sea para actualizar la categoría, duración y Level.
+* **UPDATE**: Permite al administrador actualizar un curso existente, ya sea para actualizar la categoría, duración y Level.
 
-**DELETE**: Permite realizar la eliminación de cursos por parte del administrador.
+* **DELETE**: Permite realizar la eliminación de cursos por parte del administrador.
 
 ### Justificación funcionalidades básicas del microservicio
 
