@@ -169,79 +169,86 @@ En el archivo [level.java](https://github.com/TeachMe-CloudUS/teachme-course-ser
 
 ![image](https://github.com/user-attachments/assets/0badd6a4-2b01-425f-83f6-bdf9e5af50c6)
 
-Por último, en [Video.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/model/Video.java) se define la entidad Video, que incluye los campos que componen un video dentro del curso, tales como: ID, titulo, descripción y url.
+Por último, en [Video.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/model/Video.java) se define la entidad Video, que incluye los campos que componen un video dentro del curso, tales como: ID, titulo, descripción y URL.
 
 ![image](https://github.com/user-attachments/assets/700c266b-00b1-46de-8a1e-6c63afef9906)
 
 #### Funcionalidad 1: Listar Cursos
-Este requisisto consiste en devolver todos los cursos creados.
+Este requisito consiste en devolver todos los cursos creados.
 
 ![image](https://github.com/user-attachments/assets/37a17307-e599-4f54-a5a5-110c053ea2b4)
 
-Esta imagen corresponde al método del controlador en la carpeta courseservice/src/main/java/us/cloud/teachme/courservice/controller/CourseController, que permite obtener todos los cursos al ejecutar "getAllCourse" el cual es una función del servicio CourseService alojado en courseservice/src/main/java/us/cloud/teachme/courservice/service/CourseService
+Esta imagen corresponde al método del controlador en la carpeta [CourseController](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/controller/CourseController.java), que permite obtener todos los cursos al ejecutar "getAllCourse" el cual es una función del servicio CourseService alojado en [CourseService](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/service/CourseService.java).
 
 #### Funcionalidad 2: Listar Cursos por ID
 Este requisito consiste en devolver el curso cuyo id corresponda al pasado por parámetro.
 
 ![image](https://github.com/user-attachments/assets/d552fd3a-fd5e-42c5-836f-15869b59241b)
 
-Esta imagen corresponde al método del controlador en la carpeta courseservice/src/main/java/us/cloud/teachme/courservice/controller/CourseController, que permite obtener el curso al ejecutar "getCourseByID" el cual es una función del servicio CourseService alojado en courseservice/src/main/java/us/cloud/teachme/courservice/service/CourseService
+Esta imagen corresponde al método del controlador en la carpeta [CourseController](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/controller/CourseController.java), que permite obtener el curso al ejecutar "getCourseByID" el cual es una función del servicio CourseService alojado en [CourseService](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/service/CourseService.java).
 
 #### Funcionalidad 3: Listar Cursos por Categoria
 Este requisito consiste en devolver los cursos cuya categoría corresponda al pasado por parámetro.
 ![image](https://github.com/user-attachments/assets/6306421f-3ba9-43f0-8450-f89dce04416a)
 
-Esta imagen corresponde al método del controlador en la carpeta courseservice/src/main/java/us/cloud/teachme/courservice/controller/CourseController, que permite obtener el curso al ejecutar "getCourseByCategory" el cual es una función del servicio CourseService alojado en courseservice/src/main/java/us/cloud/teachme/courservice/service/CourseService.
+Esta imagen corresponde al método del controlador en la carpeta [CourseController.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/controller/CourseController.java), que permite obtener el curso al ejecutar "getCourseByCategory" el cual es una función del servicio CourseService alojado en [CourseService.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/service/CourseService.java).
 
 #### Funcionalidad 4: Crear Cursos
 Este requisito establece la necesidad de permitir la creación de nuevos cursos, asegurándose de que únicamente los administradores estén autorizados para realizar esta acción.
 
 ![image](https://github.com/user-attachments/assets/9d3685f8-c24a-478b-bf2a-32f16466847f)
 
-Esta imagen corresponde al método del controlador en la carpeta courseservice/src/main/java/us/cloud/teachme/courservice/controller/CourseController, que permite crear un curso si el usuario es administrador. Para ello en primer lugar elimina los espacios del token jwt pasado por parámetro y obtine el userid llamando al método extractUserId en la carpeta courseservice/src/main/java/us/cloud/teachme/courservice/service/Userservice
+Esta imagen corresponde al método del controlador en la carpeta [CourseController](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/controller/CourseController.java), que permite crear un curso si el usuario es administrador. Para ello en primer lugar elimina los espacios del token jwt pasado por parámetro y obtine el userid llamando al método extractUserId en la carpeta [/courservice/service/Userservice.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/service/UserService.java)
+
 ![image](https://github.com/user-attachments/assets/d2863a04-e026-4a7c-bf52-82b4658e21e3)
 
 En este método comprueba de nuevo que el formato del token sea correcto, posteriormente descodifica el token y a partir del payload obtiene el userId
-Tras esto se llama a la función getUserRoleById en courseservice/src/main/java/us/cloud/teachme/courservice/service/Userservice donde obtnemos el rol del usuario obtenido.
+Tras esto se llama a la función getUserRoleById en [/courservice/service/Userservice.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/service/UserService.java) donde obtenemos el rol del usuario obtenido.
+
 ![image](https://github.com/user-attachments/assets/5b4020ce-1b51-4a3e-b5ac-c573d8ebbb15)
 
-El método realiza una consulta al microservicio de autenticacion al método que devuelve el rol del usuario.
-Si obtenemos el rol, en el controlador se comprueba que dicho rol es del administrador y procedemos a realizar la consulta de videos a través de la función searchVideos en courseservice/src/main/java/us/cloud/teachme/courservice/service/Videoservice.
+El método realiza una consulta al microservicio de autenticación al método que devuelve el rol del usuario.
+Si obtenemos el rol, el controlador comprueba que dicho rol es del administrador y procedemos a realizar la consulta de videos a través de la función searchVideos en [Videoservice](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/service/VideoService.java).
+
 ![image](https://github.com/user-attachments/assets/80d61c22-3e02-4346-95ac-89ea884df7a3)
 
 En este método se realiza una llamada a la API de Youtube para obtener los videos asociados a la descripción pasada por parámetro. Además como se puede observar, se ha implementado una cache para que si se realiza posteriormente una consulta de videos con una descripción relacionada ponga esos videos antes de llamar a la API.
 
-Si la llamada ha sido exitosa se obtine los video y se guarda el cursos con los atributos correctos.
+Si la llamada ha sido exitosa se obtiene los video y se guarda el cursos con los atributos correctos.
 
-Si durante la ejecución de este método se produce un fallo, el patron circuit breaker entrará en acción devolviendo el mensaje de error necesario.
+Si durante la ejecución de este método se produce un fallo, el patrón Circuit breaker entrará en acción devolviendo el mensaje de error necesario.
 
 #### Funcionalidad 5: Actualizar Cursos
-Este requisisto consiste en actualizar cursos comprobando que sea el administrador el que lo haga dado un ID.
+Este requisito consiste en actualizar cursos comprobando que sea el administrador el que lo haga dado un ID.
+
 ![image](https://github.com/user-attachments/assets/2f6b0387-2896-4b6b-ba90-4e07912f96ac)
 
-Esta imagen corresponde al método del controlador en la carpeta courseservice/src/main/java/us/cloud/teachme/courservice/controller/CourseController, que permite actualizar un curso si el usuario es administrador. El flujo es el mismo al de crear un curso donde se llama a los métodos para obtener el id de usurio y posteriormente obtener el rol y comprobar que es administrador.
+Esta imagen corresponde al método del controlador en la carpeta [/controller/CourseController](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/controller/CourseController.java), que permite actualizar un curso si el usuario es administrador. El flujo es el mismo al de crear un curso donde se llama a los métodos para obtener el id de usurio y posteriormente obtener el rol y comprobar que es administrador.
 Si es administrador actualiza el curso con los atributos correctos.
 
 #### Funcionalidad 6: Actualizar valoración
 Este requisito actualiza el atributo de valoración del curso cuyo id sea igual del parámetro de entrada. Esta funcionalidad es llamada por el microservicio de Rating a la hora de que cuando se publiquen nuevos ratings se actualicen de forma automática en el curso.
 ![image](https://github.com/user-attachments/assets/60423d02-69c4-4fe8-806c-9ac7ce5fd994)
 
-Esta imagen corresponde al método del controlador en la carpeta courseservice/src/main/java/us/cloud/teachme/courservice/controller/CourseController, que permite actualizar la valoración de un curso. Este método está pensado que sea utilizado por el rating microserviceService
+Esta imagen corresponde al método del controlador en la carpeta [/controller/CourseController](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/controller/CourseController.java), que permite actualizar la valoración de un curso. Este método está pensado para ser utilizado por el microservicio de Rating.
 
 #### Funcionalidad 7: Eliminar Cursos
 Este requisito consiste en eliminar cursos comprobando que sea el administrador el que lo haga dado un ID.
 
 ![image](https://github.com/user-attachments/assets/b9688b86-d279-4f7d-bab9-dca6b005a908)
 
-Esta imagen corresponde al método del controlador en la carpeta courseservice/src/main/java/us/cloud/teachme/courservice/controller/CourseController, que permite eliminar un curso si el usuario es administrador. El flujo es el mismo al de crear un curso donde se llama a los métodos para obtener el id de usurio y posteriormente obtener el rol y comprobar que es administrador.
+Esta imagen corresponde al método del controlador en la carpeta [/controller/CourseController](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/controller/CourseController.java), que permite eliminar un curso si el usuario es administrador. El flujo es el mismo al de crear un curso donde se llama a los métodos para obtener el id de usuario y posteriormente obtener el rol y comprobar que es administrador.
 Si es administrador elimina el cursos con los atributos correctos.
 
 ### Características básicas del microservicio
 
 #### La API debe tener un mecanismo de autenticación
-Se emplea un token que se valida mediante la API Gateway. A partir de este token, se obtiene el userId utilizando el método extractUserId(String token) localizado en el archivo \src\main\java\com\mongodb\starter\student\UserService.java. Con el userId extraído, se realizan verificaciones de seguridad para asegurar que unicamente el administrador sea que ejecuta las operaciones PUT, POST o DELETE .
+
+Se emplea un token que se valida mediante la API Gateway. A partir de este token, se obtiene el userId utilizando el método extractUserId(String token) localizado en el archivo [UserService.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/service/UserService.java). 
+Con el userId extraído, se realizan verificaciones de seguridad para asegurar que unicamente el administrador sea que ejecuta las operaciones PUT, POST o DELETE .
 
 #### Debe estar desplegado y ser accesible desde la nube
+
 Nuestro servicio ha sido desplegado utilizando Microsoft Dev Box, servicio de Azure para entornos de desarrollo que garantiza un rendimiento óptimo, escalabilidad y seguridad.
 
 #### La API debe ser accesible en una dirección bien versionada
