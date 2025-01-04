@@ -223,7 +223,8 @@ La dirección del recurso es "/api/v1/courses".
 
 #### Se debe tener una documentación de todas las operaciones de la API incluyendo las posibles peticiones y las respuestas recibidas. 
 
-Se ha utilizado Swagger para este punto. Como es uno de los requisitos avanzados se muestra su evidencia en dicho apartado.
+Se ha implementado Swagger para este propósito. Dado que se trata de uno de los requisitos avanzados, su evidencia puede verse en la siguiente URL:
+http://localhost:8081/swagger-ui/index.html#/
 
 #### Debe tener persistencia utilizando MongoDB u otra base de datos no SQL
 
@@ -329,34 +330,6 @@ La implementación de este mecanismo se puede ver en [/controller/CourseControll
 
 ## Análisis de Esfuerzos
 (url del Clockfy)
-
-
-
-
-
-# A CONTINUACIÓN, REVISAR ESTO POR QUE EN PRINCIPIO SE DEBERIA QUITAR
-
-
-
-
----
-
-## Descripción de la Aplicación
-La descripción de nuestro microservicio esta disponible en swagger: http://localhost:8081/swagger-ui/index.html#/
-## Descomposición en Microservicios
-
-
-
-## Customer Agreement
-Incluye el acuerdo del cliente, especificando los requisitos y criterios de aceptación de la aplicación.
-
----
-
-## Descripción del API REST del Microservicio
-La descripción de nuestro microservicio esta disponible en swagger: http://localhost:8081/swagger-ui/index.html#/
----
-
-## Justificación de los Requisitos del Microservicio
 
 
 
