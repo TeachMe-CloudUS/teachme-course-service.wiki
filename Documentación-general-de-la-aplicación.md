@@ -1,12 +1,8 @@
-# Informe de Proyecto
-
 ## 1 Introducción
 
 ### 1.1 Objetivo del documento
 El objetivo de este documento es proporcionar una descripción integral de la aplicación desarrollada, detallando su funcionalidad, la arquitectura basada en microservicios, el nivel de acabado alcanzado y las evidencias que demuestran el cumplimiento de los requisitos establecidos.
-
 Este documento está dirigido a desarrolladores, arquitectos de software, gestores de proyectos y demás interesados que necesiten comprender el diseño, desarrollo e implementación de la aplicación, así como evaluar su estado actual y su alineación con los objetivos definidos.
-
 Además, busca servir como una guía técnica y de referencia que facilite la comprensión del sistema y la calificación del mismo.
 
 ### 1.2 Contexto
@@ -126,8 +122,9 @@ Para la orquestación de estos contenedores, se ha utilizado Kubernetes, que ges
 
 Gracias a la integración de Kafka, Docker y Kubernetes, la infraestructura es capaz de manejar altos volúmenes de tráfico y solicitudes, mientras que mantiene una arquitectura flexible y escalable que se adapta rápidamente a las necesidades de la plataforma.
 
+### 2.4 Nivel de acabado  
 
-### 2.4 Descomposición en microservicios
+### 3. Descomposición en microservicios
 
 - **Certification-service (Julian Rotter y Lydia Payer)**  
 El microservicio de Certification se encarga de generar y gestionar los certificados de los estudiantes que completan un curso en la plataforma TeachMe. Su principal función es certificar a los estudiantes por medio de la generación de un certificado en formato PDF, que se almacena de manera persistente en la base de datos a través de una URL. Este servicio incluye varias operaciones como la certificación de un estudiante, la recuperación de certificados previos y la eliminación de certificados en caso de ser necesario. Además, el servicio ofrece mecanismos de validación y control para asegurar que el proceso de certificación se realice correctamente.
