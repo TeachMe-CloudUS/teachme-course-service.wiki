@@ -1,4 +1,4 @@
-# Microservicio Course-service
+# Course-service
 
 ## Descripción
 
