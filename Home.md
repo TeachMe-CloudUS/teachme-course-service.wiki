@@ -235,7 +235,7 @@ Para garantizar la integridad y consistencia de los datos, hemos utilizado los p
 
 ![image](https://github.com/user-attachments/assets/d14cbe28-e373-4adb-8e15-c065c7815521)
 
-En nuestro caso hemos establecido que tanto el nombre, descripción, categoria, duración y nivel sean obligatorios. Además tanto para el name y la descripción hemos limitado su numero de caractares.
+En nuestro caso hemos establecido que tanto el nombre, descripción, categoría, duración y nivel sean obligatorios. Además tanto para el Name y la Descripción hemos limitado su numero de caracteres.
 
 Por otro lado, para comprobar que los datos introduccidos en el controller sean validos hemos utilizado la anotación @Valid que proporciona jakarta que devuelve una excepción si los datos introduccidos no cumple con las reglas anteriores.
 
