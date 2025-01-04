@@ -262,9 +262,10 @@ En la raíz del proyecto se encuentra un archivo llamado Dockerfile. Este archiv
 <img src="https://github.com/user-attachments/assets/5045c479-0c33-40cb-9987-2657451c208f" alt="image">
 
 #### Pruebas de Componente para el Código del Backend
-Para asegurar la calidad y el correcto funcionamiento del código del backend, hemos implementado pruebas de componente. Estas pruebas se encuentran en las siguientes clases de pruebas unitarias: \src\test\java\us\cloud\teachme\courseservice\CourseComponentTest.java y
-\src\test\java\us\cloud\teachme\courseservice\CourseserviceApplicationTests.java
+Para asegurar la calidad y el correcto funcionamiento del código del backend, hemos implementado pruebas de componente. Estas pruebas se encuentran en las siguientes clases de pruebas unitarias: [\src\test\java\us\cloud\teachme\courseservice\CourseComponentTest.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/test/java/us/cloud/teachme/courseservice/CourseComponentTest.java) y
+\src\test\java\us\cloud\teachme\courseservice\CourseserviceApplicationTests.java.
 En estas clases, hemos definido diversos métodos de prueba para verificar el comportamiento de las clases implementadas en diferentes escenarios, tanto positivos como negativos. Estas pruebas aseguran que cada componente del sistema funcione correctamente y maneje adecuadamente los casos de uso esperados y los errores.
+![image](https://github.com/user-attachments/assets/e11dbaf1-182a-4f44-bd3e-ff26556abbfb)
 
 #### Pruebas de integración con la base de datos
 
