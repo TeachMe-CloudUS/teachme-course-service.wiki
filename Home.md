@@ -231,13 +231,13 @@ Se ha utilizado MongoDB Atlas como base de datos.
 
 #### Deben validarse los datos antes de almacenarlos en la base de datos
 
-Para garantizar la integridad y consistencia de los datos, hemos utilizado los paquetes de Jakarta Validation para definir y aplicar las reglas de negocio directamente en las entidades del modelo. De este modo, nuestro servicio se asegura que los datos cumplen con los requisitos antes de proceder con su almacenamiento.
+Para garantizar la integridad y consistencia de los datos, hemos utilizado los paquetes de **Jakarta Validation** para definir y aplicar las reglas de negocio directamente en las entidades del modelo. De este modo, nuestro servicio se asegura que los datos cumplen con los requisitos antes de proceder con su almacenamiento.
 
 ![image](https://github.com/user-attachments/assets/d14cbe28-e373-4adb-8e15-c065c7815521)
 
-En nuestro caso hemos establecido que tanto el nombre, descripción, categoría, duración y nivel sean obligatorios. Además tanto para el Name y la Descripción hemos limitado su numero de caracteres.
+En nuestro caso hemos establecido que tanto el nombre, descripción, categoría, duración y nivel sean obligatorios. Además tanto para el Name y la Descripción hemos limitado su numero de caracteres. Esto se puede ver en [/model/Course.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/Dockerfile)
 
-Por otro lado, para comprobar que los datos introduccidos en el controller sean validos hemos utilizado la anotación @Valid que proporciona jakarta que devuelve una excepción si los datos introduccidos no cumple con las reglas anteriores.
+Por otro lado, para comprobar que los datos introduccidos en el controller sean validos hemos utilizado la anotación @Valid que proporciona jakarta que devuelve una excepción si los datos introducidos no cumple con las reglas anteriores.
 
 ![image](https://github.com/user-attachments/assets/09afc4c8-9fd2-4e23-96b9-72ebe8428462)
 
@@ -256,14 +256,14 @@ Además, se emplea GitHub Actions para implementar la integración continua. Est
 
 #### Debe haber definida una imagen Docker del proyecto 
 
-En la raíz del proyecto se encuentra un archivo llamado Dockerfile. Este archivo de texto contiene una serie de instrucciones que Docker sigue para crear una imagen. Estas instrucciones definen el entorno necesario, las dependencias requeridas y los pasos específicos para ensamblar y configurar la aplicación dentro de un contenedor.
+En la raíz del proyecto se encuentra un archivo llamado [Dockerfile](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/Dockerfile). Este archivo de texto contiene una serie de instrucciones que Docker sigue para crear una imagen. Estas instrucciones definen el entorno necesario, las dependencias requeridas y los pasos específicos para ensamblar y configurar la aplicación dentro de un contenedor.
 
 <img src="https://github.com/user-attachments/assets/13230b3b-f6b2-4ccb-b73e-9ac560d50e42" alt="image" width="300">
 <img src="https://github.com/user-attachments/assets/5045c479-0c33-40cb-9987-2657451c208f" alt="image">
 
 #### Pruebas de Componente para el Código del Backend
 Para asegurar la calidad y el correcto funcionamiento del código del backend, hemos implementado pruebas de componente. Estas pruebas se encuentran en las siguientes clases de pruebas unitarias: [CourseComponentTest.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/test/java/us/cloud/teachme/courseservice/CourseComponentTest.java) y
-[CourseserviceApplicationTests.java] (https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/test/java/us/cloud/teachme/courseservice/CourseserviceApplicationTests.java).
+[CourseserviceApplicationTests.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/test/java/us/cloud/teachme/courseservice/CourseserviceApplicationTests.java).
 En estas clases, hemos definido diversos métodos de prueba para verificar el comportamiento de las clases implementadas en diferentes escenarios, tanto positivos como negativos. Estas pruebas aseguran que cada componente del sistema funcione correctamente y maneje adecuadamente los casos de uso esperados y los errores.
 ![image](https://github.com/user-attachments/assets/e11dbaf1-182a-4f44-bd3e-ff26556abbfb)
 
@@ -277,18 +277,18 @@ En resumen, la clase contiene varios métodos de prueba que validan la creación
 
 ### Implementar un frontend con rutas y navegación
 
-En el archivo [routes.ts] (https://github.com/TeachMe-CloudUS/teachme-frontend/blob/main/src/constants/routes.ts) hemos definido las rutas de la aplicación utilizando un enumerado llamado [AppRoute]. Este enumerado contiene todas las rutas importantes de la aplicación relacionada con nuestro microservicio de cursos, como la lista de cursos, los detalles de un curso específico, y más.
+En el archivo [routes.ts](https://github.com/TeachMe-CloudUS/teachme-frontend/blob/main/src/constants/routes.ts) hemos definido las rutas de la aplicación utilizando un enumerado llamado [AppRoute]. Este enumerado contiene todas las rutas importantes de la aplicación relacionada con nuestro microservicio de cursos, como la lista de cursos, los detalles de un curso específico, y más.
 
 ![image](https://github.com/user-attachments/assets/3433864f-dc51-4a64-a883-6c940db52d8d)
 
-En el archivo App.tsx, hemos configurado las rutas utilizando React Router. Cada ruta está protegida por un componente ProtectedRoute que asegura que solo los usuarios autenticados puedan acceder a ciertas páginas, como las páginas de los cursos.
+En el archivo [App.tsx]https://github.com/TeachMe-CloudUS/teachme-frontend/blob/main/src/App.tsx, hemos configurado las rutas utilizando React Router. Cada ruta está protegida por un componente ProtectedRoute que asegura que solo los usuarios autenticados puedan acceder a ciertas páginas, como las páginas de los cursos.
 
 ![image](https://github.com/user-attachments/assets/4408c080-542c-4702-9a95-ebb2ea284d7b)
 
 ### Implementar cachés
 
 Hemos implementado un sistema de caché en nuestro servicio para mejorar el rendimiento y reducir la carga en las API externa de Youtube. Para dicha implementación, hemos utilizado Caffeine, una biblioteca de caché en memoria para Java para la gestión de la caché. 
-Esta implementación se puede encontrar en los archivos VideoService.java y CacheInspector.java, ubicados en el directorio /src/main/java/service.
+Esta implementación se puede encontrar en los archivos [VideoService.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/service/VideoService.java) y [CacheInspector.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/service/CacheInspector.java), ubicados en el directorio src/main/java/service.
 
 En VideoService.java hemos usado la anotación @Cacheable de Spring en un método llamado searchVideo de modo que nos permite almacenar en caché los resultados de las búsquedas de videos. 
 
@@ -304,25 +304,29 @@ Por otro lado, en el archivo CacheInspector.java hemos implementado un servicio 
 
 ### Consumir API externa
 
-Hemos implementado el consumo de una API externa, que en nuestro caso ha sido la API de YouTube, para buscar y obtener videos relacionados con cada curso. Esta implementación se encuentra en el archivo [VideoService.java], ubicado en el directorio [service].
+Hemos implementado el consumo de una API externa, que en nuestro caso ha sido la **API de YouTube**, para buscar y obtener videos relacionados con cada curso. Esta implementación se encuentra en el archivo  [VideoService.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/service/VideoService.java), ubicado en el directorio [service](https://github.com/TeachMe-CloudUS/teachme-course-service/tree/main/courseservice/src/main/java/us/cloud/teachme/courseservice/service).
 
-En el archivo [VideoService.java], hemos utilizado WebClient de Spring para realizar solicitudes HTTP a la API de YouTube. Para ello, el WebClient se configura con la base URL de la API de YouTube (https://www.googleapis.com/youtube/v3) y se inyecta mediante el constructor de la clase [VideoService].
+En el archivo VideoService, hemos utilizado WebClient de Spring para realizar solicitudes HTTP a la API de YouTube. Para ello, el WebClient se configura con la base URL de la API de YouTube (https://www.googleapis.com/youtube/v3) y se inyecta mediante el constructor de la clase VideoService.
 Dicha clave de la API de YouTube se obtiene de las propiedades de la aplicación mediante la anotación @Value("${youtube.api.key}").
 
 ![image](https://github.com/user-attachments/assets/52467c05-9f1e-4786-9e79-33389a193111)
 
 ### Implementar el patrón "Circuit breaker"
-Para la implementación del Circuit breaker hemos hecho uso de paquete resilence4j, aplicado sobre el método de creación de cursos, para que actue en el caso de que la API de Youtube deje de funcionar. En primer lugar hemos especificado los atributos necesarios para configurarlo, desde el tiempo de ejecución del circuit breaker hasta el número de llamadas necesarias para su ejecución.
+Para la implementación del Circuit breaker hemos hecho uso de paquete **resilence4j**, aplicado sobre el método de creación de cursos, para que actue en el caso de que la API de Youtube deje de funcionar. En primer lugar hemos especificado los atributos necesarios para configurarlo, desde el tiempo de ejecución del circuit breaker hasta el número de llamadas necesarias para su ejecución.
 
 ![image](https://github.com/user-attachments/assets/9f006d9f-569c-4660-bac0-452670544aa1)
 
-Posteriormente se añade el @CircuitBreaker, como hemos visto anteriormente, en el controlador de creación de cursos y se añade el controllerFlashback dentro de courseservice/src/main/java/us/cloud/teachme/courservice/controller/CourseController, que en caso de activarse el circuit breaker aparecerá en pantalla un error indicando la activación del mismo y el motivo.
+Posteriormente se añade el @CircuitBreaker, como hemos visto anteriormente, en el controlador de creación de cursos y se añade el controllerFlashback dentro de [/controller/CourseController.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/controller/CourseController.java), que en caso de activarse el circuit breaker aparecerá en pantalla un error indicando la activación del mismo y el motivo.
 
 ![image](https://github.com/user-attachments/assets/55d350f0-defb-42a2-b4f6-4f943e05b551)
 
 ### Implementar un mecanismo de autenticación y autorización basado en JWT
 
-Para la implementación del mecanismo de autenticación y autorización basado en JWT, hemos seguido el sistema utilizado en la creación, actualización y eliminación de cursos visto anteriormente. Explicandolo de nuevo de forma resumida, la idea es restringir el acceso a usuarios cuyo rol no sea administrador para ello realizamos un método para obtener el id del usuario autenticado, que esta encapsulado en el token jwt pasado por parámetro. Una vez obtenido el id, con otro método se obtine la información del usuario centrandonos en nuestro caso en el rol. Si el rol es ADMIN se le permite realizar la acción.
+Para la implementación del mecanismo de autenticación y autorización basado en JWT, hemos seguido el sistema utilizado en la creación, actualización y eliminación de cursos visto anteriormente. La idea es restringir el acceso a usuarios cuyo rol no sea administrador. Para ello, realizamos un método para obtener el id del usuario autenticado, que esta encapsulado en el token JWT pasado por parámetro. Una vez obtenido el id, haciendo uso de otro método obtenemos la información del usuario, de donde obtenemos su rol. Si dicho rol es ADMIN se le permite realizar la acción y si no lo es se deniega.
+La implementación de este mecanismo se puede ver en [/controller/CourseController.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/controller/CourseController.java)
+![image](https://github.com/user-attachments/assets/e0054517-66a9-4ade-97cb-93c6cc9a67dc)
+
+
 ## Análisis de Esfuerzos
 (url del Clockfy)
 
