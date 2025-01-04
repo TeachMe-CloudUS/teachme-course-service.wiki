@@ -57,14 +57,19 @@ Cuando terminas un curso, recibes un certificado digital que puedes descargar y 
 Valoraciones de Cursos: Los usuarios pueden puntuar y dejar comentarios sobre los cursos que han hecho, ayudando a otros a decidir cuáles son los mejores.
 
 **Usabilidad y Diseño**
+
 TeachMe está diseñada para que cualquiera pueda usarla sin complicaciones. La interfaz es intuitiva, con menús claros y opciones fáciles de entender. Además, se adapta perfectamente a cualquier dispositivo, ya sea un ordenador, una tablet o un móvil.
 
 
 
 **Público Objetivo**
+
 TeachMe está pensada para:
+
 **Estudiantes**: Personas que quieren aprender algo nuevo para mejorar en sus estudios o en la vida en general.
+
 **Profesionales**: Gente que busca mejorar sus habilidades para encontrar un mejor trabajo o crecer en su carrera.
+
 **Empresas**: Equipos que necesitan formar a sus empleados de una forma práctica y efectiva.
 
 ### 2.2 Arquitectura
