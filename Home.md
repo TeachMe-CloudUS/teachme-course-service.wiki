@@ -379,6 +379,7 @@ Posteriormente se añade el @CircuitBreaker, como hemos visto anteriormente, en 
 
 Para la implementación del mecanismo de autenticación y autorización basado en JWT, hemos seguido el sistema utilizado en la creación, actualización y eliminación de cursos visto anteriormente. La idea es restringir el acceso a usuarios cuyo rol no sea administrador. Para ello, realizamos un método para obtener el id del usuario autenticado, que esta encapsulado en el token JWT pasado por parámetro. Una vez obtenido el id, haciendo uso de otro método obtenemos la información del usuario, de donde obtenemos su rol. Si dicho rol es ADMIN se le permite realizar la acción y si no lo es se deniega.
 La implementación de este mecanismo se puede ver en [/controller/CourseController.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/controller/CourseController.java)
+
 ![image](https://github.com/user-attachments/assets/e0054517-66a9-4ade-97cb-93c6cc9a67dc)
 
 
