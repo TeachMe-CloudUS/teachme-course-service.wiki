@@ -1,6 +1,20 @@
-# Customer Agreement de la aplicación
+## Universidad de Sevilla
 
-## **Introducción**
+**Escuela Técnica Superior de Ingeniería Informática**  
+Máster en Ingeniería del Software: Cloud, Datos y Gestión TI  
+Fundamentos de Ingeniería del Software para Cloud  
+Curso 2024 – 2025  
+
+**Fecha Versión:**  
+09/11/2024 v1r1  
+
+**Autores por orden alfabético:**  
+- **Molina Torres, Daniel** - danmoltor@alum.us.es  
+- **Pérez Romero, Lucía** - lucperrom1@alum.us.es  
+
+---
+
+## Introducción
 
 Este documento recoge todo lo relativo a los términos de uso del servicio que se ofrece con respecto al cliente, esto es, los términos del servicio, el plan de precios y el acuerdo de nivel de servicio (SLA) al que se compromete.
 
