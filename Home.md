@@ -142,10 +142,15 @@ Se ha implementado un sistema **CRUD** completo, que permite gestionar las valor
 ### Justificación funcionalidades básicas del microservicio
 
 #### Definir entidad Curso
-- Definir la entidad curso con los atributos necesarios:
+- En el fichero [Course.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/model/Course.java) se define la entidad Curso, que incluye los atributos necesarios para representar un curso de manera detallada. Estos atributos son: el nombre, la descripción, y la categoría del curso, con sus respectivas validaciones; además de la fecha de creación y modificación del curso, su duración, nivel, lista de videos y, finalmente, su valoración.
 
 ![image](https://github.com/user-attachments/assets/293e8ad9-02ee-44ee-b76e-9480b1e9e9be)
-Este consta del nombre, descripción y categoria del curso con sus validaciones correspondientes, la fecha de creación y modificación, la duración, el nivel del mismo distinguiendose beginner, advance y professional, la lista de videos asociada a cada video donde se establece el titulo, descripción y url y finalmente la valoración.
+
+En el archivo [level.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/model/Level.java) se define una enumeración que establece los valores posibles para el atributo nivel del curso, los cuales son: beginner (principiante), advanced (avanzado) y professional (profesional).
+![image](https://github.com/user-attachments/assets/0badd6a4-2b01-425f-83f6-bdf9e5af50c6)
+
+Por último, en [Video.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/model/Video.java) se define la entidad Video, que incluye los campos que componen un video dentro del curso, tales como: ID, titulo, descripción y url.
+![image](https://github.com/user-attachments/assets/700c266b-00b1-46de-8a1e-6c63afef9906)
 
 #### Funcionalidad 1: Listar Cursos
 Este requisisto consiste en devolver todos los cursos creados.
@@ -273,6 +278,8 @@ En estas clases, hemos definido diversos métodos de prueba para verificar el co
 El archivo [CourseServiceIntegrationTest.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/test/java/us/cloud/teachme/courseservice/CourseServiceIntegrationTest.java) se encuentra implementada las pruebas de integración que verifica el comportamiento del servicio de cursos en un entorno de prueba. Utiliza Testcontainers para proporcionar una instancia de MongoDB en contenedores, lo que permite realizar pruebas de integración con una base de datos real sin afectar la base de datos de producción. La clase está anotada con `@SpringBootTest` para cargar el contexto completo de la aplicación y `@ActiveProfiles("test")` para utilizar el perfil de configuración de pruebas. Se inyecta el repositorio de cursos (CourseRepository) para interactuar con la base de datos durante las pruebas. 
 
 En resumen, la clase contiene varios métodos de prueba que validan la creación, actualización, eliminación y búsqueda de cursos, asegurando que las operaciones de persistencia funcionen correctamente.
+
+![image](https://github.com/user-attachments/assets/eb53a370-13c0-4dbd-b943-8ce30eb1766c)
 
 ## Características avanzadas del microservicios
 
