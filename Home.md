@@ -41,6 +41,7 @@ Notificaciones: El sistema envía avisos para que no te pierdas nada, como actua
 Cuando terminas un curso, recibes un certificado digital que puedes descargar y compartir, ideal para mejorar tu CV o perfil profesional.
 **6. Opiniones y Recomendaciones**
 Valoraciones de Cursos: Los usuarios pueden puntuar y dejar comentarios sobre los cursos que han hecho, ayudando a otros a decidir cuáles son los mejores.
+
 **Usabilidad y Diseño**
 TeachMe está diseñada para que cualquiera pueda usarla sin complicaciones. La interfaz es intuitiva, con menús claros y opciones fáciles de entender. Además, se adapta perfectamente a cualquier dispositivo, ya sea un ordenador, una tablet o un móvil.
 
@@ -85,6 +86,21 @@ El sistema se ha empaquetado utilizando Docker, permitiendo encapsular tanto las
 Para la orquestación de estos contenedores, se ha utilizado Kubernetes, que gestiona el escalado automático, el balanceo de carga y la alta disponibilidad de los microservicios. Kubernetes se encarga de distribuir los contenedores de forma eficiente a través de múltiples nodos y asegura que el sistema sea resistente a fallos, manteniendo el servicio en funcionamiento incluso si alguno de los contenedores falla o si se necesita un aumento de capacidad.
 Gracias a la integración de Kafka, Docker y Kubernetes, la infraestructura es capaz de manejar altos volúmenes de tráfico y solicitudes, mientras que mantiene una arquitectura flexible y escalable que se adapta rápidamente a las necesidades de la plataforma.
 
+
+2.4 Microservicios Identificados
+- **Microservicio de Certificación:** Servicio encargado de gestionar los certificados que deben ser otorgados a los estudiantes por finalizar los cursos. Microservicio integrado por Jules y Lydia Payer.
+
+- **Microservicio de Foro:** Microservicio encargado de la gestión del foro asociado a cada curso en el cual los estudiantes pueden hablar. Microservicio integrado por Marta Reyes López.
+
+- **Microservicio de Autentitación:** Microservicio encargado de la gestión de la verificación de identidad, autorización y control de acceso de los usuarios en la plataforma. Microservicio desarrollado por Juan Antonio García Ruiz y José María Contreras-Cervantes Santos.
+
+- **Microservicio de Cursos:** Microservicio encargado de la gestión del catálogo de cursos que ofrece la aplicación. Microservicio integrado por Pedro López Ruz y Jairo González Hernández.
+
+- **Microservicio de Estudiantes:** Microservicio encargado de la gestión de los estudiantes logueados en la aplicación. Microservicio integrado por Rami Nakkar y Rebolledo Villalobos, Esdrick.
+
+- **Microservicio de Rating:** Microservicio encargado de la gestión de las valoraciones que dan los estudiantes sobre los cursos. Microservicio integrado por Daniel Molina Torres y Lucía Pérez Romero.
+
+
 ## 3.Microservicio Course-service
 
 ### 3.1 Descripción
@@ -121,34 +137,35 @@ Se ha implementado un sistema **CRUD** completo, que permite gestionar las valor
 
 **DELETE**: Permite realizar la eliminación de cursos por parte del administrador.
 
+### Justificación funcionalidades básicas del microservicio
 
-#### Requisito 1: Entidad Curso
+#### Definir entidad Curso
 - Definir la entidad curso con los atributos necesarios:
 
 ![image](https://github.com/user-attachments/assets/293e8ad9-02ee-44ee-b76e-9480b1e9e9be)
 Este consta del nombre, descripción y categoria del curso con sus validaciones correspondientes, la fecha de creación y modificación, la duración, el nivel del mismo distinguiendose beginner, advance y professional, la lista de videos asociada a cada video donde se establece el titulo, descripción y url y finalmente la valoración.
 
-#### Requisito 1: Listar Cursos
+#### Funcionalidad 1: Listar Cursos
 Este requisisto consiste en devolver todos los cursos creados.
 
 ![image](https://github.com/user-attachments/assets/37a17307-e599-4f54-a5a5-110c053ea2b4)
 
 Esta imagen corresponde al método del controlador en la carpeta courseservice/src/main/java/us/cloud/teachme/courservice/controller/CourseController, que permite obtener todos los cursos al ejecutar "getAllCourse" el cual es una función del servicio CourseService alojado en courseservice/src/main/java/us/cloud/teachme/courservice/service/CourseService
 
-#### Requisito 2: Listar Cursos por ID
+#### Funcionalidad 2: Listar Cursos por ID
 Este requisito consiste en devolver el curso cuyo id corresponda al pasado por parámetro.
 
 ![image](https://github.com/user-attachments/assets/d552fd3a-fd5e-42c5-836f-15869b59241b)
 
 Esta imagen corresponde al método del controlador en la carpeta courseservice/src/main/java/us/cloud/teachme/courservice/controller/CourseController, que permite obtener el curso al ejecutar "getCourseByID" el cual es una función del servicio CourseService alojado en courseservice/src/main/java/us/cloud/teachme/courservice/service/CourseService
 
-#### Requisito 3: Listar Cursos por Categoria
+#### Funcionalidad 3: Listar Cursos por Categoria
 Este requisito consiste en devolver los cursos cuya categoría corresponda al pasado por parámetro.
 ![image](https://github.com/user-attachments/assets/6306421f-3ba9-43f0-8450-f89dce04416a)
 
 Esta imagen corresponde al método del controlador en la carpeta courseservice/src/main/java/us/cloud/teachme/courservice/controller/CourseController, que permite obtener el curso al ejecutar "getCourseByCategory" el cual es una función del servicio CourseService alojado en courseservice/src/main/java/us/cloud/teachme/courservice/service/CourseService.
 
-#### Requisito 4: Crear Cursos
+#### Funcionalidad 4: Crear Cursos
 Este requisito establece la necesidad de permitir la creación de nuevos cursos, asegurándose de que únicamente los administradores estén autorizados para realizar esta acción.
 
 ![image](https://github.com/user-attachments/assets/9d3685f8-c24a-478b-bf2a-32f16466847f)
@@ -170,20 +187,20 @@ Si la llamada ha sido exitosa se obtine los video y se guarda el cursos con los 
 
 Si durante la ejecución de este método se produce un fallo, el patron circuit breaker entrará en acción devolviendo el mensaje de error necesario.
 
-#### Requisito 4: Actualizar Cursos
+#### Funcionalidad 5: Actualizar Cursos
 Este requisisto consiste en actualizar cursos comprobando que sea el administrador el que lo haga dado un ID.
 ![image](https://github.com/user-attachments/assets/2f6b0387-2896-4b6b-ba90-4e07912f96ac)
 
 Esta imagen corresponde al método del controlador en la carpeta courseservice/src/main/java/us/cloud/teachme/courservice/controller/CourseController, que permite actualizar un curso si el usuario es administrador. El flujo es el mismo al de crear un curso donde se llama a los métodos para obtener el id de usurio y posteriormente obtener el rol y comprobar que es administrador.
 Si es administrador actualiza el curso con los atributos correctos.
 
-#### Requisito 5: Actualizar valoración
-Este requisito actualiza el atributo de valoración del curso cuyo id sea igual del parámetro de entrada.
+#### Funcionalidad 6: Actualizar valoración
+Este requisito actualiza el atributo de valoración del curso cuyo id sea igual del parámetro de entrada. Esta funcionalidad es llamada por el microservicio de Rating a la hora de que cuando se publiquen nuevos ratings se actualicen de forma automática en el curso.
 ![image](https://github.com/user-attachments/assets/60423d02-69c4-4fe8-806c-9ac7ce5fd994)
 
 Esta imagen corresponde al método del controlador en la carpeta courseservice/src/main/java/us/cloud/teachme/courservice/controller/CourseController, que permite actualizar la valoración de un curso. Este método está pensado que sea utilizado por el rating microserviceService
 
-#### Requisito 6: Eliminar Cursos
+#### Funcionalidad 7: Eliminar Cursos
 Este requisito consiste en eliminar cursos comprobando que sea el administrador el que lo haga dado un ID.
 
 ![image](https://github.com/user-attachments/assets/b9688b86-d279-4f7d-bab9-dca6b005a908)
@@ -191,24 +208,26 @@ Este requisito consiste en eliminar cursos comprobando que sea el administrador 
 Esta imagen corresponde al método del controlador en la carpeta courseservice/src/main/java/us/cloud/teachme/courservice/controller/CourseController, que permite eliminar un curso si el usuario es administrador. El flujo es el mismo al de crear un curso donde se llama a los métodos para obtener el id de usurio y posteriormente obtener el rol y comprobar que es administrador.
 Si es administrador elimina el cursos con los atributos correctos.
 
-### La API debe tener un mecanismo de autenticación
+### Características básicas del microservicio
+
+#### La API debe tener un mecanismo de autenticación
 Se emplea un token que se valida mediante la API Gateway. A partir de este token, se obtiene el userId utilizando el método extractUserId(String token) localizado en el archivo \src\main\java\com\mongodb\starter\student\UserService.java. Con el userId extraído, se realizan verificaciones de seguridad para asegurar que unicamente el administrador sea que ejecuta las operaciones PUT, POST o DELETE .
 
-### Debe estar desplegado y ser accesible desde la nube
+#### Debe estar desplegado y ser accesible desde la nube
 Nuestro servicio ha sido desplegado utilizando Microsoft Dev Box, servicio de Azure para entornos de desarrollo que garantiza un rendimiento óptimo, escalabilidad y seguridad.
 
-### La API debe ser accesible en una dirección bien versionada
+#### La API debe ser accesible en una dirección bien versionada
 La dirección del recurso es "/api/v1/courses".
 
-### Se debe tener una documentación de todas las operaciones de la API incluyendo las posibles peticiones y las respuestas recibidas. 
+#### Se debe tener una documentación de todas las operaciones de la API incluyendo las posibles peticiones y las respuestas recibidas. 
 
 Se ha utilizado Swagger para este punto. Como es uno de los requisitos avanzados se muestra su evidencia en dicho apartado.
 
-### Debe tener persistencia utilizando MongoDB u otra base de datos no SQL
+#### Debe tener persistencia utilizando MongoDB u otra base de datos no SQL
 
 Se ha utilizado MongoDB Atlas como base de datos.
 
-### Deben validarse los datos antes de almacenarlos en la base de datos
+#### Deben validarse los datos antes de almacenarlos en la base de datos
 
 Para validar los datos hemos utilizados los paquetes de jakarta para establecer las reglas de negocio necesarias en la entidad.
 
@@ -226,31 +245,28 @@ También hemos especificado dentro del service de creación de cursos, la compro
 
 ![image](https://github.com/user-attachments/assets/5afe36f6-1d2e-4f0c-82b7-626c2ee3c6b1)
 
-
-
-
-### Se debe utilizar gestión del código fuente y mecanismos de integración continua
+#### Se debe utilizar gestión del código fuente y mecanismos de integración continua
 Para la gestión del código, se ha hecho uso de un repositorio de github: **Teachme-CloudUS/teachme-course-service**. Además, se utiliza una estructura de ramas basada en GitFlow, que incluye las siguientes ramas: main, hotfix, release, develop y feat.
 
 ![image](https://github.com/user-attachments/assets/a7c336a9-c420-4b42-a1c4-26091df89a23)
 
 Además, se emplea GitHub Actions para implementar la integración continua. Esto está configurado en la carpeta .github/workflows, donde se encuentran dos archivos: ci.yml.
 
-### Debe haber definida una imagen Docker del proyecto 
+#### Debe haber definida una imagen Docker del proyecto 
 En la raíz del proyecto se encuentra un archivo llamado Dockerfile. Este archivo de texto contiene una serie de instrucciones que Docker sigue para crear una imagen. Estas instrucciones definen el entorno necesario, las dependencias requeridas y los pasos específicos para ensamblar y configurar la aplicación dentro de un contenedor.
 
-### Pruebas de Componente para el Código del Backend
+#### Pruebas de Componente para el Código del Backend
 Para asegurar la calidad y el correcto funcionamiento del código del backend, hemos implementado pruebas de componente. Estas pruebas se encuentran en las siguientes clases de pruebas unitarias: \src\test\java\us\cloud\teachme\courseservice\CourseComponentTest.java y
 \src\test\java\us\cloud\teachme\courseservice\CourseserviceApplicationTests.java
 En estas clases, hemos definido diversos métodos de prueba para verificar el comportamiento de las clases implementadas en diferentes escenarios, tanto positivos como negativos. Estas pruebas aseguran que cada componente del sistema funcione correctamente y maneje adecuadamente los casos de uso esperados y los errores.
 
-### Pruebas de integración con la base de datos
+#### Pruebas de integración con la base de datos
 
 El archivo test/java/us/cloud/teachme/courseservice/CourseServiceIntegrationTest.java se encuentra implementada las pruebas de integración que verifica el comportamiento del servicio de cursos en un entorno de prueba. Utiliza Testcontainers para proporcionar una instancia de MongoDB en contenedores, lo que permite realizar pruebas de integración con una base de datos real sin afectar la base de datos de producción. La clase está anotada con `@SpringBootTest` para cargar el contexto completo de la aplicación y `@ActiveProfiles("test")` para utilizar el perfil de configuración de pruebas. Se inyecta el repositorio de cursos (CourseRepository) para interactuar con la base de datos durante las pruebas. 
 
 En resumen, la clase contiene varios métodos de prueba que validan la creación, actualización, eliminación y búsqueda de cursos, asegurando que las operaciones de persistencia funcionen correctamente.
 
-## Características avanzadas
+## Características avanzadas del microservicios
 
 ### Implementar un frontend con rutas y navegación
 
@@ -310,42 +326,14 @@ Para la implementación del mecanismo de autenticación y autorización basado e
 # A CONTINUACIÓN, REVISAR ESTO POR QUE EN PRINCIPIO SE DEBERIA QUITAR
 
 
-## Nivel de Acabado
-Nuestra aplicación consta de un nivel avanzado de microservicio, abarcando todas las tareas esenciales para su desarrollo y operación. A continuación se detallan los componentes y procesos clave que hemos implementado:
 
-### Definición de API
-Hemos definido una API RESTful utilizando Spring Boot, que incluye todas las rutas necesarias para interactuar con los recursos del servicio. Cada endpoint está documentado y validado para asegurar la integridad de los datos que se reciben y se envían.
 
-### Validaciones
-Implementamos validaciones en los controladores y servicios para garantizar que los datos de entrada cumplan con los requisitos esperados. Para ello, hemos utilizado anotaciones de validación de Spring y Hibernate Validator para asegurar que los datos sean correctos antes de procesarlos.
-
-### Imagen Docker
-Se ha llevado a cabo la creación de una imagen Docker de nuestra aplicación, lo que facilita su despliegue en cualquier entorno que soporte contenedores. Dicha imagen Docker incluye todas las dependencias necesarias para su arranque.
-
-### Test
-Se han realizado pruebasde componente para asegurar que cada servicio de la aplicación funcione correctamente. Utilizamos frameworks de prueba como JUnit y Mockito para escribir y ejecutar nuestras pruebas. Además, hemos configurado pipelines de CI/CD para ejecutar las pruebas automáticamente en cada commit, asegurando que cualquier cambio en el código no rompa la funcionalidad existente.
-
-Por otro lado, respecto a las características del microservicio avanzado se ha llevado a cabo:
-- Implementar un frontend con rutas y navegación. 
-- Implementar caché para que guarde los videos que busca para añadirlos al curso, por si se crea un curso el cual sea tenga un video en común.
-- Consumir API externa en nuestro caso la de Youtube
-- Implementar patrón circuit breaker, aplicado cuando se crea un curso, debido a que el método llama a la API de Youtube y mediante este patrón controlamos que, si falla la API, los usuarios no sigan mandado peticiones.
--Implementar un método de autenticación y autorización para comprobar que el usuario que realice nuestras peticiones sea administrador a través del token jwt, comprobando para ello si el rol es 'ADMIN'.
-
-La justificación y explicación más en detalle de dichas características se encuentra más abajo en el apartado "Justificación de los Requisitos del Microservicio".
 ---
 
 ## Descripción de la Aplicación
 La descripción de nuestro microservicio esta disponible en swagger: http://localhost:8081/swagger-ui/index.html#/
 ## Descomposición en Microservicios
 
-
-### Microservicios Identificados
-- **Microservicio de Certificación:** certifica que un estudiante a realizado un curso.
-- **Microservicio de Foro:** Foro en el cual los estudiantes pueden hablar.
-- **Microservicio de Cursos:** Gestión de cursos que ofrece la aplicación(Implementado por nosotros)
-- **Microservicio de Estudiantes:** Gestión de los estudiantes logueados en la aplicación.
-- **Microservicio de Valoración:** Permite a los estudiantes valorar los cursos.
 
 
 ## Customer Agreement
