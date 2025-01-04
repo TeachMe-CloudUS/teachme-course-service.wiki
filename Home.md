@@ -16,29 +16,43 @@ Este contexto destaca la relevancia de TeachMe como una herramienta clave para e
 ### 1.3 Resumen
 TeachMe es una plataforma en línea diseñada para facilitar el acceso a la educación mediante cursos de alta calidad que promuevan el desarrollo profesional. La aplicación proporciona un entorno integral donde los usuarios pueden registrarse, explorar, seleccionar y completar cursos que se adapten a sus necesidades educativas, además de obtener certificaciones que respalden sus logros.
 La aplicación está estructurada para ofrecer una experiencia de aprendizaje accesible, interactiva y efectiva a través de diversas funcionalidades clave:
+
 **1. Registro y Login**: Los usuarios pueden crear una cuenta personal para acceder a la plataforma y administrar su progreso en los cursos. El sistema de login garantiza la seguridad y la personalización de la experiencia.
+
 **2. Gestión de Perfil**: Los usuarios disponen de un perfil donde pueden visualizar su historial de cursos y certificados obtenidos. Este espacio también permite personalizar sus intereses y preferencias de aprendizaje.
+
 **3. Selección de Cursos**: La plataforma presenta una amplia variedad de cursos organizados por categorías, con herramientas de búsqueda y filtrado que permiten a los usuarios encontrar el curso adecuado según sus intereses y objetivos.
+
 **4. Foros de Discusión**: Cada curso incluye un foro donde los estudiantes pueden interactuar, plantear dudas y compartir ideas con otros usuarios y con los instructores. Esta funcionalidad fomenta el aprendizaje colaborativo y la resolución de problemas.
+
 **5. Sistema de Valoraciones**: Los usuarios pueden calificar los cursos que han realizado, proporcionando una retroalimentación valiosa para otros estudiantes. Este sistema ayuda a garantizar la calidad de los contenidos ofrecidos.
+
 **6. Obtención de Certificados**: Al completar un curso, los estudiantes reciben un certificado digital que valida su aprendizaje y puede ser utilizado como respaldo para su inserción laboral o desarrollo profesional.
 Con estas funcionalidades, TeachMe se posiciona como una solución educativa integral que no solo facilita el aprendizaje, sino que también crea un puente entre el conocimiento y el crecimiento profesional.
 
 ## 2. Descripción de la aplicación
+
 ### 2.1 Descripción general
+
 TeachMe es una plataforma online que busca facilitar el acceso a la educación de una forma sencilla y práctica, ayudando a los usuarios a aprender nuevas habilidades y mejorar profesionalmente. Con un diseño pensado para ser fácil de usar, ofrece una variedad de herramientas que hacen que el proceso de aprendizaje sea más accesible y atractivo.
 **Funcionalidades principales**
+
 **1. Gestión de Usuarios**
 Registro y Login: Los usuarios pueden crear una cuenta rápidamente usando su correo o redes sociales. Una vez registrados, pueden iniciar sesión y acceder a todo su contenido.
+
 **2. Perfil Personalizado**
 Perfil de Usuario: Cada usuario tiene su propio espacio donde puede ver los cursos que está haciendo, los que ha completado y los certificados que ha conseguido. 
+
 **3. Catálogo de Cursos**
 Cada curso tiene una descripción detallada, como los temas que se verán, los requisitos previos y quién lo enseña.
+
 **4. Aprendizaje Colaborativo**
 Foros y Comentarios: Cada curso tiene un foro donde los estudiantes pueden preguntar dudas, compartir ideas o hablar con los instructores. Es una buena manera de aprender con otros.
 Notificaciones: El sistema envía avisos para que no te pierdas nada, como actualizaciones o mensajes relacionados con tus cursos.
+
 **5. Certificación**
 Cuando terminas un curso, recibes un certificado digital que puedes descargar y compartir, ideal para mejorar tu CV o perfil profesional.
+
 **6. Opiniones y Recomendaciones**
 Valoraciones de Cursos: Los usuarios pueden puntuar y dejar comentarios sobre los cursos que han hecho, ayudando a otros a decidir cuáles son los mejores.
 
