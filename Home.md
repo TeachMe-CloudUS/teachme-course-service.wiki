@@ -62,7 +62,7 @@ La app está construida con una arquitectura de microservicios. Este es un estil
 **4. Despliegue y mantenimiento más fáciles**: Los microservicios pueden ser desplegados, actualizados y mantenidos de manera independiente. Esto facilita las actualizaciones sin afectar a toda la aplicación y permite ciclos de desarrollo y despliegue más rápidos.
 **5. Facilidad para implementar nuevas características**: Al estar separados en pequeños servicios, agregar o modificar funcionalidades dentro de un microservicio no suele afectar al resto de la aplicación, lo que facilita la implementación de nuevas características y la innovación constante.
 
-###2.3 Tecnología
+### 2.3 Tecnología
 
 **Base de datos**
 
@@ -89,7 +89,7 @@ Para la orquestación de estos contenedores, se ha utilizado Kubernetes, que ges
 Gracias a la integración de Kafka, Docker y Kubernetes, la infraestructura es capaz de manejar altos volúmenes de tráfico y solicitudes, mientras que mantiene una arquitectura flexible y escalable que se adapta rápidamente a las necesidades de la plataforma.
 
 
-###2.4 Microservicios Identificados
+### 2.4 Microservicios Identificados
 - **Microservicio de Certificación:** Servicio encargado de gestionar los certificados que deben ser otorgados a los estudiantes por finalizar los cursos. Microservicio integrado por Jules y Lydia Payer.
 
 - **Microservicio de Foro:** Microservicio encargado de la gestión del foro asociado a cada curso en el cual los estudiantes pueden hablar. Microservicio integrado por Marta Reyes López.
