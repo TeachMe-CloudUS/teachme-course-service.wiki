@@ -262,14 +262,14 @@ En la raíz del proyecto se encuentra un archivo llamado Dockerfile. Este archiv
 <img src="https://github.com/user-attachments/assets/5045c479-0c33-40cb-9987-2657451c208f" alt="image">
 
 #### Pruebas de Componente para el Código del Backend
-Para asegurar la calidad y el correcto funcionamiento del código del backend, hemos implementado pruebas de componente. Estas pruebas se encuentran en las siguientes clases de pruebas unitarias: [\src\test\java\us\cloud\teachme\courseservice\CourseComponentTest.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/test/java/us/cloud/teachme/courseservice/CourseComponentTest.java) y
-\src\test\java\us\cloud\teachme\courseservice\CourseserviceApplicationTests.java.
+Para asegurar la calidad y el correcto funcionamiento del código del backend, hemos implementado pruebas de componente. Estas pruebas se encuentran en las siguientes clases de pruebas unitarias: [CourseComponentTest.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/test/java/us/cloud/teachme/courseservice/CourseComponentTest.java) y
+[CourseserviceApplicationTests.java] (https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/test/java/us/cloud/teachme/courseservice/CourseserviceApplicationTests.java).
 En estas clases, hemos definido diversos métodos de prueba para verificar el comportamiento de las clases implementadas en diferentes escenarios, tanto positivos como negativos. Estas pruebas aseguran que cada componente del sistema funcione correctamente y maneje adecuadamente los casos de uso esperados y los errores.
 ![image](https://github.com/user-attachments/assets/e11dbaf1-182a-4f44-bd3e-ff26556abbfb)
 
 #### Pruebas de integración con la base de datos
 
-El archivo test/java/us/cloud/teachme/courseservice/CourseServiceIntegrationTest.java se encuentra implementada las pruebas de integración que verifica el comportamiento del servicio de cursos en un entorno de prueba. Utiliza Testcontainers para proporcionar una instancia de MongoDB en contenedores, lo que permite realizar pruebas de integración con una base de datos real sin afectar la base de datos de producción. La clase está anotada con `@SpringBootTest` para cargar el contexto completo de la aplicación y `@ActiveProfiles("test")` para utilizar el perfil de configuración de pruebas. Se inyecta el repositorio de cursos (CourseRepository) para interactuar con la base de datos durante las pruebas. 
+El archivo [CourseServiceIntegrationTest.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/test/java/us/cloud/teachme/courseservice/CourseServiceIntegrationTest.java) se encuentra implementada las pruebas de integración que verifica el comportamiento del servicio de cursos en un entorno de prueba. Utiliza Testcontainers para proporcionar una instancia de MongoDB en contenedores, lo que permite realizar pruebas de integración con una base de datos real sin afectar la base de datos de producción. La clase está anotada con `@SpringBootTest` para cargar el contexto completo de la aplicación y `@ActiveProfiles("test")` para utilizar el perfil de configuración de pruebas. Se inyecta el repositorio de cursos (CourseRepository) para interactuar con la base de datos durante las pruebas. 
 
 En resumen, la clase contiene varios métodos de prueba que validan la creación, actualización, eliminación y búsqueda de cursos, asegurando que las operaciones de persistencia funcionen correctamente.
 
@@ -277,7 +277,7 @@ En resumen, la clase contiene varios métodos de prueba que validan la creación
 
 ### Implementar un frontend con rutas y navegación
 
-En el archivo [routes.ts], ubicado en [routes.ts], hemos definido las rutas de la aplicación utilizando un enumerado llamado [AppRoute]. Este enumerado contiene todas las rutas importantes de la aplicación relacionada con nuestro microservicio de cursos, como la lista de cursos, los detalles de un curso específico, y más.
+En el archivo [routes.ts] (https://github.com/TeachMe-CloudUS/teachme-frontend/blob/main/src/constants/routes.ts) hemos definido las rutas de la aplicación utilizando un enumerado llamado [AppRoute]. Este enumerado contiene todas las rutas importantes de la aplicación relacionada con nuestro microservicio de cursos, como la lista de cursos, los detalles de un curso específico, y más.
 
 ![image](https://github.com/user-attachments/assets/3433864f-dc51-4a64-a883-6c940db52d8d)
 
