@@ -74,11 +74,18 @@ TeachMe está pensada para:
 
 ### 2.2 Arquitectura
 La app está construida con una arquitectura de microservicios. Este es un estilo de diseño de software que estructura una aplicación como un conjunto de servicios pequeños, autónomos e independientes, que se comunican entre sí a través de APIs. Cada microservicio está enfocado en una función específica y puede ser desarrollado, desplegado y escalado de manera independiente.
+
 **Ventajas de la arquitectura de microservicios**
+
+
 **1. Escalabilidad independiente**: Cada microservicio puede ser escalado de forma independiente, lo que permite optimizar el uso de recursos y mejorar el rendimiento general del sistema al escalar solo las partes que lo necesiten.
+
 **2. Desarrollo ágil y flexible**: Los equipos pueden trabajar en diferentes microservicios de manera simultánea, lo que acelera el desarrollo y mejora la eficiencia. Además, se pueden utilizar diferentes lenguajes de programación y tecnologías según las necesidades de cada servicio.
+
 **3. Mejor resiliencia**: Si un microservicio falla, el resto de la aplicación puede seguir funcionando, lo que aumenta la disponibilidad y confiabilidad del sistema. Esto hace que los sistemas basados en microservicios sean más robustos.
+
 **4. Despliegue y mantenimiento más fáciles**: Los microservicios pueden ser desplegados, actualizados y mantenidos de manera independiente. Esto facilita las actualizaciones sin afectar a toda la aplicación y permite ciclos de desarrollo y despliegue más rápidos.
+
 **5. Facilidad para implementar nuevas características**: Al estar separados en pequeños servicios, agregar o modificar funcionalidades dentro de un microservicio no suele afectar al resto de la aplicación, lo que facilita la implementación de nuevas características y la innovación constante.
 
 ### 2.3 Tecnología
