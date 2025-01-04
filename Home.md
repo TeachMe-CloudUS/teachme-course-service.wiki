@@ -66,11 +66,11 @@ TeachMe está diseñada para que cualquiera pueda usarla sin complicaciones. La 
 
 TeachMe está pensada para:
 
-**Estudiantes**: Personas que quieren aprender algo nuevo para mejorar en sus estudios o en la vida en general.
+1. **Estudiantes**: Personas que quieren aprender algo nuevo para mejorar en sus estudios o en la vida en general.
 
-**Profesionales**: Gente que busca mejorar sus habilidades para encontrar un mejor trabajo o crecer en su carrera.
+2. **Profesionales**: Gente que busca mejorar sus habilidades para encontrar un mejor trabajo o crecer en su carrera.
 
-**Empresas**: Equipos que necesitan formar a sus empleados de una forma práctica y efectiva.
+3. **Empresas**: Equipos que necesitan formar a sus empleados de una forma práctica y efectiva.
 
 ### 2.2 Arquitectura
 La app está construida con una arquitectura de microservicios. Este es un estilo de diseño de software que estructura una aplicación como un conjunto de servicios pequeños, autónomos e independientes, que se comunican entre sí a través de APIs. Cada microservicio está enfocado en una función específica y puede ser desarrollado, desplegado y escalado de manera independiente.
