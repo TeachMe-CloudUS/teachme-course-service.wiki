@@ -1,18 +1,24 @@
-## Universidad de Sevilla
-
-**Escuela Técnica Superior de Ingeniería Informática**  
 Máster en Ingeniería del Software: Cloud, Datos y Gestión TI  
 Fundamentos de Ingeniería del Software para Cloud  
-Curso 2024 – 2025  
+Curso 2024 – 2025
 
-**Fecha Versión:**  
-09/11/2024 v1r1  
+|   Fecha  |   Versión  |
+| :---- | :---- |
+|  09/11/2024  |    v1r1  |
+|  19/12/2024  |    v2r1  |
+|  03/01/2024  |    v3r1  |
+|  04/01/2024  |    v3r2  |
+|  05/01/2024  |    v3r3  |
 
-**Autores por orden alfabético:**  
-- **Molina Torres, Daniel** - danmoltor@alum.us.es  
-- **Pérez Romero, Lucía** - lucperrom1@alum.us.es  
+| Autores por orden alfabético  | Correo  |
+| :---- | :---- |
+| Contreras-Cervantes Santos, José María   |  josconsan1@alum.us.es |
+| García Ruiz, Juan Antonio | juagarrui6@alum.us.es |
+| González Hernández, Jairo | jaigonher1@alum.us.es |
+| López Ruz, Pedro | pelopruz@alum.us.es |
+| Molina Torres, Daniel | danmoltor@alum.us.es |
+| Pérez Romero, Lucía   |  lucperrom1@alum.us.es |
 
----
 
 ## Introducción
 
