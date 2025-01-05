@@ -194,7 +194,7 @@ En resumen, la clase contiene varios métodos de prueba que validan la creación
 
 En el archivo [routes.ts](https://github.com/TeachMe-CloudUS/teachme-frontend/blob/main/src/constants/routes.ts) hemos definido las rutas de la aplicación utilizando un enumerado llamado [AppRoute]. Este enumerado contiene todas las rutas importantes de la aplicación relacionada con nuestro microservicio de cursos, como la lista de cursos, los detalles de un curso específico, y más.
 
-<img src="![image](https://github.com/user-attachments/assets/3433864f-dc51-4a64-a883-6c940db52d8d)" width="200" />
+![image](https://github.com/user-attachments/assets/3433864f-dc51-4a64-a883-6c940db52d8d)
 
 En el archivo [App.tsx](https://github.com/TeachMe-CloudUS/teachme-frontend/blob/main/src/App.tsx), hemos configurado las rutas utilizando React Router. Cada ruta está protegida por un componente ProtectedRoute que asegura que solo los usuarios autenticados puedan acceder a ciertas páginas, como las páginas de los cursos.
 
