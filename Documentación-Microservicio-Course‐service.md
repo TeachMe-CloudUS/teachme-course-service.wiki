@@ -179,8 +179,8 @@ La dirección del recurso es "/api/v1/courses".
 #### Se debe tener una documentación de todas las operaciones de la API incluyendo las posibles peticiones y las respuestas recibidas. 
 
 Se ha implementado Swagger para este propósito. Dado que se trata de uno de los requisitos avanzados, su evidencia puede verse en la siguiente URL:
-http://localhost:8081/swagger-ui/index.html#/
-En el frontend se encuentra la llamada en \src\pages\Swagger.tsx. Asimismo, es accesible desde el botón agregado en frontend, visualizándose de la siguiente manera:
+http://localhost:8081/swagger-ui/index.html#/.
+En el frontend se encuentra la llamada en `\src\pages\Swagger.tsx`. Asimismo, es accesible desde el botón agregado en frontend, visualizándose de la siguiente manera:
 
 <div align="center">
 <img src="https://github.com/user-attachments/assets/8002eb03-fe8c-4335-a3e0-645e55ee4b0f" width="600" />
