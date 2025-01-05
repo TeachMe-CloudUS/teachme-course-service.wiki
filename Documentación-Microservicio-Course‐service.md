@@ -148,7 +148,7 @@ Si es administrador actualiza el curso con los atributos correctos.
 
 En la interfaz de usuario, cada curso cuenta con un botón que, al ser presionado, abre una ventana modal para realizar actualizaciones si es necesario.
 <div align="center">
-<img src="https://github.com/user-attachments/assets/898b04b7-9b55-4872-b729-87eee743d16a" width="400" />
+<img src="https://github.com/user-attachments/assets/898b04b7-9b55-4872-b729-87eee743d16a"/>
 </div>
 <div align="center">
 <img src="https://github.com/user-attachments/assets/0c615e45-dc5c-4355-8b8e-f0519b181244" width="400" />
