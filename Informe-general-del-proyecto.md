@@ -139,6 +139,8 @@ El microservicio Authentication-Service es el encargado de gestionar la autentic
 - **Course-service (Pedro Lopez y Jairo González)**  
 El microservicio de cursos se encarga de gestionar los cursos disponibles en la aplicación. Este servicio centraliza la administración de los cursos a los que los usuarios pueden inscribirse. Además, permite a los usuarios acceder a los cursos, completarlos, y obtener un certificado que valide su progreso y conocimientos adquiridos.
 
+_Microservicio implementado en este repositorio:_ Consultar más información sobre el mismo en el apartado "Documentación microservicio Course service" de la Wiki.
+
 - **Student-service (Rami Nakkar y Esdrick Rebolledo)**  
 El microservicio de Student se encarga de gestionar la información de los estudiantes dentro de la plataforma TeachMe. Su principal función es permitir la administración de datos personales, preferencias de perfil, entre otros. Este servicio proporciona operaciones como la creación de nuevos estudiantes, actualización de información, consulta y eliminación de registros. Además, integra funcionalidades adicionales como caché para optimizar la recuperación de datos y la publicación de eventos para reflejar cambios relevantes en toda la aplicación.
 
