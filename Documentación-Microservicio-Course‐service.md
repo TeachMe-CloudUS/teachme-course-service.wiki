@@ -12,7 +12,7 @@ El course-service ofrece las siguientes funcionalidades:
 
 3. **Crear un curso**: El administrador puede agregar nuevos cursos a la plataforma, especificando toda la información necesaria como nombre, descripción, categoría, nivel y duración.
 
-4. **Actualizar un curso**: Permite al administrador la modificación de ciertos campos de un determinado curso, como duración, nivel y categoría.
+4. **Actualizar un curso**: Permite al administrador la modificación de ciertos campos de un determinado curso, como título, descripción, duración, nivel y categoría.
 
 5. **Eliminar un curso**: Permite al administrador la eliminación de cursos para que no puedan ser accesibles para el usuario.
 
@@ -30,7 +30,7 @@ Se ha implementado un sistema **CRUD** completo, que permite gestionar las valor
 
 * **POST**: El administrador puede crear un nuevo curso indicando campos como nombre, descripción, categoría, duración y nivel. De manera automática se asignan los videos de youtube a ese curso.
 
-* **UPDATE**: Permite al administrador actualizar un curso existente, ya sea para actualizar la categoría, duración y Level.
+* **UPDATE**: Permite al administrador actualizar un curso existente, ya sea para actualizar el título, descripción, categoría, duración y Level.
 
 * **DELETE**: Permite realizar la eliminación de cursos por parte del administrador.
 
@@ -120,7 +120,7 @@ Si la llamada ha sido exitosa se obtiene los video y se guarda el cursos con los
 
 Si durante la ejecución de este método se produce un fallo, el patrón Circuit breaker entrará en acción devolviendo el mensaje de error necesario.
 
-En la interfaz de usuario, esta funcionalidad tiene el siguiente aspecto:
+En la interfaz de usuario, en la ventana de cursos se encuentra un botón en la parte superior derecha que, al ser presionado, abre una ventana modal para realizar la creación de un nuevo curso.
 
 <div align="center">
 <img src="https://github.com/user-attachments/assets/7b7629df-06d2-4615-a00b-fa90dc6bbdcb" width="400" />
@@ -137,7 +137,7 @@ Este requisito consiste en actualizar cursos comprobando que sea el administrado
 Esta imagen corresponde al método del controlador en la carpeta [/controller/CourseController](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/controller/CourseController.java), que permite actualizar un curso si el usuario es administrador. El flujo es el mismo al de crear un curso donde se llama a los métodos para obtener el id de usurio y posteriormente obtener el rol y comprobar que es administrador.
 Si es administrador actualiza el curso con los atributos correctos.
 
-En la interfaz de usuario, dicha funcionalidad tiene el siguiente aspecto:
+En la interfaz de usuario, cada curso cuenta con un botón que, al ser presionado, abre una ventana modal para realizar actualizaciones si es necesario.
 
 <div align="center">
 <img src="https://github.com/user-attachments/assets/0c615e45-dc5c-4355-8b8e-f0519b181244" width="400" />
