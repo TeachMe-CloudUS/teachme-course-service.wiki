@@ -14,8 +14,6 @@ Curso 2024 – 2025
 | :---- | :---- |
 | Contreras-Cervantes Santos, José María   |  josconsan1@alum.us.es |
 | García Ruiz, Juan Antonio | juagarrui6@alum.us.es |
-| González Hernández, Jairo | jaigonher1@alum.us.es |
-| López Ruz, Pedro | pelopruz@alum.us.es |
 | Molina Torres, Daniel | danmoltor@alum.us.es |
 | Pérez Romero, Lucía   |  lucperrom1@alum.us.es |
 
