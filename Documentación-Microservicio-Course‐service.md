@@ -123,7 +123,7 @@ Si durante la ejecución de este método se produce un fallo, el patrón Circuit
 En la interfaz de usuario, esta funcionalidad tiene el siguiente aspecto:
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/7b7629df-06d2-4615-a00b-fa90dc6bbdcb" width="600" />
+<img src="https://github.com/user-attachments/assets/7b7629df-06d2-4615-a00b-fa90dc6bbdcb" width="400" />
 </div>
 
 
@@ -140,7 +140,7 @@ Si es administrador actualiza el curso con los atributos correctos.
 En la interfaz de usuario, dicha funcionalidad tiene el siguiente aspecto:
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/0c615e45-dc5c-4355-8b8e-f0519b181244" width="600" />
+<img src="https://github.com/user-attachments/assets/0c615e45-dc5c-4355-8b8e-f0519b181244" width="400" />
 </div>
 
 #### Funcionalidad 6: Actualizar valoración
@@ -231,7 +231,7 @@ En la raíz del proyecto se encuentra un archivo llamado [Dockerfile](https://gi
 <img src="https://github.com/user-attachments/assets/13230b3b-f6b2-4ccb-b73e-9ac560d50e42" width="300" />
 </div>
 <div align="center">
-<img src="https://github.com/user-attachments/assets/5045c479-0c33-40cb-9987-2657451c208f" width="300" />
+<img src="https://github.com/user-attachments/assets/5045c479-0c33-40cb-9987-2657451c208f" width="500" />
 </div>
 
 #### Pruebas de Componente para el Código del Backend
@@ -241,7 +241,7 @@ Para asegurar la calidad y el correcto funcionamiento del código del backend, h
 En estas clases, hemos definido diversos métodos de prueba para verificar el comportamiento de las clases implementadas en diferentes escenarios, tanto positivos como negativos. Estas pruebas aseguran que cada componente del sistema funcione correctamente y maneje adecuadamente los casos de uso esperados y los errores.
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/e11dbaf1-182a-4f44-bd3e-ff26556abbfb" width="300" />
+<img src="https://github.com/user-attachments/assets/e11dbaf1-182a-4f44-bd3e-ff26556abbfb" width="500" />
 </div>
 
 #### Pruebas de integración con la base de datos
@@ -251,7 +251,7 @@ El archivo [CourseServiceIntegrationTest.java](https://github.com/TeachMe-CloudU
 En resumen, la clase contiene varios métodos de prueba que validan la creación, actualización, eliminación y búsqueda de cursos, asegurando que las operaciones de persistencia funcionen correctamente.
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/eb53a370-13c0-4dbd-b943-8ce30eb1766c" width="300" />
+<img src="https://github.com/user-attachments/assets/eb53a370-13c0-4dbd-b943-8ce30eb1766c" width="500" />
 </div>
 
 ## Características avanzadas del microservicios
