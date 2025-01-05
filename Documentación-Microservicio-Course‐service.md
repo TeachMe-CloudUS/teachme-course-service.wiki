@@ -39,15 +39,16 @@ Se ha implementado un sistema **CRUD** completo, que permite gestionar las valor
 #### Definir entidad Curso
 - En el fichero [Course.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/model/Course.java) se define la entidad Curso, que incluye los atributos necesarios para representar un curso de manera detallada. Estos atributos son: el nombre, la descripción, y la categoría del curso, con sus respectivas validaciones; además de la fecha de creación y modificación del curso, su duración, nivel, lista de videos y, finalmente, su valoración.
 
-![image](https://github.com/user-attachments/assets/293e8ad9-02ee-44ee-b76e-9480b1e9e9be)
+<img src="https://github.com/user-attachments/assets/293e8ad9-02ee-44ee-b76e-9480b1e9e9be" width="300" />
+
 
 En el archivo [level.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/model/Level.java) se define una enumeración que establece los valores posibles para el atributo nivel del curso, los cuales son: beginner (principiante), advanced (avanzado) y professional (profesional).
 
-![image](https://github.com/user-attachments/assets/0badd6a4-2b01-425f-83f6-bdf9e5af50c6)
+<img src="https://github.com/user-attachments/assets/0badd6a4-2b01-425f-83f6-bdf9e5af50c6" width="300" />
 
 Por último, en [Video.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/model/Video.java) se define la entidad Video, que incluye los campos que componen un video dentro del curso, tales como: ID, titulo, descripción y URL.
 
-![image](https://github.com/user-attachments/assets/700c266b-00b1-46de-8a1e-6c63afef9906)
+<img src="https://github.com/user-attachments/assets/700c266b-00b1-46de-8a1e-6c63afef9906" width="300" />
 
 #### Funcionalidad 1: Listar Cursos
 Este requisito consiste en devolver todos los cursos creados.
