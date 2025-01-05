@@ -1,6 +1,6 @@
 ## Pricing de la aplicación
 
-A continuación se muestra una imagen del pricing del proyecto desarrollado con 
+A continuación se muestra una imagen del pricing del proyecto desarrollado con [SPHERE](https://sphere-xi.vercel.app/).
 
 ### Autores
 
