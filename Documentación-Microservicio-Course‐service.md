@@ -208,8 +208,6 @@ En el archivo [App.tsx](https://github.com/TeachMe-CloudUS/teachme-frontend/blob
 Hemos implementado un sistema de caché en nuestro servicio para mejorar el rendimiento y reducir la carga en las API externa de Youtube. Para dicha implementación, hemos utilizado Caffeine, una biblioteca de caché en memoria para Java para la gestión de la caché. 
 Esta implementación se puede encontrar en los archivos [VideoService.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/service/VideoService.java) y [CacheInspector.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/service/CacheInspector.java), ubicados en el directorio src/main/java/service.
 
-![image](https://github.com/user-attachments/assets/ca390e36-746d-46ad-882f-0385c1c76b7d)
-
 
 En VideoService.java hemos usado la anotación @Cacheable de Spring en un método llamado searchVideo de modo que nos permite almacenar en caché los resultados de las búsquedas de videos. 
 
@@ -230,7 +228,9 @@ Hemos implementado el consumo de una API externa, que en nuestro caso ha sido la
 En el archivo VideoService, hemos utilizado WebClient de Spring para realizar solicitudes HTTP a la API de YouTube. Para ello, el WebClient se configura con la base URL de la API de YouTube (https://www.googleapis.com/youtube/v3) y se inyecta mediante el constructor de la clase VideoService.
 Dicha clave de la API de YouTube se obtiene de las propiedades de la aplicación mediante la anotación @Value("${youtube.api.key}").
 
-<img src="![image](https://github.com/user-attachments/assets/52467c05-9f1e-4786-9e79-33389a193111)" height="200" />
+<img src="https://github.com/user-attachments/assets/52467c05-9f1e-4786-9e79-33389a193111" height="200" />
+
+<img src="https://github.com/user-attachments/assets/ca390e36-746d-46ad-882f-0385c1c76b7d" width="300" />
 
 ### Implementar el patrón "Circuit breaker"
 Para la implementación del Circuit breaker hemos hecho uso de paquete **resilence4j**, aplicado sobre el método de creación de cursos, para que actue en el caso de que la API de Youtube deje de funcionar. En primer lugar hemos especificado los atributos necesarios para configurarlo, desde el tiempo de ejecución del circuit breaker hasta el número de llamadas necesarias para su ejecución.
