@@ -135,7 +135,8 @@ La dirección del recurso es "/api/v1/courses".
 Se ha implementado Swagger para este propósito. Dado que se trata de uno de los requisitos avanzados, su evidencia puede verse en la siguiente URL:
 http://localhost:8081/swagger-ui/index.html#/
 En el frontend se encuentra la llamada en \src\pages\Swagger.tsx. Asimismo, es accesible desde el botón agregado en frontend, visualizándose de la siguiente manera:
-AÑADIR FOTO SWAGGER
+
+![image](https://github.com/user-attachments/assets/8002eb03-fe8c-4335-a3e0-645e55ee4b0f)
 
 #### Debe tener persistencia utilizando MongoDB u otra base de datos no SQL
 
