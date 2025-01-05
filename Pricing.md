@@ -8,6 +8,7 @@ A continuación se muestra el pricing de la aplicación TeachME desarrollado con
 
 * López Ruz, Pedro | pelopruz@alum.us.es
 
+
 <p align="center">
   <img src="https://github.com/user-attachments/assets/398bb281-39af-48d5-a61d-1150181c5a93" width="700">
 </p>
