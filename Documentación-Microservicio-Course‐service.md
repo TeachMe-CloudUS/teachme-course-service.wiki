@@ -65,6 +65,8 @@ Este requisito consiste en devolver todos los cursos creados.
 
 Esta imagen corresponde al método del controlador en la carpeta [CourseController](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/controller/CourseController.java), que permite obtener todos los cursos al ejecutar "getAllCourse" el cual es una función del servicio CourseService alojado en [CourseService](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/service/CourseService.java).
 
+En la imagen siguiente se muestra cómo luciría esta funcionalidad integrada en la interfaz de usuario desde la perspectiva de un usuario estudiante.
+
 <div align="center">
 <img src="https://github.com/user-attachments/assets/21c53e40-00da-4399-bfa3-044cf01d55d9" width="600" />
 </div>
