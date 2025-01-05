@@ -276,6 +276,11 @@ En el archivo [routes.ts](https://github.com/TeachMe-CloudUS/teachme-frontend/bl
 <img src="https://github.com/user-attachments/assets/3433864f-dc51-4a64-a883-6c940db52d8d" width="300" />
 </div>
 
+<div align="center">
+<img src="https://github.com/user-attachments/assets/bac7bfa3-476a-466a-bcb3-f78a22478bbe" width="300" />
+</div>
+
+
 En el archivo [App.tsx](https://github.com/TeachMe-CloudUS/teachme-frontend/blob/main/src/App.tsx), hemos configurado las rutas utilizando React Router. Cada ruta está protegida por un componente ProtectedRoute que asegura que solo los usuarios autenticados puedan acceder a ciertas páginas, como las páginas de los cursos.
 
 <div align="center">
