@@ -112,15 +112,16 @@ Además, el frontend interactúa con el backend a través de solicitudes API, ga
 
 #### **Despliegue y comunicación**
 
-Para asegurar la comunicación eficiente entre los microservicios, se ha implementado Kafka, una plataforma de mensajería distribuida que permite el manejo de flujos de datos en tiempo real. Kafka se utiliza para asegurar una comunicación asíncrona, lo que garantiza que los microservicios puedan operar de forma independiente y escalable, sin depender de una respuesta inmediata. Este sistema de mensajería es ideal para manejar grandes volúmenes de datos y mantener la integridad del sistema bajo condiciones de alta carga.
+Para asegurar la comunicación eficiente entre los microservicios, se ha implementado WebClient, una herramienta ligera y flexible para realizar solicitudes HTTP síncronas. WebClient permite que los microservicios interactúen directamente mediante peticiones y respuestas, garantizando la transferencia confiable de datos y una integración consistente entre servicios.
 
-Por ejemplo, cuando un usuario completa un curso y se genera una valoración, Kafka asegura que el Rating-service reciba y procese esta información de manera eficiente, sin que el proceso de valoración afecte el rendimiento general de la plataforma. La mensajería asíncrona también mejora la fiabilidad, permitiendo que los mensajes se almacenen temporalmente en caso de que algún servicio esté inactivo, y sean procesados posteriormente.
+Por ejemplo, cuando un usuario completa un curso y se genera una valoración, el Rating-service realiza una solicitud directa mediante WebClient al servicio correspondiente para obtener o registrar la información necesaria. Este enfoque asegura que las operaciones se ejecuten de manera ordenada y predecible, facilitando la consistencia de datos en tiempo real.
 
-El sistema se ha empaquetado utilizando Docker, permitiendo encapsular tanto las aplicaciones del backend como del frontend junto con sus dependencias en contenedores ligeros y portables. Este enfoque facilita el proceso de despliegue, ya que cada componente del sistema puede ser ejecutado en cualquier entorno que soporte Docker, garantizando consistencia y simplificación en la infraestructura.
+El sistema se ha empaquetado utilizando Docker, encapsulando tanto las aplicaciones del backend como del frontend junto con sus dependencias en contenedores ligeros y portables. Este enfoque simplifica el proceso de despliegue, ya que cada componente del sistema puede ejecutarse en cualquier entorno compatible con Docker, garantizando consistencia y agilidad en la infraestructura.
 
-Para la orquestación de estos contenedores, se ha utilizado Kubernetes, que gestiona el escalado automático, el balanceo de carga y la alta disponibilidad de los microservicios. Kubernetes se encarga de distribuir los contenedores de forma eficiente a través de múltiples nodos y asegura que el sistema sea resistente a fallos, manteniendo el servicio en funcionamiento incluso si alguno de los contenedores falla o si se necesita un aumento de capacidad.
+Para la orquestación de estos contenedores, se ha utilizado Kubernetes, que gestiona el escalado automático, el balanceo de carga y la alta disponibilidad de los microservicios. Kubernetes asegura que los contenedores se distribuyan eficientemente a través de múltiples nodos y mantiene el sistema en funcionamiento incluso en caso de fallos o picos de demanda.
 
-Gracias a la integración de Kafka, Docker y Kubernetes, la infraestructura es capaz de manejar altos volúmenes de tráfico y solicitudes, mientras que mantiene una arquitectura flexible y escalable que se adapta rápidamente a las necesidades de la plataforma.
+Gracias a la integración de WebClient, Docker y Kubernetes, la infraestructura logra mantener una arquitectura robusta y escalable, capaz de manejar las necesidades de la plataforma mientras se adapta dinámicamente a las exigencias de tráfico y solicitudes.
+
 
 ### 2.4 Nivel de acabado  
 
