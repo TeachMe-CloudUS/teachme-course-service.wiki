@@ -205,6 +205,9 @@ En el archivo [App.tsx](https://github.com/TeachMe-CloudUS/teachme-frontend/blob
 Hemos implementado un sistema de caché en nuestro servicio para mejorar el rendimiento y reducir la carga en las API externa de Youtube. Para dicha implementación, hemos utilizado Caffeine, una biblioteca de caché en memoria para Java para la gestión de la caché. 
 Esta implementación se puede encontrar en los archivos [VideoService.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/service/VideoService.java) y [CacheInspector.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/service/CacheInspector.java), ubicados en el directorio src/main/java/service.
 
+![image](https://github.com/user-attachments/assets/ca390e36-746d-46ad-882f-0385c1c76b7d)
+
+
 En VideoService.java hemos usado la anotación @Cacheable de Spring en un método llamado searchVideo de modo que nos permite almacenar en caché los resultados de las búsquedas de videos. 
 
 ![image](https://github.com/user-attachments/assets/c0fae90e-1ca9-450c-8743-66cd20ef29d1)
