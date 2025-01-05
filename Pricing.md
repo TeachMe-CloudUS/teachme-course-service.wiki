@@ -1,6 +1,6 @@
 ## Pricing de la aplicación
 
-A continuación se muestra una imagen del pricing de la aplicación TeachME desarrollado con [SPHERE](https://sphere-xi.vercel.app/).
+A continuación se muestra el pricing de la aplicación TeachME desarrollado con [SPHERE](https://sphere-xi.vercel.app/).
 
 ### Autores
 
