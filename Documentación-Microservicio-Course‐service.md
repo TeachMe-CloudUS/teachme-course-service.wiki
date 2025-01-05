@@ -357,4 +357,5 @@ La implementación de este mecanismo se puede ver en [/controller/CourseControll
 </div>
 
 ## Análisis de Esfuerzos
-(url del Clockfy)
+Para el análisis de esfuerzos, se ha elaborado a partir de los registros de Clockify, se detallan las horas dedicadas al desarrollo del proyecto. Se incluye un desglose de las principales actividades realizadas y el tiempo asignado a cada una.
+ PONER URL DEL DOCUMENTO DE CLOCKIFY
