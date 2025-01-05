@@ -2,4 +2,10 @@
 
 A continuación se muestra una imagen del pricing del proyecto desarrollado con 
 
-![pricing](https://github.com/user-attachments/assets/94fa187a-5607-4628-9f36-bd3b3e5316f2)
+Autores
+|González Hernández, Jairo | jaigonher1@alum.us.es |
+|López Ruz, Pedro | pelopruz@alum.us.es|
+
+<p align="center">
+  <img src="ruta/de/la/imagen.jpg" alt="Descripción de la imagen" width="700">
+</p>
