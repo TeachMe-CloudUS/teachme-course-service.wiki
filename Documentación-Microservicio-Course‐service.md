@@ -200,6 +200,9 @@ En el archivo [App.tsx](https://github.com/TeachMe-CloudUS/teachme-frontend/blob
 
 ![image](https://github.com/user-attachments/assets/4408c080-542c-4702-9a95-ebb2ea284d7b)
 
+![image](https://github.com/user-attachments/assets/e2c2d21b-a95d-4b38-bf70-3af4d9ffc02a)
+
+
 ### Implementar cachés
 
 Hemos implementado un sistema de caché en nuestro servicio para mejorar el rendimiento y reducir la carga en las API externa de Youtube. Para dicha implementación, hemos utilizado Caffeine, una biblioteca de caché en memoria para Java para la gestión de la caché. 
