@@ -277,7 +277,7 @@ En el archivo [routes.ts](https://github.com/TeachMe-CloudUS/teachme-frontend/bl
 </div>
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/bac7bfa3-476a-466a-bcb3-f78a22478bbe" width="300" />
+<img src="https://github.com/user-attachments/assets/bac7bfa3-476a-466a-bcb3-f78a22478bbe" />
 </div>
 
 
