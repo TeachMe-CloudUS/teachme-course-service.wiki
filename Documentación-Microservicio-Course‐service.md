@@ -194,9 +194,9 @@ En resumen, la clase contiene varios métodos de prueba que validan la creación
 
 En el archivo [routes.ts](https://github.com/TeachMe-CloudUS/teachme-frontend/blob/main/src/constants/routes.ts) hemos definido las rutas de la aplicación utilizando un enumerado llamado [AppRoute]. Este enumerado contiene todas las rutas importantes de la aplicación relacionada con nuestro microservicio de cursos, como la lista de cursos, los detalles de un curso específico, y más.
 
-![image](https://github.com/user-attachments/assets/3433864f-dc51-4a64-a883-6c940db52d8d)
+<img src="![image](https://github.com/user-attachments/assets/3433864f-dc51-4a64-a883-6c940db52d8d)" width="200" />
 
-En el archivo [App.tsx]https://github.com/TeachMe-CloudUS/teachme-frontend/blob/main/src/App.tsx, hemos configurado las rutas utilizando React Router. Cada ruta está protegida por un componente ProtectedRoute que asegura que solo los usuarios autenticados puedan acceder a ciertas páginas, como las páginas de los cursos.
+En el archivo [App.tsx](https://github.com/TeachMe-CloudUS/teachme-frontend/blob/main/src/App.tsx), hemos configurado las rutas utilizando React Router. Cada ruta está protegida por un componente ProtectedRoute que asegura que solo los usuarios autenticados puedan acceder a ciertas páginas, como las páginas de los cursos.
 
 ![image](https://github.com/user-attachments/assets/4408c080-542c-4702-9a95-ebb2ea284d7b)
 
@@ -224,7 +224,7 @@ Hemos implementado el consumo de una API externa, que en nuestro caso ha sido la
 En el archivo VideoService, hemos utilizado WebClient de Spring para realizar solicitudes HTTP a la API de YouTube. Para ello, el WebClient se configura con la base URL de la API de YouTube (https://www.googleapis.com/youtube/v3) y se inyecta mediante el constructor de la clase VideoService.
 Dicha clave de la API de YouTube se obtiene de las propiedades de la aplicación mediante la anotación @Value("${youtube.api.key}").
 
-![image](https://github.com/user-attachments/assets/52467c05-9f1e-4786-9e79-33389a193111)
+<img src="![image](https://github.com/user-attachments/assets/52467c05-9f1e-4786-9e79-33389a193111)" height="200" />
 
 ### Implementar el patrón "Circuit breaker"
 Para la implementación del Circuit breaker hemos hecho uso de paquete **resilence4j**, aplicado sobre el método de creación de cursos, para que actue en el caso de que la API de Youtube deje de funcionar. En primer lugar hemos especificado los atributos necesarios para configurarlo, desde el tiempo de ejecución del circuit breaker hasta el número de llamadas necesarias para su ejecución.
