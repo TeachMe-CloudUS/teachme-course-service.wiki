@@ -46,39 +46,53 @@ Se ha implementado un sistema **CRUD** completo, que permite gestionar las valor
 
 En el archivo [level.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/model/Level.java) se define una enumeración que establece los valores posibles para el atributo nivel del curso, los cuales son: beginner (principiante), advanced (avanzado) y professional (profesional).
 
+<div align="center">
 <img src="https://github.com/user-attachments/assets/0badd6a4-2b01-425f-83f6-bdf9e5af50c6" width="600" />
+</div>
 
 Por último, en [Video.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/model/Video.java) se define la entidad Video, que incluye los campos que componen un video dentro del curso, tales como: ID, titulo, descripción y URL.
 
+<div align="center">
 <img src="https://github.com/user-attachments/assets/700c266b-00b1-46de-8a1e-6c63afef9906" width="600" />
+</div>
 
 #### Funcionalidad 1: Listar Cursos
 Este requisito consiste en devolver todos los cursos creados.
 
-![image](https://github.com/user-attachments/assets/37a17307-e599-4f54-a5a5-110c053ea2b4)
+<div align="center">
+<img src="https://github.com/user-attachments/assets/37a17307-e599-4f54-a5a5-110c053ea2b4" width="600" />
+</div>
 
 Esta imagen corresponde al método del controlador en la carpeta [CourseController](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/controller/CourseController.java), que permite obtener todos los cursos al ejecutar "getAllCourse" el cual es una función del servicio CourseService alojado en [CourseService](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/service/CourseService.java).
 
 #### Funcionalidad 2: Listar Cursos por ID
 Este requisito consiste en devolver el curso cuyo id corresponda al pasado por parámetro.
 
-![image](https://github.com/user-attachments/assets/d552fd3a-fd5e-42c5-836f-15869b59241b)
+<div align="center">
+<img src="https://github.com/user-attachments/assets/d552fd3a-fd5e-42c5-836f-15869b59241b" width="600" />
+</div>
 
 Esta imagen corresponde al método del controlador en la carpeta [CourseController](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/controller/CourseController.java), que permite obtener el curso al ejecutar "getCourseByID" el cual es una función del servicio CourseService alojado en [CourseService](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/service/CourseService.java).
 
 #### Funcionalidad 3: Listar Cursos por Categoria
 Este requisito consiste en devolver los cursos cuya categoría corresponda al pasado por parámetro.
-![image](https://github.com/user-attachments/assets/6306421f-3ba9-43f0-8450-f89dce04416a)
+
+<div align="center">
+<img src="https://github.com/user-attachments/assets/6306421f-3ba9-43f0-8450-f89dce04416a" width="600" />
+</div>
 
 Esta imagen corresponde al método del controlador en la carpeta [CourseController.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/controller/CourseController.java), que permite obtener el curso al ejecutar "getCourseByCategory" el cual es una función del servicio CourseService alojado en [CourseService.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/service/CourseService.java).
 
-![image](https://github.com/user-attachments/assets/801e13bd-99ee-4018-8537-e2a419df26f4)
-
+<div align="center">
+<img src="https://github.com/user-attachments/assets/801e13bd-99ee-4018-8537-e2a419df26f4" width="600" />
+</div>
 
 #### Funcionalidad 4: Crear Cursos
 Este requisito establece la necesidad de permitir la creación de nuevos cursos, asegurándose de que únicamente los administradores estén autorizados para realizar esta acción.
 
-![image](https://github.com/user-attachments/assets/9d3685f8-c24a-478b-bf2a-32f16466847f)
+<div align="center">
+<img src="https://github.com/user-attachments/assets/9d3685f8-c24a-478b-bf2a-32f16466847f" width="600" />
+</div>
 
 Esta imagen corresponde al método del controlador en la carpeta [CourseController](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/controller/CourseController.java), que permite crear un curso si el usuario es administrador. Para ello en primer lugar elimina los espacios del token jwt pasado por parámetro y obtine el userid llamando al método extractUserId en la carpeta [/courservice/service/Userservice.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/service/UserService.java)
 
