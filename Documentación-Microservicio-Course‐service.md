@@ -69,6 +69,9 @@ Este requisito consiste en devolver los cursos cuya categoría corresponda al pa
 
 Esta imagen corresponde al método del controlador en la carpeta [CourseController.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/controller/CourseController.java), que permite obtener el curso al ejecutar "getCourseByCategory" el cual es una función del servicio CourseService alojado en [CourseService.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/service/CourseService.java).
 
+![image](https://github.com/user-attachments/assets/801e13bd-99ee-4018-8537-e2a419df26f4)
+
+
 #### Funcionalidad 4: Crear Cursos
 Este requisito establece la necesidad de permitir la creación de nuevos cursos, asegurándose de que únicamente los administradores estén autorizados para realizar esta acción.
 
@@ -94,6 +97,11 @@ Si la llamada ha sido exitosa se obtiene los video y se guarda el cursos con los
 
 Si durante la ejecución de este método se produce un fallo, el patrón Circuit breaker entrará en acción devolviendo el mensaje de error necesario.
 
+En la interfaz de usuario, esta funcionalidad tiene el siguiente aspecto:
+
+![image](https://github.com/user-attachments/assets/7b7629df-06d2-4615-a00b-fa90dc6bbdcb)
+
+
 #### Funcionalidad 5: Actualizar Cursos
 Este requisito consiste en actualizar cursos comprobando que sea el administrador el que lo haga dado un ID.
 
@@ -101,6 +109,11 @@ Este requisito consiste en actualizar cursos comprobando que sea el administrado
 
 Esta imagen corresponde al método del controlador en la carpeta [/controller/CourseController](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/controller/CourseController.java), que permite actualizar un curso si el usuario es administrador. El flujo es el mismo al de crear un curso donde se llama a los métodos para obtener el id de usurio y posteriormente obtener el rol y comprobar que es administrador.
 Si es administrador actualiza el curso con los atributos correctos.
+
+En la interfaz de usuario, dicha funcionalidad tiene el siguiente aspecto:
+
+![image](https://github.com/user-attachments/assets/0c615e45-dc5c-4355-8b8e-f0519b181244)
+
 
 #### Funcionalidad 6: Actualizar valoración
 Este requisito actualiza el atributo de valoración del curso cuyo id sea igual del parámetro de entrada. Esta funcionalidad es llamada por el microservicio de Rating a la hora de que cuando se publiquen nuevos ratings se actualicen de forma automática en el curso.
