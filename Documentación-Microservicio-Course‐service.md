@@ -129,6 +129,9 @@ Si durante la ejecución de este método se produce un fallo, el patrón Circuit
 En la interfaz de usuario, en la ventana de cursos se encuentra un botón en la parte superior derecha que, al ser presionado, abre una ventana modal para realizar la creación de un nuevo curso.
 
 <div align="center">
+<img src="https://github.com/user-attachments/assets/49ad3fce-aa84-4a2c-a373-34d1f0d8ff43" height="200" />
+</div>
+<div align="center">
 <img src="https://github.com/user-attachments/assets/7b7629df-06d2-4615-a00b-fa90dc6bbdcb" width="400" />
 </div>
 
