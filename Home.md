@@ -20,7 +20,7 @@ En la lógica interna del microservicio se realiza una comunicación síncrona c
 
 ## Nivel de acabado y evidencias
 
-El nivel de acabado del **Course-service** está dirigido al nivel de hasta **9 puntos**, ya que se han desarrollado tanto las funcionalidades básicas como las características avanzadas definidas en los requisitos del proyecto.
+El nivel de acabado del **Course-service** está dirigido al nivel de hasta **9 puntos**, ya que se han desarrollado tanto las funcionalidades básicas como las características avanzadas definidas en los requisitos del proyecto. A continuación, se describen los niveles de acabado alcanzados:
 
 ### Funcionalidades básicas
 
@@ -33,6 +33,24 @@ Se ha implementado un sistema **CRUD** completo, que permite gestionar las valor
 * **UPDATE**: Permite al administrador actualizar un curso existente, ya sea para actualizar el título, descripción, categoría, duración y Level.
 
 * **DELETE**: Permite realizar la eliminación de cursos por parte del administrador.
+
+### Características básicas:
+- Implementación de la API REST con validaciones para todas las operaciones.
+- Creación de contenedores Docker y despliegue en entornos productivos.
+- Pruebas unitarias y de integración que aseguran la correcta operación de cada componente.
+- Persistencia con base de datos NoSQL mediante MongoDB Atlas.
+- Validación de campos.
+- Integración continua configurada mediante GitHub Actions para automatizar pruebas y despliegues.
+- Health Check configurado para monitorizar el estado del servicio.
+
+### Características avanzadas:
+- Implementar un frontend con rutas y navegación
+- Implementar cachés
+- Consumir API externa
+- Implementar el patrón "Circuit breaker"
+- Implementar un mecanismo de autenticación y autorización basado en JWT
+
+_La justificación tanto de las características básicas como avanzadas del microservicio se mostrarán posteriormente en el documento._
 
 ### Justificación funcionalidades básicas del microservicio
 
