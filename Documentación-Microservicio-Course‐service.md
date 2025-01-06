@@ -266,6 +266,8 @@ En resumen, la clase contiene varios métodos de prueba que validan la creación
 <img src="https://github.com/user-attachments/assets/eb53a370-13c0-4dbd-b943-8ce30eb1766c" width="500" />
 </div>
 
+![image](https://github.com/user-attachments/assets/fe79cc34-9251-45c0-accf-affb2601bd26)
+
 ## Características avanzadas del microservicios
 
 ### Implementar un frontend con rutas y navegación
@@ -295,7 +297,7 @@ En el archivo [App.tsx](https://github.com/TeachMe-CloudUS/teachme-frontend/blob
 
 ### Implementar cachés
 
-Hemos implementado un sistema de caché en nuestro servicio para mejorar el rendimiento y reducir la carga en las API externa de Youtube. Para dicha implementación, hemos utilizado Caffeine, una biblioteca de caché en memoria para Java para la gestión de la caché. 
+Hemos implementado un sistema de caché en nuestro servicio para mejorar el rendimiento y reducir la carga en la API externa de Youtube, cuando se realiza un update de cursos y se modifica algun atributo asociado. Para dicha implementación, hemos utilizado Caffeine, una biblioteca de caché en memoria para Java para la gestión de la caché. 
 Esta implementación se puede encontrar en los archivos [VideoService.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/service/VideoService.java) y [CacheInspector.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/service/CacheInspector.java), ubicados en el directorio src/main/java/service.
 
 
