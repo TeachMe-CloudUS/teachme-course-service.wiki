@@ -343,6 +343,12 @@ Por otro lado, en el archivo CacheInspector.java hemos implementado un servicio 
 <img src="https://github.com/user-attachments/assets/388e9ca8-4c01-413c-a978-ca1467793225" width="600" />
 </div>
 
+A continuación, se muestra una imagen extraída de Postman donde se muestra el resultado de ejecutar la función que inspeccione los videos que se encuentran dento de la caché.
+
+<div align="center">
+<img src="https://github.com/user-attachments/assets/388e9ca8-4c01-413c-a978-ca1467793225" width="600" />
+</div>
+
 ### Consumir API externa
 
 Hemos implementado el consumo de una API externa, que en nuestro caso ha sido la **API de YouTube**, para buscar y obtener videos relacionados con cada curso. Esta implementación se encuentra en el archivo  [VideoService.java](https://github.com/TeachMe-CloudUS/teachme-course-service/blob/main/courseservice/src/main/java/us/cloud/teachme/courseservice/service/VideoService.java), ubicado en el directorio [service](https://github.com/TeachMe-CloudUS/teachme-course-service/tree/main/courseservice/src/main/java/us/cloud/teachme/courseservice/service).
