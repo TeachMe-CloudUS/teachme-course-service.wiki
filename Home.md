@@ -288,7 +288,9 @@ En resumen, la clase contiene varios métodos de prueba que validan la creación
 <img src="https://github.com/user-attachments/assets/eb53a370-13c0-4dbd-b943-8ce30eb1766c" width="500" />
 </div>
 
-![image](https://github.com/user-attachments/assets/fe79cc34-9251-45c0-accf-affb2601bd26)
+<div align="center">
+<img src="https://github.com/user-attachments/assets/fe79cc34-9251-45c0-accf-affb2601bd26" width="500" />
+</div>
 
 ## Características avanzadas del microservicios
 
