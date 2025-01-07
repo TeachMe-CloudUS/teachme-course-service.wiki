@@ -1,2 +1,3 @@
-A continuación, se muestra un video que muestra el funcionamiento completo de la aplicación:
+A continuación, se muestra un enlace con el video del el funcionamiento completo de la aplicación TeachMe:
+
 // INSERTAR ENLACE VIDEO
