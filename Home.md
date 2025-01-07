@@ -351,7 +351,7 @@ Dicha clave de la API de YouTube se obtiene de las propiedades de la aplicación
 De esta manera, aseguramos que cada curso cuente con una colección de 10 videos de YouTube relacionados con su temática, disponibles para que los estudiantes los visualicen al acceder al curso.
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/ca390e36-746d-46ad-882f-0385c1c76b7d" width="600" />
+<img src="https://github.com/user-attachments/assets/a4b5d2b0-02a7-4ccd-86a8-403e0c4edf29" width="600" />
 </div>
 
 ### Implementar el patrón "Circuit breaker"
