@@ -203,7 +203,7 @@ Con el userId extraído, se realizan verificaciones de seguridad para asegurar q
 Nuestro servicio ha sido desplegado utilizando Microsoft Dev Box, servicio de Azure para entornos de desarrollo que garantiza un rendimiento óptimo, escalabilidad y seguridad.
 
 #### La API debe ser accesible en una dirección bien versionada
-La dirección del recurso es "/api/v1/courses".
+La dirección del recurso es `/api/v1/courses`.
 
 #### Se debe tener una documentación de todas las operaciones de la API incluyendo las posibles peticiones y las respuestas recibidas. 
 
