@@ -42,17 +42,19 @@ Se ha implementado un sistema **CRUD** completo, que permite gestionar las valor
 
 ### Características básicas:
 - Implementación de la API REST con validaciones para todas las operaciones.
+- Frontend que permite hacer todas las operaciones de la API.
 - Creación de contenedores Docker y despliegue en entornos productivos.
+- La API es accesible en una dirección bien versionada.
 - Pruebas unitarias y de integración que aseguran la correcta operación de cada componente.
 - Persistencia con base de datos NoSQL mediante MongoDB Atlas.
-- Validación de campos.
+- Validación de campos antes de almacenar en base de datos.
 - Integración continua configurada mediante GitHub Actions para automatizar pruebas y despliegues.
 - Health Check configurado para monitorizar el estado del servicio.
 
 ### Características avanzadas:
 - Implementar un frontend con rutas y navegación
 - Implementar cachés
-- Consumir API externa
+- Consumir API externa (Youtube API)
 - Implementar el patrón "Circuit breaker"
 - Implementar un mecanismo de autenticación y autorización basado en JWT
 
