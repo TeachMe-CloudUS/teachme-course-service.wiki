@@ -1,5 +1,11 @@
 # Course-service
 
+## Autores
+
+* González Hernández, Jairo | jaigonher1@alum.us.es 
+
+* López Ruz, Pedro | pelopruz@alum.us.es
+
 ## Descripción
 
 **El microservicio de cursos** se encarga de gestionar los cursos disponibles en la aplicación. Este servicio centraliza la administración de los cursos a los que los usuarios pueden inscribirse. Además, permite a los usuarios acceder a los cursos, completarlos, y obtener un certificado que valide su progreso y conocimientos adquiridos.
