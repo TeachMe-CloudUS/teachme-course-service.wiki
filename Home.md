@@ -396,4 +396,12 @@ La implementación de este mecanismo se puede ver en [/controller/CourseControll
 
 ## Análisis de Esfuerzos
 Para el análisis de esfuerzos, se ha elaborado a partir de los registros de Clockify, se detallan las horas dedicadas al desarrollo del proyecto. Se incluye un desglose de las principales actividades realizadas y el tiempo asignado a cada una.
- PONER URL DEL DOCUMENTO DE CLOCKIFY
+
+A continuación, se proporciona el enlace directo al proyecto en Clockify:
+
+https://app.clockify.me/shared/677d15ea385de95e563df8cc
+
+## Aclaraciones de análisis de esfuerzos
+
+Destacar que la mayoría de las funcionalidades del microservicio han sido desarrolladas en colaboración por ambos integrantes del equipo. Como resultado, muchos de los commits pueden estar atribuidos a uno u otro miembro del equipo, pero todos los cambios fueron implementados conjuntamente.
+
