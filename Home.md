@@ -307,9 +307,7 @@ En el archivo [App.tsx](https://github.com/TeachMe-CloudUS/teachme-frontend/blob
 <div align="center">
 <img src="https://github.com/user-attachments/assets/4408c080-542c-4702-9a95-ebb2ea284d7b" width="600" />
 </div>
-<div align="center">
-<img src="https://github.com/user-attachments/assets/e2c2d21b-a95d-4b38-bf70-3af4d9ffc02a" width="600" />
-</div>
+
 <div align="center">
 <img src="https://github.com/user-attachments/assets/45124332-4ea1-42da-ab4d-f6cb32d5b482" width="600" />
 </div>
