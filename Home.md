@@ -220,6 +220,10 @@ En el frontend se encuentra la llamada en `\src\pages\Swagger.tsx`. Asimismo, es
 
 Se ha utilizado MongoDB Atlas como base de datos.
 
+<div align="center">
+<img src="https://github.com/user-attachments/assets/87a3e4ef-2c76-4b7a-b905-fbe72f634d0f" width="600" />
+</div>
+
 #### Deben validarse los datos antes de almacenarlos en la base de datos
 
 Para garantizar la integridad y consistencia de los datos, hemos utilizado los paquetes de **Jakarta Validation** para definir y aplicar las reglas de negocio directamente en las entidades del modelo. De este modo, nuestro servicio se asegura que los datos cumplen con los requisitos antes de proceder con su almacenamiento.
