@@ -112,15 +112,31 @@ Además, el frontend interactúa con el backend a través de solicitudes API, ga
 
 #### **Despliegue y comunicación**
 
-Para asegurar la comunicación eficiente entre los microservicios, se ha implementado WebClient, una herramienta ligera y flexible para realizar solicitudes HTTP síncronas. WebClient permite que los microservicios interactúen directamente mediante peticiones y respuestas, garantizando la transferencia confiable de datos y una integración consistente entre servicios.
+Para asegurar la comunicación eficiente entre los microservicios, se han implementado WebClient y Apache Kafka, combinando un enfoque híbrido que abarca tanto comunicación síncrona como asíncrona.
+##### Comunicación Síncrona con WebClient
 
-Por ejemplo, cuando un usuario completa un curso y se genera una valoración, el Rating-service realiza una solicitud directa mediante WebClient al servicio correspondiente para obtener o registrar la información necesaria. Este enfoque asegura que las operaciones se ejecuten de manera ordenada y predecible, facilitando la consistencia de datos en tiempo real.
+WebClient, una herramienta ligera y flexible para realizar solicitudes HTTP, permite que los microservicios interactúen directamente mediante peticiones y respuestas. Esto asegura la transferencia confiable de datos y una integración consistente entre servicios. Por ejemplo, cuando un usuario completa un curso y se genera una valoración, el Rating-service realiza una solicitud directa mediante WebClient al servicio correspondiente para obtener o registrar la información necesaria. Este enfoque asegura que las operaciones se ejecuten de manera ordenada y predecible, facilitando la consistencia de datos en tiempo real.
+##### Comunicación Asíncrona con Apache Kafka
+
+Para procesos que requieren desacoplamiento y mayor resiliencia, como la gestión de eventos y el procesamiento en segundo plano, se utiliza Apache Kafka. Este sistema de mensajería asíncrona permite que los microservicios envíen y reciban eventos sin depender de respuestas inmediatas. Por ejemplo:
+
+    Notification-service utiliza Kafka para enviar mensajes a los usuarios, como recordatorios o confirmaciones.
+
+
+Este enfoque híbrido maximiza la flexibilidad y robustez del sistema al permitir que cada microservicio elija el mejor modelo de comunicación según el caso de uso.
+###### Infraestructura: Docker y Kubernetes
 
 El sistema se ha empaquetado utilizando Docker, encapsulando tanto las aplicaciones del backend como del frontend junto con sus dependencias en contenedores ligeros y portables. Este enfoque simplifica el proceso de despliegue, ya que cada componente del sistema puede ejecutarse en cualquier entorno compatible con Docker, garantizando consistencia y agilidad en la infraestructura.
 
-Para la orquestación de estos contenedores, se ha utilizado Kubernetes, que gestiona el escalado automático, el balanceo de carga y la alta disponibilidad de los microservicios. Kubernetes asegura que los contenedores se distribuyan eficientemente a través de múltiples nodos y mantiene el sistema en funcionamiento incluso en caso de fallos o picos de demanda.
+Para la orquestación de estos contenedores, se ha utilizado Kubernetes, que:
 
-Gracias a la integración de WebClient, Docker y Kubernetes, la infraestructura logra mantener una arquitectura robusta y escalable, capaz de manejar las necesidades de la plataforma mientras se adapta dinámicamente a las exigencias de tráfico y solicitudes.
+    Gestiona el escalado automático según las necesidades de tráfico.
+    Proporciona balanceo de carga para distribuir solicitudes de manera eficiente entre los microservicios.
+    Garantiza alta disponibilidad mediante la distribución de contenedores en múltiples nodos y la capacidad de recuperación automática en caso de fallos.
+
+##### Resultados de la Arquitectura
+
+Gracias a la integración de WebClient, Kafka, Docker y Kubernetes, la infraestructura de TeachMe logra mantener una arquitectura robusta y escalable. Esta combinación permite manejar eficientemente las demandas de la plataforma, adaptarse dinámicamente a los picos de tráfico y asegurar una experiencia fluida para los usuarios
 
 
 ### 2.4 Nivel de acabado  
